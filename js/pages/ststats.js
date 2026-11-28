@@ -1,7 +1,7 @@
 var Pages = window.Pages || {};
 
 // Column value colors mirror the ST detail page (js/pages/sts.js): Firepower
-// uses .mech-stat-fire's value color, DEF/Crit RES/Hit/Dodge reuse the
+// uses .mech-stat-fire's value color, HP/DEF/Crit RES/Hit/Dodge reuse the
 // .mech-part-* classes, and Remaining Weight reuses .mech-stat-weight (with
 // .mech-stat-over for a negative, over-budget value, same as the detail page).
 var STSTATS_COLUMNS = [
@@ -10,6 +10,7 @@ var STSTATS_COLUMNS = [
   { key: 'rArmHit',   label: 'R-Arm Hit',  cls: 'ststats-col-hit' },
   { key: 'dodge',     label: 'Dodge',      cls: 'ststats-col-dodge' },
   { key: 'critRes',   label: 'Crit RES',   cls: 'ststats-col-crit' },
+  { key: 'bodyHp',    label: 'Body HP',    cls: 'ststats-col-hp' },
   { key: 'def',       label: 'DEF',        cls: 'ststats-col-def' },
   { key: 'remaining', label: 'Remaining Weight', cls: 'ststats-col-weight' },
 ];
@@ -47,6 +48,7 @@ Pages.ststats = {
         rArmHit:    parseInt(rArm.Hit, 10) || 0,
         dodge:      parseInt(legs.Dodge, 10) || 0,
         critRes:    parseInt(body.Antiriot, 10) || 0,
+        bodyHp:     parseInt(body.maxHp, 10) || 0,
         def:        parseInt(body.Armor, 10) || 0,
         remaining:  bodyOutput - partsWeight,
       };
