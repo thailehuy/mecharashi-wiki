@@ -14,6 +14,8 @@ Pages.upgrades = {
       desc: 'Maximum R&amp;D bonuses for pilots, STs and weapons from a fully researched tree' },
     { page: 'features', name: 'Features', icon: 'bi-diagram-3',
       desc: 'Every R&amp;D feature for pilots, STs and weapons, by class and R&amp;D tree' },
+    { page: 'critdodge', name: 'Crit &amp; Dodge', icon: 'bi-shield-shaded',
+      desc: 'How much crit resist, crit DMG resist and dodge actually do, by weapon type' },
   ],
 
   render: function () {
