@@ -143,9 +143,9 @@ Pages.critdodge = {
         this._note('Attacker crit points = weapon crit points (4,558 SSR / 4,603 SSSR; 0 for shields and Stationary Arms) + R&amp;D 2,598 (the same for every weapon type) ' +
           '+ chips, ×1.06 on weapon + R&amp;D for Ranged / Tactical (Crit Upgrade). Most player weapons have 0 base crit rate, so the points term is most of their crit chance. ' +
           'Each point of resist is worth the most when your resist is about equal to the attacker\'s crit points (about −1% per 100 there); far below or above it, the curve is flat.') +
-        this._input('cd-crit-res', 'Your crit resist (points):', 4472) +
-        '<div id="cd-crit-table">' + this._table(this._critHead, this._critRows(4472)) + '</div>' +
-        this._note('A fully researched ST tree adds +2,164 crit resist and ×1.09, so a 4,472 body becomes about 7,233. ' +
+        this._input('cd-crit-res', 'Your crit resist (points):', 7233) +
+        '<div id="cd-crit-table">' + this._table(this._critHead, this._critRows(7233)) + '</div>' +
+        this._note('The default 7,233 is the best ST body (4,472) with a fully researched ST tree (+2,164 crit resist, ×1.09). ' +
           'Flat <b>Crit RES +X%</b> is subtracted from the final chance, so +10% is −10% against every weapon: it is the efficient way to cut crits. ' +
           'Rail Gun has no category in the game\'s table; it is grouped with Tactical from its description.')) +
 
@@ -164,18 +164,18 @@ Pages.critdodge = {
         this._note('<code>k</code> is 0.5, or 4 (a much flatter curve) when the hit points are at or below the dodge but above the weapon type\'s threshold (4,450–5,410). ' +
           'The term <b>multiplies</b> the weapon\'s own hit rate (0.65–0.88), and the chance is capped at 100%: as long as an attacker sits above 100%, extra dodge removes nothing. ' +
           'Attacker hit points: SSSR weapon hit + R&amp;D weapon hit, ×1.10 suitability, plus about 4,165 per arm (1,800 base + 1,700 R&amp;D, ×1.19).') +
-        this._input('cd-dodge-val', 'Your dodge (points):', 5233) +
-        '<div id="cd-dodge-table">' + this._table(this._hitHead, this._hitRows(5233)) + '</div>' +
-        this._note('Leg dodge at top grade: Light 3,734–5,234, Medium 2,778–3,886, Heavy 2,347–3,288. A fully researched ST tree adds +2,544 (Light), +1,882 (Medium) ' +
-          'or +1,600 (Heavy) dodge and ×1.09, so a 5,233 Light ST becomes about 8,477. Assault weapons (Machine Gun, Shotgun, Flamethrower, Heavy Machine Gun) ' +
+        this._input('cd-dodge-val', 'Your dodge (points):', 8477) +
+        '<div id="cd-dodge-table">' + this._table(this._hitHead, this._hitRows(8477)) + '</div>' +
+        this._note('The default 8,477 is the best Light ST legs (5,233) with a fully researched ST tree (+2,544 dodge, ×1.09). Leg dodge at top grade: Light 3,734–5,234, ' +
+          'Medium 2,778–3,886, Heavy 2,347–3,288; the tree adds +2,544 (Light), +1,882 (Medium) or +1,600 (Heavy) and ×1.09. Assault weapons (Machine Gun, Shotgun, Flamethrower, Heavy Machine Gun) ' +
           'never reach 100%, so dodge always counts against them, but their miss bonus (+0.10 hit rate after each miss) takes some of it back. ' +
           'Flat hit-rate resist is subtracted after the cap, so like Crit RES it works against every weapon.')) +
 
       this._section('cd-summary', 'In short',
         '<ul class="ac-section-footnote">' +
-          '<li><b>Crit resist points</b>: cutting a maxed attacker\'s crit chance by 10–15% takes about 6,400–6,950 resist; a fully researched ST already reaches about 7,200.</li>' +
+          '<li><b>Crit resist points</b>: cutting a maxed attacker\'s crit chance by 10–15% takes about 6,400–6,950 resist from a 4,472 body; a fully researched ST (about 7,200) already has it, and pushing a further −10% from there takes about 8,300–8,400.</li>' +
           '<li><b>Crit DMG resist</b>: 600 points turn a ×1.30 crit into ×1.20 (−7.7% per crit, about −2% average at 20% crit); past 600 it has diminishing returns.</li>' +
-          '<li><b>Dodge points</b>: most maxed attackers stay at 100% until about 5,000–8,000 dodge; only Assault weapons are always affected.</li>' +
+          '<li><b>Dodge points</b>: most maxed attackers stay at 100% until about 5,000–8,000 dodge, so it is only with a fully researched tree (a Light ST at about 8,500) that dodge starts to cut every weapon type; Assault weapons are always affected.</li>' +
           '<li><b>Flat Crit RES% and hit-rate resist</b> are subtracted from the final chance, so they work in full against every weapon.</li>' +
         '</ul>')
     );
