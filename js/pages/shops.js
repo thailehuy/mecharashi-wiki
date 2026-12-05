@@ -118,6 +118,15 @@ Pages.shops = {
     );
   },
 
+  _arenaInfoHtml: function (info) {
+    if (!info) return '';
+    var esc = function (t) { return $('<span>').text(t).html(); };
+    var extras = (info.extras || []).map(function (x) {
+      return esc(x.name) + ' (limit ' + x.limit + ', ' + x.price.toLocaleString('en-US') + (x.note ? ', ' + esc(x.note) : '') + ')';
+    }).join('; ');
+    return '<p class="dispatch-intro">' + esc(info.prices) + (extras ? ' Also sold: ' + extras + '.' : '') + '</p>';
+  },
+
   _renderSection: function (shopKey, rotations) {
     var self = this;
 
@@ -136,6 +145,7 @@ Pages.shops = {
       '<div class="ac-section" id="' + shopKey + '-shop">' +
         '<h2 class="ac-section-title shop-section-title">' + SHOP_LABEL[shopKey] + '</h2>' +
         (shopKey === 'border' ? '<p class="dispatch-intro">Shared with Covert Phantom, Border Conflict\'s upgraded roguelike mode.</p>' : '') +
+        self._arenaInfoHtml((window.ShopsData || {})[shopKey + 'Info']) +
         '<div class="dispatch-table-wrap">' +
           '<table class="dispatch-table">' +
             '<thead><tr>' +
