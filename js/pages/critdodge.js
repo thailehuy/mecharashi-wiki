@@ -86,11 +86,12 @@ Pages.critdodge = {
       var n10 = self._critNeed(P, R, 10), n15 = self._critNeed(P, R, 15);
       var need = function (n) { return n ? self._fmt(n) + ' (+' + self._fmt(n - R) + ')' : '–'; };
       return '<tr><td class="rd-row-label" title="' + g.types + '">' + g.name + '</td>' +
+        '<td>' + self._fmt(g.wep) + '</td><td>+' + self._fmt(CD_RD_CRIT) + '</td><td>' + (g.mult > 1 ? '×' + g.mult : '–') + '</td>' +
         '<td>' + self._fmt(P) + '</td>' +
         '<td>' + self._pct(self._critTerm(P, R)) + '</td>' +
         '<td>' + self._pct(self._critTerm(P, R + 50) - self._critTerm(P, R - 50), 2) + '</td>' +
         '<td>' + need(n10) + '</td><td>' + need(n15) + '</td></tr>';
-    }).concat(['<tr><td class="rd-row-label">Shields, Stationary Arms</td><td>0</td><td>−30%</td><td>–</td><td>–</td><td>–</td></tr>']);
+    }).concat(['<tr><td class="rd-row-label">Shields, Stationary Arms</td><td>0</td><td>–</td><td>–</td><td>0</td><td>−30%</td><td>–</td><td>–</td><td>–</td></tr>']);
   },
 
   _hitRows: function (D) {
@@ -103,7 +104,8 @@ Pages.critdodge = {
         return '–';
       };
       return '<tr><td class="rd-row-label">' + t[0] + (t[4] ? ' <span class="rd-th-sub">2H</span>' : '') + '</td>' +
-        '<td>' + t[3].toFixed(2) + '</td><td>' + self._fmt(H) + '</td>' +
+        '<td>' + t[3].toFixed(2) + '</td><td>' + self._fmt(t[1]) + '</td><td>+' + self._fmt(t[2]) + '</td>' +
+        '<td>' + self._fmt(CD_ARM_HIT * (t[4] ? 2 : 1)) + '</td><td>' + self._fmt(H) + '</td>' +
         '<td>' + b.toFixed(1) + '%</td>' +
         '<td>' + self._pct(self._hit(t, H, D + 100) - b, 2) + '</td>' +
         '<td>' + (cap ? self._fmt(cap) : 'never 100%') + '</td>' +
@@ -125,8 +127,8 @@ Pages.critdodge = {
     });
   },
 
-  _critHead: ['Weapon group', 'Attacker crit points', 'Crit chance from points', 'Each +100 resist', 'Resist for −10%', 'Resist for −15%'],
-  _hitHead: ['Weapon', 'Hit rate', 'Hit points', 'Hit chance', 'Each +100 dodge', 'Shots stop being 100% at', 'Dodge for −10 points', 'Dodge for −15 points'],
+  _critHead: ['Weapon group', 'Weapon crit', 'R&amp;D crit', 'Crit Upgrade', 'Attacker crit points', 'Crit chance from points', 'Each +100 resist', 'Resist for −10%', 'Resist for −15%'],
+  _hitHead: ['Weapon', 'Hit rate', 'Weapon hit', 'R&amp;D weapon hit', 'Arm hit', 'Hit points', 'Hit chance', 'Each +100 dodge', 'Shots stop being 100% at', 'Dodge for −10 points', 'Dodge for −15 points'],
 
   render: function () {
     setTimeout(this._bind.bind(this), 0);
@@ -163,7 +165,7 @@ Pages.critdodge = {
             'Hit     = max(0, WeaponHitRate × (0.9 + term) + Hit Rate bonuses − hit-rate resist)     at most 100%') +
         this._note('<code>k</code> is 0.5, or 4 (a much flatter curve) when the hit points are at or below the dodge but above the weapon type\'s threshold (4,450–5,410). ' +
           'The term <b>multiplies</b> the weapon\'s own hit rate (0.65–0.88), and the chance is capped at 100%: as long as an attacker sits above 100%, extra dodge removes nothing. ' +
-          'Attacker hit points: SSSR weapon hit + R&amp;D weapon hit, ×1.10 suitability, plus about 4,165 per arm (1,800 base + 1,700 R&amp;D, ×1.19).') +
+          'Hit points = (weapon hit + R&amp;D weapon hit) × 1.10 suitability + arm hit. Arm hit is about 4,165 per arm: 1,800 base + 1,700 from the ST R&amp;D tree (1,616–1,730 by class), ×1.19 (R&amp;D +9% and suitability +10%); two-handed weapons count both arms.') +
         this._input('cd-dodge-val', 'Your dodge (points):', 8477) +
         '<div id="cd-dodge-table">' + this._table(this._hitHead, this._hitRows(8477)) + '</div>' +
         this._note('The default 8,477 is the best Light ST legs (5,233) with a fully researched ST tree (+2,544 dodge, ×1.09). Leg dodge at top grade: Light 3,734–5,234, ' +
