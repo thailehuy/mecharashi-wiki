@@ -41,6 +41,7 @@ OUT_JS = os.path.join(HERE, 'effects.js')
 FIELD_WIKI = os.path.join(ROOT, 'data', 'screenshots', 'MRT_FieldWiki')
 STATS = os.path.join(FIELD_WIKI, 'RebuildGameUpdate', 'out', 'stats.db')
 EN_DB = os.path.join(FIELD_WIKI, 'source', 'mecharashi.db')
+CN_STATS = os.path.join(ROOT, 'data', 'screenshots', 'mined', 'cn', 'out', 'stats.db')
 
 # Left off the page, by name.
 EXCLUDE = set()
@@ -218,6 +219,11 @@ def main():
     for _, t, c, n in rows:
         if n:
             kinds_by_name.setdefault(norm(n), Counter())[kind_of(t, c)] += 1
+    # Buffs not yet on Global (newer CN versions) take their kind from the CN client.
+    if os.path.exists(CN_STATS):
+        cn = sqlite3.connect(CN_STATS)
+        for i, t, c in cn.execute('SELECT ID, EffectType, Categories FROM ConfigDataActorBufInfo'):
+            kind_by_id.setdefault(str(i), kind_of(t, c))
 
     for bid, e in entries.items():
         if e.get('boss'):

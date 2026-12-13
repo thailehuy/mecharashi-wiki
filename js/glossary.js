@@ -74,18 +74,34 @@ var Glossary = (function () {
     // Guide's [Tracer Coating]
     '62319': {
       name: 'Tracer Coating',
-      icon: 'Icon_skill_order_1038',
+      icon: 'Icon_skill_order_5118',
       Ap: 0,
       CD: 3,
       effect: 'Applies [Tracing Mark] to targets hit by next active attack. Triggers <buf ID=900004>[Re-ATK]</buf> in place after use.'
     },
     // Supplier's [Quick Load]
-    '6230611': {
+    '62306': {
       name: 'Quick Load',
-      icon: 'Icon_skill_order_1016',
+      icon: 'Icon_skill_order_5106',
       Ap: 0,
       CD: 3,
       effect: 'Fully restores all Tactical ammo. Can continue to act with remaining movement. Shares CD with other Tactical weapons reloading skills.'
+    },
+    // Scout's [Radar Detection] (CN client, MainSkill 62312)
+    '62312': {
+      name: 'Radar Detection',
+      icon: 'Icon_skill_order_5114',
+      Ap: 0,
+      CD: 3,
+      effect: 'Removes <buf ID=900033>[Stealth]</buf> from all enemy STs within <color=#F74848>4</color> tiles. Triggers <buf ID=900004>[Re-ATK]</buf> in place after use.'
+    },
+    // Trickster's [Concealment] (CN client, MainSkill 62317)
+    '62317': {
+      name: 'Concealment',
+      icon: 'Icon_skill_order_5002',
+      Ap: 1,
+      CD: 3,
+      effect: 'Causes self and <color=#F74848>1</color> chosen ally of the same team within <color=#F74848>4</color> tiles to enter <buf ID=3004412>[Stealth II]</buf>, lasting <color=#F74848>2</color> turns. Can then use remaining Movement to trigger <buf ID=900004>[Re-ATK]</buf>.'
     }
   };
 
@@ -326,8 +342,7 @@ var Glossary = (function () {
     });
 
     // Some Code abilities have their own ID distinct from the backpack's
-    // skill ID (e.g. Supplier's 62306 grants [Quick Load] as 6230611), so
-    // register any override not already seeded by the loop above.
+    // skill ID, so register any override not already seeded by the loop above.
     Object.keys(BACKPACK_CODE_SKILLS).forEach(function (id) {
       if (!data.skill[id]) data.skill[id] = BACKPACK_CODE_SKILLS[id];
     });

@@ -1007,6 +1007,26 @@
    ]
   },
   {
+   "name": "Ammo Jam",
+   "effect": "After actively attacking with a Tactical Weapon, all of its own Tactical Weapons enter Reload and it takes <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>5%</color> of its max HP. Removed after triggering. Lasts <color=#F74848>1</color> turn.",
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "backpack",
+     "u": "Suppressor",
+     "s": [
+      {
+       "k": "Backpack skill",
+       "n": "Suppressor Drive · Crit DMG"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "623152"
+   ]
+  },
+  {
    "name": "Anger",
    "effect": "Hit Rate +15%, Final DMG +15%. Can stack.",
    "boss": true,
@@ -1174,7 +1194,7 @@
   {
    "name": "Arch-Enemy",
    "effect": "Attacks from [Bertha] cannot be blocked by <buf ID=900024>[Selfless Guard]</buf> or <buf ID=900022>[Guard]</buf>. Dodge Rate is reduced by <color=#F74848>20%</color>.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [
     {
      "t": "pilot",
@@ -1197,6 +1217,38 @@
    ],
    "ids": [
     "3014505"
+   ]
+  },
+  {
+   "name": "Architectural Data",
+   "effect": "Can be used for <skill mainSkill=401550>[Command Injection]</skill>.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Echo",
+     "s": [
+      {
+       "k": "Talent",
+       "n": "Hyperthreading Intelligence"
+      },
+      {
+       "k": "Neural Link",
+       "n": "Nano Perspective"
+      },
+      {
+       "k": "Neural Link",
+       "n": "Architectural Computation"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Omniscient Control 4"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "4015506"
    ]
   },
   {
@@ -1724,6 +1776,20 @@
     {
      "t": "pilot",
      "u": "Colin",
+     "s": [
+      {
+       "k": "Neural Link",
+       "n": "Strategic Strike 1"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Strategic Strike 4"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
+     "u": "Echo",
      "s": [
       {
        "k": "Neural Link",
@@ -2370,6 +2436,26 @@
    ]
   },
   {
+   "name": "Blade Intent",
+   "effect": "DMG and Crit DMG <color=#F74848>+3%</color>, up to <color=#F74848>5</color> stacks.",
+   "kind": "buff",
+   "carriers": [
+    {
+     "t": "weapon",
+     "u": "Phantom Pain",
+     "s": [
+      {
+       "k": "Weapon passive",
+       "n": "Flowing Blade Stormbreak"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "531475"
+   ]
+  },
+  {
    "name": "Blade Momentum",
    "effect": "Applied DMG and Armor +10%. Can stack. After being critically hit, 1 stack is removed.",
    "boss": true,
@@ -2430,7 +2516,7 @@
   {
    "name": "Blazing Barrier",
    "effect": "DMG taken is reduced by <color=#F74848>10%</color>. When attacked, deals <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>10%</color> of own max HP to all parts of the attacker and grants [Alena] <color=#F74848>1</color> stack of <buf ID=2022512>[War Flame]</buf>. This effect is removed after triggering.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -2520,7 +2606,7 @@
   {
    "name": "Blood Pact",
    "effect": "Hit Weighting of own body part <color=#F74848>+45</color>. After each [Basic Attack], suffers <buf ID=900177>[Percentage HP Reduction]</buf> equal to <color=#F74848>10%</color> max HP to all parts. This effect will not destroy parts. Shotgun bullets <color=#F74848>+2</color>.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [],
    "ids": [
     "2023051"
@@ -2731,7 +2817,7 @@
   {
    "name": "Bunker",
    "effect": "Cannot move. Final DMG taken and percentage <buf ID=900017>[Fixed DMG]</buf> taken are reduced by <color=#F74848>10%</color>. Flamethrower ATK increases by <color=#F74848>15%</color>. Flamethrower attack range becomes a fixed-direction <color=#F74848>5</color>-tile fan-shaped area and all tiles are treated as <buf ID=900011>[Ideal Range]</buf>. This state ends automatically if an arm is destroyed.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -3130,7 +3216,7 @@
   {
    "name": "Chain Execution",
    "effect": "After actively attacking, can launch a <buf ID=900004>[Re-ATK]</buf>, allowing movement of <color=#F74848>1</color> tile before attacking. This effect can trigger <color=#F74848>1</color> time per turn and is removed at the start of next turn.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [],
    "ids": [
     "6012519"
@@ -3310,7 +3396,7 @@
   {
    "name": "Code DMG Reduction",
    "effect": "Reduces DMG taken from the next code attack by <color=#F74848>30%</color>. Removed after taking effect.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "weapon",
@@ -3563,7 +3649,7 @@
   {
    "name": "Collective Advantage",
    "effect": "DMG dealt increases by <color=#F74848>2%</color>, Critical Hit chance increases by <color=#F74848>1%</color> per stack, up to <color=#F74848>20</color> stacks.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -3780,6 +3866,42 @@
    ],
    "ids": [
     "boss-core-destruction"
+   ]
+  },
+  {
+   "name": "Corrosion",
+   "effect": "Accumulates up to <color=#F74848>25%</color> of the Body's max HP. After being actively attacked, if the hit part's HP is lower than [Corrosion], that part is destroyed immediately and the destruction is credited to the attacker. [Corrosion] reduces by <color=#F74848>30%</color> after triggering.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Echo",
+     "s": [
+      {
+       "k": "Talent",
+       "n": "Hyperthreading Intelligence"
+      },
+      {
+       "k": "Neural Link",
+       "n": "Rust"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Omniscient Control 2"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Omniscient Control 3"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Omniscient Control 4"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "900192"
    ]
   },
   {
@@ -7027,7 +7149,7 @@
   {
    "name": "Electric Eel Stance",
    "effect": "After actively attacking, extends the remaining duration of maximum <color=#F74848>5</color> debuffs on the target by <color=#F74848>1</color> turn. Also applies <color=#F74848>1</color> stack of <buf ID=530572>[Instability III]</buf> to the target, lasting for <color=#F74848>2</color> turns.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [],
    "ids": [
     "2021503"
@@ -7036,7 +7158,7 @@
   {
    "name": "Electric Eel Support",
    "effect": "After initiating combat, extends the remaining duration of maximum <color=#F74848>5</color> debuffs on the target by <color=#F74848>1</color> turn. Also applies <color=#F74848>1</color> stack of <buf ID=530572>[Instability III]</buf> to the target. This unit is considered a member of Electric Eel for <color=#F74848>2</color> turns.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [],
    "ids": [
     "2021083"
@@ -7149,6 +7271,26 @@
    ]
   },
   {
+   "name": "Ember Afterglow",
+   "effect": "At the start of its action, takes <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>0.2x</color> [Adele]'s weapon ATK on all parts. Stacks up to <color=#F74848>5</color> times; removed after triggering.",
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "weapon",
+     "u": "Scarlet Waltz",
+     "s": [
+      {
+       "k": "Weapon passive",
+       "n": "Ember Afterglow"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "531539"
+   ]
+  },
+  {
    "name": "Emergency Repair 1",
    "effect": "When action ends, repairs <color=#F74848>1</color> target within <color=#F74848>1</color> adjacent tile for <color=#F74848>0.6x</color> the Manipulator's Repair AMT.",
    "kind": "buff",
@@ -7240,7 +7382,7 @@
   {
    "name": "Energy Blockade",
    "effect": "Cannot gain AP. Cannot be dispelled.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [],
    "ids": [
     "2023069"
@@ -7474,7 +7616,7 @@
   {
    "name": "Evasion Boost",
    "effect": "Dodge Rate increases by <color=#F74848>15%</color> for this action. This effect is removed after this action.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -7503,6 +7645,16 @@
       {
        "k": "Neural Drive γ1",
        "n": "Terminator 1"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
+     "u": "Blightblade Ophelia",
+     "s": [
+      {
+       "k": "Neural Drive γ1",
+       "n": "Blade Frenzy 1"
       }
      ]
     },
@@ -7723,7 +7875,7 @@
   {
    "name": "Fate Hunt",
    "effect": "Active attacks cannot be retaliated. Hit Rate increases by <color=#F74848>15%</color>. After attacking, restores HP equal to <color=#F74848>25%</color> of DMG dealt to all intact parts. This effect is removed at the start of next turn.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -7947,7 +8099,7 @@
   {
    "name": "Fighting Spirit",
    "effect": "DMG Dealt increases by <color=#F74848>4%</color>, stacking up to <color=#F74848>6</color> times. Can be consumed to enhance [Sonya]'s skills.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -7975,7 +8127,7 @@
   {
    "name": "Fire Control Delay",
    "effect": "Each stack reduces Crit Rate and Crit DMG by <color=#F74848>3%</color>.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [
     {
      "t": "weapon",
@@ -8121,7 +8273,7 @@
   {
    "name": "Firewalk",
    "effect": "Final DMG taken reduces by <color=#F74848>50%</color>. After actively attacking, if this unit is on friendly <terrian ID=4003081 />, consumes the terrain effect and triggers <buf ID=900004>[Re-ATK]</buf>, allowing movement of <color=#F74848>2</color> tiles before attacking. This effect is removed at the end of turn.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [],
    "ids": [
     "5010061"
@@ -8920,7 +9072,7 @@
   {
    "name": "Flame Fusion",
    "effect": "While in <buf ID=2022502>[Bunker]</buf> state, can use Flamethrower to launch a <buf ID=900002>[Link Attack]</buf>, dealing <color=#F74848>0.3</color>x DMG. <color=#F74848>1</color> stack is removed upon triggering. Can stack up to <color=#F74848>2</color> times.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [],
    "ids": [
     "2022042"
@@ -8929,7 +9081,7 @@
   {
    "name": "Flame Surge",
    "effect": "Reduces AP cost of Flamethrower active attacks by <color=#F74848>1</color>, to a minimum of <color=#F74848>1</color> AP. Consumes <color=#F74848>1</color> stack upon triggering. Stacks up to <color=#F74848>2</color> times.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -9498,7 +9650,7 @@
   {
    "name": "Focus Fire",
    "effect": "[Link Attack] DMG increases by <color=#F74848>50%</color>. This effect is removed at the start of next action.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [],
    "ids": [
     "2020082"
@@ -9851,7 +10003,7 @@
   {
    "name": "GKD Mark",
    "effect": "When actively attacked, chance of being critically hit increases by <color=#F74848>15%</color> and Critical DMG taken increases by <color=#F74848>10%</color>. The attacker recovers <color=#F74848>1</color> AP after combat. This effect is removed upon triggering.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [],
    "ids": [
     "2021062"
@@ -9860,7 +10012,7 @@
   {
    "name": "GKD Stance",
    "effect": "Movement <color=#F74848>+1</color>. After attacking, inflicts <color=#F74848>1</color> stack of <buf ID=1021503>[Suppression]</buf> on the target, lasting for <color=#F74848>2</color> turns.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -9880,7 +10032,7 @@
   {
    "name": "GKD Support",
    "effect": "Movement increases by <color=#F74848>+1</color>. After initiating combat, inflicts <color=#F74848>1</color> stack of <buf ID=1021503>[Suppression]</buf> on the target. This unit is considered a member of GKD for <color=#F74848>2</color> turns.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [],
    "ids": [
     "2021081"
@@ -9909,7 +10061,7 @@
   {
    "name": "Global Repair Reduction",
    "effect": "Repair AMT Received reduces by <color=#F74848>25%</color>.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [
     {
      "t": "pilot",
@@ -9958,7 +10110,7 @@
   {
    "name": "Good Chance!",
    "effect": "The next active attack DMG increases by <color=#F74848>5%</color> for every <color=#F74848>1</color> AP consumed, up to <color=#F74848>40%</color>. This effect is removed after attacking.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [],
    "ids": [
     "1018041"
@@ -11094,6 +11246,16 @@
        "n": "Flame Dancer 4"
       }
      ]
+    },
+    {
+     "t": "weapon",
+     "u": "Scarlet Waltz",
+     "s": [
+      {
+       "k": "Weapon passive",
+       "n": "Ember Afterglow"
+      }
+     ]
     }
    ],
    "ids": [
@@ -11609,7 +11771,7 @@
   {
    "name": "Hope",
    "effect": "Final DMG increases by <color=#F74848>5%</color>, stacking up to <color=#F74848>3</color> times. This effect is removed at the end of the team turn.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -11658,7 +11820,7 @@
   {
    "name": "Hunter Mode",
    "effect": "DMG Dealt increases by <color=#F74848>30%</color> and Critical Hit chance increases by <color=#F74848>20%</color> while using Rail Gun. Critical Hit chance additionally increases by <color=#F74848>20%</color> against Boss units. Rail Gun skill range and AoE increase by <color=#F74848>+2</color> (<color=#F74848>+1</color> for <skill ID=401408>[Petal Storm]</skill> and <skill ID=401401>[Death Ray]</skill>). Movement decreases by <color=#F74848>-2</color> and Final DMG Taken increases by <color=#F74848>+100%</color>.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -13257,7 +13419,7 @@
   {
    "name": "Laceration",
    "effect": "DMG Taken from Chainsaw attack increases by <color=#F74848>5%</color>, stacking up to <color=#F74848>4</color> times. This effect is removed at the end of turn.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [
     {
      "t": "pilot",
@@ -13277,7 +13439,7 @@
   {
    "name": "Last Whisper",
    "effect": "Immune to all DMG. Cannot be repaired. After each active attack, triggers <buf ID=900004>[Re-ATK]</buf>, allowing movement of <color=#F74848>1</color> tile before attacking. This effect has no trigger limit while active and is removed at the end of turn. Gains <buf ID=2023069>[Energy Blockade]</buf> for <color=#F74848>1</color> turn after this effect is removed.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -14613,7 +14775,7 @@
   {
    "name": "Loyalty",
    "effect": "When [Audrey] is initiated combat against by assault or ranged weapons, if this unit is within <color=#F74848>3</color> adjacent tiles, activate <buf ID=900022>[Guard]</buf>. DMG taken is reduced by <color=#F74848>25%</color>. This effect is removed after triggering.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [],
    "ids": [
     "3013061"
@@ -14688,7 +14850,7 @@
   {
    "name": "Magnetic Buff",
    "effect": "Each stack: Final DMG dealt <color=#F74848>+2%</color>, Final DMG taken <color=#F74848>-2%</color>.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "weapon",
@@ -15279,6 +15441,26 @@
    ]
   },
   {
+   "name": "Morning Star's Gleam",
+   "effect": "DMG <color=#F74848>+2%</color>, up to <color=#F74848>10</color> stacks.",
+   "kind": "buff",
+   "carriers": [
+    {
+     "t": "weapon",
+     "u": "Starglow",
+     "s": [
+      {
+       "k": "Weapon passive",
+       "n": "Morning Star's Gleam"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "531509"
+   ]
+  },
+  {
    "name": "Move Again",
    "effect": "Can move again with remaining movement. Cannot attack after moving.",
    "kind": "other",
@@ -15705,7 +15887,7 @@
   {
    "name": "No Time to Lose",
    "effect": "When actively repairing with <color=#F74848>3</color> stacks, reduces the CD of <color=#F74848>1</color> repair skill by <color=#F74848>1</color> and gains <color=#F74848>1</color> AP, then removes all stacks. Can trigger <color=#F74848>1</color> time per turn.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "weapon",
@@ -15860,7 +16042,7 @@
   {
    "name": "Offense Boost",
    "effect": "DMG dealt increases by <color=#F74848>25%</color> for this action. This effect is removed after this action.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -16044,7 +16226,7 @@
   {
    "name": "Overheating",
    "effect": "Cannot use any active combat and command skills other than [Normal Attack]. [Overcharged Bullet] will not be gained nor consumed for <color=#F74848>1</color> turn. After exiting [Overheating] state, all [Overcharged Bullet] stacks will be removed.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [
     {
      "t": "pilot",
@@ -16793,7 +16975,7 @@
   {
    "name": "Phantom",
    "effect": "Ignores unit obstruction when moving.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -16883,6 +17065,16 @@
       {
        "k": "Neural Drive γ2",
        "n": "Binary Starflare 3"
+      }
+     ]
+    },
+    {
+     "t": "weapon",
+     "u": "Starglow",
+     "s": [
+      {
+       "k": "Weapon passive",
+       "n": "Morning Star's Gleam"
       }
      ]
     }
@@ -17115,7 +17307,7 @@
   {
    "name": "Predator Elite",
    "effect": "[Basic Attack] AP cost <color=#F74848>-1</color>. Removed when triggered or at the end of action.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -18009,7 +18201,7 @@
   {
    "name": "Razor Feather",
    "effect": "Chainsaw DMG Dealt increases by <color=#F74848>5%</color>, stacking up to <color=#F74848>5</color> times.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -18078,6 +18270,20 @@
       {
        "k": "Neural Link",
        "n": "Banishment"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
+     "u": "Blightblade Ophelia",
+     "s": [
+      {
+       "k": "Neural Drive β",
+       "n": "Mobile Warfare 3"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Mobile Warfare 4"
       }
      ]
     },
@@ -19096,6 +19302,28 @@
     },
     {
      "t": "pilot",
+     "u": "Blightblade Ophelia",
+     "s": [
+      {
+       "k": "Neural Link",
+       "n": "Mobile Warfare 1"
+      },
+      {
+       "k": "Neural Drive α",
+       "n": "Mobile Warfare 2"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Mobile Warfare 4"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Limit Breaking Aptamer 1"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
      "u": "Camilla",
      "s": [
       {
@@ -19225,6 +19453,28 @@
       {
        "k": "Neural Drive γ1",
        "n": "Mobile Warfare 4"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
+     "u": "Echo",
+     "s": [
+      {
+       "k": "Neural Link",
+       "n": "Rust"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Indiscriminate 1"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Indiscriminate 3"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Indiscriminate 4"
       }
      ]
     },
@@ -20162,6 +20412,16 @@
     },
     {
      "t": "st",
+     "u": "Jormungandr",
+     "s": [
+      {
+       "k": "Module",
+       "n": "Predator Module"
+      }
+     ]
+    },
+    {
+     "t": "st",
      "u": "Odysseus",
      "s": [
       {
@@ -20227,6 +20487,16 @@
       {
        "k": "Weapon passive",
        "n": "Re-Slash"
+      }
+     ]
+    },
+    {
+     "t": "weapon",
+     "u": "Phantom Pain",
+     "s": [
+      {
+       "k": "Weapon passive",
+       "n": "Endless Blade Song"
       }
      ]
     },
@@ -21212,7 +21482,7 @@
   {
    "name": "Resonance Pulse",
    "effect": "After being actively attacked or repaired by Martini, the part with lowest HP receives <color=#F74848>0.3x</color> Martini's Manipulator Repair AMT as [Fixed DMG]. This effect is removed after triggering.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [
     {
      "t": "pilot",
@@ -21735,6 +22005,15 @@
    ]
   },
   {
+   "name": "Second Chance",
+   "effect": "If a chance-based effect fails its activation check, performs one additional check with the same probability.",
+   "kind": "other",
+   "carriers": [],
+   "ids": [
+    "900191"
+   ]
+  },
+  {
    "name": "Self-Sustain",
    "effect": "All enemies on the battlefield gain AP Regen +3, and deployed units are enhanced from 2 Tracers to 1 DL Captain.",
    "boss": true,
@@ -21855,7 +22134,7 @@
   {
    "name": "Sentry Mod",
    "effect": "Before performing <buf ID=900002>[Link Attack]</buf>, DMG dealt increases by <color=#F74848>5%</color> and Critical Hit chance increases by <color=#F74848>2%</color>, stacking up to <color=#F74848>5</color> times, lasting for <color=#F74848>2</color> turns.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "st",
@@ -22181,7 +22460,7 @@
   {
    "name": "Shrewdness",
    "effect": "For each <color=#F74848>1</color> stack, increases Flamethrower ATK and Repair AMT by <color=#F74848>2%</color>, stacking up to <color=#F74848>15</color> times.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -22676,7 +22955,7 @@
   {
    "name": "Steady Guard",
    "effect": "Final DMG taken is reduced by <color=#F74848>50%</color>. This effect is removed after triggering.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -23224,7 +23503,7 @@
   {
    "name": "Structural Damage",
    "effect": "When [Hardaway] actively attacks this unit with Rocket Launchers, Critical Hit chance increases by <color=#F74848>3%</color> for each <color=#F74848>1</color> stack, stacking up to <color=#F74848>10</color> times. If a critical hit occurs, causes this target to receive <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>0.05x</color> Rocket Launcher ATK for <color=#F74848>3</color> times after combat. The <buf ID=900017>[Fixed DMG]</buf> effect does not stack. This effect lasts for <color=#F74848>2</color> turns and can stack up to <color=#F74848>10</color> times.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [
     {
      "t": "pilot",
@@ -23274,7 +23553,7 @@
   {
    "name": "Structural Instability",
    "effect": "When actively attacked in combat, Final DMG taken increases by <color=#F74848>30%</color> and the attacker ignores all standard DMG Reduction effects. This effect is removed upon triggering.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [],
    "ids": [
     "2021050"
@@ -23374,7 +23653,7 @@
   {
    "name": "Suppression",
    "effect": "Armor reduced by <color=#F74848>4%</color>, chance of receiving a critical hit increased by <color=#F74848>2%</color>, stacking up to <color=#F74848>5</color> times, lasting for <color=#F74848>2</color> turns.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [
     {
      "t": "pilot",
@@ -24824,7 +25103,7 @@
   {
    "name": "Thermal Corrosion",
    "effect": "When actively attacked, this unit takes <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>15%</color> of the [Alena]'s Shield arm's max HP to all parts after combat. This effect can trigger up to <color=#F74848>5</color> times and is removed after <color=#F74848>1</color> turn.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [],
    "ids": [
     "2022084"
@@ -24924,7 +25203,7 @@
   {
    "name": "Tiger King Resilience",
    "effect": "Next attack AP cost is reduced by <color=#F74848>-2</color>, to a minimum of <color=#F74848>1</color> AP. DMG taken from [Retaliation] reduces by 30%. This effect is removed after actively attacking.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -24944,7 +25223,7 @@
   {
    "name": "Tiger Might",
    "effect": "Critical Hit chance and Dodge Rate increase by <color=#F74848>3%</color> per stack.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -25112,6 +25391,26 @@
    "carriers": [],
    "ids": [
     "guide:tracing-mark"
+   ]
+  },
+  {
+   "name": "Transcendence",
+   "effect": "Final DMG Dealt increases by <color=#F74848>5%</color>, Final DMG Taken reduces by <color=#F74848>20%</color>, stacking up to <color=#F74848>3</color> times. Removed at the end of action.",
+   "kind": "buff",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Blightblade Ophelia",
+     "s": [
+      {
+       "k": "Neural Drive γ1",
+       "n": "Blade Frenzy 4"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "1024362"
    ]
   },
   {
@@ -25689,7 +25988,7 @@
   {
    "name": "Undying",
    "effect": "Body is immune to <buf ID=900109>[Execution]</buf> effect. When any part suffers overdamage, triggers <buf ID=900003>[Guts]</buf>, locking at <color=#F74848>1</color> HP. Consumes <color=#F74848>1</color> stack upon activation. Stacks up to a maximum of <color=#F74848>3</color> times.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -25841,7 +26140,7 @@
   {
    "name": "Vengeful Edge",
    "effect": "When [Maat] uses [Splitter], [Severance] or [Thorn Annihilation], each stack increases hit count by <color=#F74848>1</color>.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [
     {
      "t": "pilot",
@@ -26379,7 +26678,7 @@
   {
    "name": "War Flame",
    "effect": "DMG taken is reduced by <color=#F74848>3%</color>, stacking up to <color=#F74848>6</color> times. When possessing <color=#F74848>4</color> or more stacks, can use command skill <skill ID=2022511>[Rapid Raid]</skill>.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",

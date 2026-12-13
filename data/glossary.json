@@ -496,6 +496,10 @@
    "name": "Stealth III",
    "effect": "Cannot be targeted by active attacks. [Stealth] is forcibly removed when actively attacking, being attacked and taking damage, or if enemies exist within 1 adjacent tile."
   },
+  "623152": {
+   "name": "Ammo Jam",
+   "effect": "After actively attacking with a Tactical Weapon, all of its own Tactical Weapons enter Reload and it takes <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>5%</color> of its max HP. Removed after triggering. Lasts <color=#F74848>1</color> turn."
+  },
   "623076": {
    "name": "Countercharge",
    "effect": "Upon gaining 6 stacks, restores 15% HP to all parts and 1 AP after combat. Removes all stacks after triggering. Can only trigger 1 time per turn."
