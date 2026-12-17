@@ -477,8 +477,14 @@
      "s": [
       {
        "k": "Boss skill",
-       "n": "Ambusher",
+       "n": "Focused Breakthrough",
        "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 2
+        },
         {
          "m": "AC",
          "n": 6,
@@ -489,8 +495,14 @@
       },
       {
        "k": "Boss skill",
-       "n": "Focused Breakthrough",
+       "n": "Ambusher",
        "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 2
+        },
         {
          "m": "AC",
          "n": 6,
@@ -1053,6 +1065,35 @@
    ],
    "ids": [
     "boss-anger"
+   ]
+  },
+  {
+   "name": "Annihilation Mark",
+   "effect": "Unable to receive repairs.",
+   "boss": true,
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "IDT Shin Sagara",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Annihilator",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-annihilation-mark"
    ]
   },
   {
@@ -2114,6 +2155,24 @@
     },
     {
      "t": "boss",
+     "u": "Morgana",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Backup Shield",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
      "u": "Skysweep",
      "s": [
       {
@@ -2582,6 +2641,24 @@
    "carriers": [
     {
      "t": "boss",
+     "u": "Eller",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Rookie on the Road",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
      "u": "Hayato",
      "s": [
       {
@@ -2911,10 +2988,28 @@
   },
   {
    "name": "Burning Terrain",
-   "effect": "Deals [Fixed DMG] equal to 12% of Max HP to enemies that remain on this tile.",
+   "effect": "Deals [Fixed DMG] equal to 12% of Max HP to all parts of enemies that remain on this tile.",
    "boss": true,
    "kind": "debuff",
    "carriers": [
+    {
+     "t": "boss",
+     "u": "Eller",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Multi-Lock",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 1
+        }
+       ]
+      }
+     ]
+    },
     {
      "t": "boss",
      "u": "Hayato",
@@ -3170,11 +3265,11 @@
    "carriers": [
     {
      "t": "pilot",
-     "u": "Lexuan",
+     "u": "Zheng Lexuan",
      "s": [
       {
        "k": "Neural Drive γ2",
-       "n": "Zone Contract 3"
+       "n": "Zone Coordination 3"
       }
      ]
     }
@@ -3400,11 +3495,11 @@
    "carriers": [
     {
      "t": "weapon",
-     "u": "Delicate",
+     "u": "Opulence",
      "s": [
       {
        "k": "Weapon passive",
-       "n": "Now You See It"
+       "n": "Ethereal Presence"
       }
      ]
     }
@@ -3760,6 +3855,12 @@
        "w": [
         {
          "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 1
+        },
+        {
+         "m": "AC",
          "n": 5,
          "name": "Empty Promise",
          "slot": 3
@@ -4046,6 +4147,60 @@
     },
     {
      "t": "boss",
+     "u": "Aiden",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Turbo Thrust",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 2
+        },
+        {
+         "m": "AC",
+         "n": 6,
+         "name": "Longest Night",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Genovese",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Underworld Godfather",
+       "w": [
+        {
+         "m": "AC",
+         "n": 12,
+         "name": "Ride or Die",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "War Trampling",
+       "w": [
+        {
+         "m": "CO",
+         "n": 7,
+         "name": "Rule of Violence",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
      "u": "Heinz",
      "s": [
       {
@@ -4147,24 +4302,6 @@
          "n": 5,
          "name": "End of the World",
          "slot": 1
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "boss",
-     "u": "Aiden",
-     "s": [
-      {
-       "k": "Boss skill",
-       "n": "Turbo Thrust",
-       "w": [
-        {
-         "m": "AC",
-         "n": 6,
-         "name": "Longest Night",
-         "slot": 3
         }
        ]
       }
@@ -4754,24 +4891,6 @@
     },
     {
      "t": "boss",
-     "u": "Genovese",
-     "s": [
-      {
-       "k": "Boss skill",
-       "n": "War Trampling",
-       "w": [
-        {
-         "m": "CO",
-         "n": 7,
-         "name": "Rule of Violence",
-         "slot": 4
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "boss",
      "u": "Castilla",
      "s": [
       {
@@ -5013,11 +5132,11 @@
    "carriers": [
     {
      "t": "pilot",
-     "u": "Lexuan",
+     "u": "Zheng Lexuan",
      "s": [
       {
        "k": "Neural Link",
-       "n": "Fighting Spirit"
+       "n": "Fighting Heart"
       }
      ]
     }
@@ -5095,11 +5214,11 @@
    "carriers": [
     {
      "t": "pilot",
-     "u": "Lexuan",
+     "u": "Zheng Lexuan",
      "s": [
       {
        "k": "Neural Link",
-       "n": "Fighting Spirit"
+       "n": "Fighting Heart"
       }
      ]
     },
@@ -6042,11 +6161,11 @@
     },
     {
      "t": "weapon",
-     "u": "Firework Scalpel",
+     "u": "Thermal Scalpel",
      "s": [
       {
        "k": "Weapon passive",
-       "n": "Iterative Theory"
+       "n": "Theoretical Iteration"
       }
      ]
     },
@@ -6338,6 +6457,36 @@
    ],
    "ids": [
     "7101203"
+   ],
+   "fam": "dmg down"
+  },
+  {
+   "name": "DMG Down III",
+   "effect": "DMG Dealt -100%.",
+   "boss": true,
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Keller",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Preparedness",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 1
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-dmg-down-iii"
    ],
    "fam": "dmg down"
   },
@@ -6899,6 +7048,24 @@
    "carriers": [
     {
      "t": "boss",
+     "u": "Taio",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Time to Hunt",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
      "u": "Blazetrudge",
      "s": [
       {
@@ -6922,6 +7089,18 @@
       {
        "k": "Boss skill",
        "n": "Imprisoning Shot",
+       "w": [
+        {
+         "m": "AC",
+         "n": 10,
+         "name": "Submerged Era",
+         "slot": 2
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Hunter's Scent",
        "w": [
         {
          "m": "AC",
@@ -6963,7 +7142,7 @@
     },
     {
      "t": "weapon",
-     "u": "Mirage Haze",
+     "u": "Phantom Glow",
      "s": [
       {
        "k": "Weapon passive",
@@ -7242,6 +7421,76 @@
    ]
   },
   {
+   "name": "Electromagnetic Roar - EX",
+   "effect": "Can only trigger Flurry Strike with [Berserk Mode]. Uses a Rail Gun to attack all targets within a 3x5-tile area, dealing 1.0x AoE DMG. Inflicts [Weapon Inhibition] on targets hit. Deals 50% increased damage to targets with [Prey Brand].",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Skysweep",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Hunter's Scent",
+       "w": [
+        {
+         "m": "AC",
+         "n": 10,
+         "name": "Submerged Era",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-electromagnetic-roar-ex"
+   ]
+  },
+  {
+   "name": "EM Shield Matrix",
+   "effect": "If an allied unit remains on this tile, removes [Lock] and [Lock Boost] from that unit, this terrain has the highest priority.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Ridgewald",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Observational Strike",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Hunting Line",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-em-shield-matrix"
+   ]
+  },
+  {
    "name": "Embedded Splinter",
    "effect": "After being attacked and taking damage, destroys a random part.",
    "boss": true,
@@ -7301,15 +7550,15 @@
      "s": [
       {
        "k": "Neural Drive γ1",
-       "n": "Emergency Repair 2"
+       "n": "Salvage Repair 2"
       },
       {
        "k": "Neural Drive γ1",
-       "n": "Emergency Repair 3"
+       "n": "Salvage Repair 3"
       },
       {
        "k": "Neural Drive γ1",
-       "n": "Emergency Repair 4"
+       "n": "Salvage Repair 4"
       }
      ]
     }
@@ -7481,10 +7730,28 @@
   },
   {
    "name": "Enfeebled",
-   "effect": "DMG Dealt -30%, DMG Taken +30%. Can stack.",
+   "effect": "Final DMG dealt to [Taio] decreased by 50% and Final DMG received from [Taio] increased by 50% for 1 turn.",
    "boss": true,
    "kind": "debuff",
    "carriers": [
+    {
+     "t": "boss",
+     "u": "Taio",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Will to Survive",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
     {
      "t": "boss",
      "u": "Ridgewald",
@@ -7718,11 +7985,11 @@
     },
     {
      "t": "weapon",
-     "u": "Delicate",
+     "u": "Opulence",
      "s": [
       {
        "k": "Weapon passive",
-       "n": "Now You See It"
+       "n": "Ethereal Presence"
       }
      ]
     },
@@ -7870,6 +8137,35 @@
    "carriers": [],
    "ids": [
     "5009502"
+   ]
+  },
+  {
+   "name": "Far-Fire Command",
+   "effect": "Summons an off-field strike, dealing [Fixed DMG] equal to 20% of Max HP to all enemy units within 1 ring of the target, and applies 1 stack of [Lock Boost] to the target.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Ridgewald",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Hunting Line",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-far-fire-command"
    ]
   },
   {
@@ -8358,19 +8654,19 @@
      "s": [
       {
        "k": "Talent",
-       "n": "Good Medicine Tastes Bitter"
+       "n": "Bitter Cure"
       },
       {
        "k": "Neural Link",
-       "n": "Emergency Dose"
+       "n": "Critical Dose"
       },
       {
        "k": "Neural Drive γ2",
-       "n": "False Doctor 1"
+       "n": "Deceiver 1"
       },
       {
        "k": "Neural Drive γ2",
-       "n": "False Doctor 2"
+       "n": "Deceiver 2"
       }
      ]
     },
@@ -8440,7 +8736,7 @@
      "s": [
       {
        "k": "Module",
-       "n": "Wayward Engine"
+       "n": "Vector Beam Drive"
       }
      ]
     },
@@ -8495,6 +8791,336 @@
       {
        "k": "Weapon passive",
        "n": "Oath"
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Eller",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Multi-Lock",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 1
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Periphery Bombing",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 1
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Rookie on the Road",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 1
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Random Settlement",
+       "w": [
+        {
+         "m": "AC",
+         "n": 7,
+         "name": "Lost in the Desert",
+         "slot": 3
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Targeted Settlement",
+       "w": [
+        {
+         "m": "AC",
+         "n": 7,
+         "name": "Lost in the Desert",
+         "slot": 3
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "The Reaping",
+       "w": [
+        {
+         "m": "AC",
+         "n": 7,
+         "name": "Lost in the Desert",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Aiden",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Focused Breakthrough",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 2
+        },
+        {
+         "m": "AC",
+         "n": 6,
+         "name": "Longest Night",
+         "slot": 3
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Ambusher",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 2
+        },
+        {
+         "m": "AC",
+         "n": 6,
+         "name": "Longest Night",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Morgana",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Armor-Crushing Strike",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 3
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Shackling Shot",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 3
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Shield Detonation",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Ridgewald",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Hunting Line",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Heart of Thorns",
+       "w": [
+        {
+         "m": "CO",
+         "n": 15,
+         "name": "Hidden Motives",
+         "slot": 1
+        },
+        {
+         "m": "CO",
+         "n": 11,
+         "name": "Storm From the Sea",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "IDT Shin Sagara",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Hunter",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Annihilator",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Absolute Flame",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Blazing Trail",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Flameburst",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Inferno",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Ashen Wasteland",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Scorched Fury",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Cluster Blast",
+       "w": [
+        {
+         "m": "CO",
+         "n": 10,
+         "name": "As the Stars Entwine",
+         "slot": 3
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "An Eye For An Eye",
+       "w": [
+        {
+         "m": "CO",
+         "n": 10,
+         "name": "As the Stars Entwine",
+         "slot": 3
+        }
+       ]
       }
      ]
     },
@@ -8571,78 +9197,6 @@
          "n": 9,
          "name": "The Savage Law",
          "slot": 4
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "boss",
-     "u": "Eller",
-     "s": [
-      {
-       "k": "Boss skill",
-       "n": "Random Settlement",
-       "w": [
-        {
-         "m": "AC",
-         "n": 7,
-         "name": "Lost in the Desert",
-         "slot": 3
-        }
-       ]
-      },
-      {
-       "k": "Boss skill",
-       "n": "Targeted Settlement",
-       "w": [
-        {
-         "m": "AC",
-         "n": 7,
-         "name": "Lost in the Desert",
-         "slot": 3
-        }
-       ]
-      },
-      {
-       "k": "Boss skill",
-       "n": "The Reaping",
-       "w": [
-        {
-         "m": "AC",
-         "n": 7,
-         "name": "Lost in the Desert",
-         "slot": 3
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "boss",
-     "u": "Aiden",
-     "s": [
-      {
-       "k": "Boss skill",
-       "n": "Ambusher",
-       "w": [
-        {
-         "m": "AC",
-         "n": 6,
-         "name": "Longest Night",
-         "slot": 3
-        }
-       ]
-      },
-      {
-       "k": "Boss skill",
-       "n": "Focused Breakthrough",
-       "w": [
-        {
-         "m": "AC",
-         "n": 6,
-         "name": "Longest Night",
-         "slot": 3
         }
        ]
       }
@@ -8824,60 +9378,6 @@
     },
     {
      "t": "boss",
-     "u": "Ridgewald",
-     "s": [
-      {
-       "k": "Boss skill",
-       "n": "Heart of Thorns",
-       "w": [
-        {
-         "m": "CO",
-         "n": 15,
-         "name": "Hidden Motives",
-         "slot": 1
-        },
-        {
-         "m": "CO",
-         "n": 11,
-         "name": "Storm From the Sea",
-         "slot": 3
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "boss",
-     "u": "Meritus",
-     "s": [
-      {
-       "k": "Boss skill",
-       "n": "Cluster Blast",
-       "w": [
-        {
-         "m": "CO",
-         "n": 10,
-         "name": "As the Stars Entwine",
-         "slot": 3
-        }
-       ]
-      },
-      {
-       "k": "Boss skill",
-       "n": "An Eye For An Eye",
-       "w": [
-        {
-         "m": "CO",
-         "n": 10,
-         "name": "As the Stars Entwine",
-         "slot": 3
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "boss",
      "u": "Liliya",
      "s": [
       {
@@ -8971,6 +9471,24 @@
       {
        "k": "Weapon passive",
        "n": "Piercing Flame Stream"
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Blazing Trail",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
       }
      ]
     },
@@ -9076,6 +9594,95 @@
    "carriers": [],
    "ids": [
     "2022042"
+   ]
+  },
+  {
+   "name": "Flame Siphon",
+   "effect": "For each enemy unit that triggers [Magnetic Flame Terrain], [Meritus] restores 5% HP.",
+   "boss": true,
+   "kind": "buff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Absolute Flame",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Blazing Trail",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Flameburst",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Inferno",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Ashen Wasteland",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Scorched Fury",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-flame-siphon"
    ]
   },
   {
@@ -9325,15 +9932,15 @@
     },
     {
      "t": "pilot",
-     "u": "Wataru",
+     "u": "Wataru Ikusabe",
      "s": [
       {
        "k": "Neural Drive γ2",
-       "n": "Hero of Soukaizan 1"
+       "n": "Hero of Sokai Mountain 1"
       },
       {
        "k": "Neural Drive γ2",
-       "n": "Hero of Soukaizan 3"
+       "n": "Hero of Sokai Mountain 3"
       }
      ]
     },
@@ -9660,7 +10267,7 @@
    "name": "Focused Breakthrough",
    "effect": "Prioritized by enemy units other than Aiden. When actively attacked by enemy units other than Aiden, Aiden gains 5 stacks of [Advantage].",
    "boss": true,
-   "kind": "debuff",
+   "kind": "buff",
    "carriers": [
     {
      "t": "boss",
@@ -9670,6 +10277,12 @@
        "k": "Boss skill",
        "n": "Focused Breakthrough",
        "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 2
+        },
         {
          "m": "AC",
          "n": 6,
@@ -9781,6 +10394,47 @@
    ]
   },
   {
+   "name": "Fortified Barrier",
+   "effect": "DMG Taken -10%. Stacks up to 10 times. Removed when action ends.",
+   "boss": true,
+   "kind": "buff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Ashen Wasteland",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Scorched Fury",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-fortified-barrier"
+   ]
+  },
+  {
    "name": "Fortify",
    "effect": "DMG Dealt +5%, DMG Taken -5%. Stacks up to 99 times.",
    "boss": true,
@@ -9837,6 +10491,35 @@
    ],
    "ids": [
     "boss-fortify"
+   ]
+  },
+  {
+   "name": "Frenzied Discipline",
+   "effect": "When possessing [Combat Focus], consumes [Combat Focus], and uses a Machine Gun to deal 2.0x DMG to the target, inflicting [Crash] on the target. Lasts for 1 turn. After combat, repairs HP of all parts by 10% of damage dealt. Can repair 1 part. Then, immediately switches Two-Handed Weapon and triggers [Re-Act].",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Genovese",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Underworld Godfather",
+       "w": [
+        {
+         "m": "AC",
+         "n": 12,
+         "name": "Ride or Die",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-frenzied-discipline"
    ]
   },
   {
@@ -10127,13 +10810,42 @@
      "s": [
       {
        "k": "Neural Link",
-       "n": "Poison Cast"
+       "n": "Toxic Throw"
       }
      ]
     }
    ],
    "ids": [
     "5009501"
+   ]
+  },
+  {
+   "name": "Great Eagle Offensive",
+   "effect": "Uses a Missile Launcher to attack all targets with [Lock]. Each missile deals 0.8x DMG to the part hit and Splash DMG equal to 50% of this damage to other parts. Applies [Lock Boost] to targets hit. Attacks 5 times in total, prioritizing targets that have not been attacked.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Ridgewald",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Hunting Line",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-great-eagle-offensive"
    ]
   },
   {
@@ -10724,6 +11436,47 @@
    ]
   },
   {
+   "name": "Guarded",
+   "effect": "Protects allies within 1 adjacent tile from specific weapon types.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Skysweep",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Imprisoning Shot",
+       "w": [
+        {
+         "m": "AC",
+         "n": 10,
+         "name": "Submerged Era",
+         "slot": 2
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Hunter's Scent",
+       "w": [
+        {
+         "m": "AC",
+         "n": 10,
+         "name": "Submerged Era",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-guarded"
+   ]
+  },
+  {
    "name": "Guggle",
    "effect": "[Sapientia]'s personal ST that is deployed automatically when entering the battlefield, possesses skills [Super Guggle!], [Guggle's Grand Plan!], [Guggle's Encouragement!] and [Guggle's Star Shift!].",
    "kind": "other",
@@ -10774,6 +11527,35 @@
    "carriers": [],
    "ids": [
     "5008941"
+   ]
+  },
+  {
+   "name": "Guidance Mark",
+   "effect": "Guidance Protocol Track Target",
+   "boss": true,
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "IDT Shin Sagara",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Guidance Protocol",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-guidance-mark"
    ]
   },
   {
@@ -11291,11 +12073,11 @@
    "carriers": [
     {
      "t": "pilot",
-     "u": "Wataru",
+     "u": "Wataru Ikusabe",
      "s": [
       {
        "k": "Neural Drive γ2",
-       "n": "Hero of Soukaizan 3"
+       "n": "Hero of Sokai Mountain 3"
       }
      ]
     }
@@ -11359,6 +12141,47 @@
     "1016502"
    ],
    "fam": "heroism"
+  },
+  {
+   "name": "High-Explosive Shell",
+   "effect": "When Snipers are in combat, deals [Fixed DMG] equal to 5% of the target's Max HP to all parts of the target after combat. When Snipers engage in a Link Attack, this effect can stack.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "IDT Shin Sagara",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Hunter",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Annihilator",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-high-explosive-shell"
+   ]
   },
   {
    "name": "High-Level Sanction",
@@ -11618,11 +12441,11 @@
     },
     {
      "t": "pilot",
-     "u": "Lexuan",
+     "u": "Zheng Lexuan",
      "s": [
       {
        "k": "Neural Link",
-       "n": "Fighting Spirit"
+       "n": "Fighting Heart"
       }
      ]
     }
@@ -11775,11 +12598,11 @@
    "carriers": [
     {
      "t": "pilot",
-     "u": "Wataru",
+     "u": "Wataru Ikusabe",
      "s": [
       {
        "k": "Neural Drive γ2",
-       "n": "Hero of Soukaizan 4"
+       "n": "Hero of Sokai Mountain 4"
       }
      ]
     }
@@ -11930,6 +12753,35 @@
    ]
   },
   {
+   "name": "Hunting Mark",
+   "effect": "DMG Taken +50%.",
+   "boss": true,
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "IDT Shin Sagara",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Hunter",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-hunting-mark"
+   ]
+  },
+  {
    "name": "Hunting Mode",
    "effect": "After actively attacking, inflicts [Prey Brand] on the target hit. At start of action, restores 5% of Max HP to all parts and repairs destroyed parts, triggering [Balance].",
    "boss": true,
@@ -11965,6 +12817,35 @@
    "carriers": [],
    "ids": [
     "900119"
+   ]
+  },
+  {
+   "name": "Hyperpressure Overload - EX",
+   "effect": "Uses a Heavy Machine Gun to deal 1x DMG to all targets within attack range. Applies [Pollution] to targets hit, lasting for 2 turns.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Hyperpressure Overload",
+       "w": [
+        {
+         "m": "AC",
+         "n": 7,
+         "name": "Lost in the Desert",
+         "slot": 1
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-hyperpressure-overload-ex"
    ]
   },
   {
@@ -12132,28 +13013,6 @@
     },
     {
      "t": "pilot",
-     "u": "Lexuan",
-     "s": [
-      {
-       "k": "Neural Drive γ1",
-       "n": "Perfect Position 1"
-      },
-      {
-       "k": "Neural Drive γ1",
-       "n": "Perfect Position 2"
-      },
-      {
-       "k": "Neural Drive γ1",
-       "n": "Perfect Position 3"
-      },
-      {
-       "k": "Neural Drive γ1",
-       "n": "Perfect Position 4"
-      }
-     ]
-    },
-    {
-     "t": "pilot",
      "u": "Marcus",
      "s": [
       {
@@ -12243,6 +13102,28 @@
     {
      "t": "pilot",
      "u": "William",
+     "s": [
+      {
+       "k": "Neural Drive γ1",
+       "n": "Perfect Position 1"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Perfect Position 2"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Perfect Position 3"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Perfect Position 4"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
+     "u": "Zheng Lexuan",
      "s": [
       {
        "k": "Neural Drive γ1",
@@ -12438,7 +13319,7 @@
     },
     {
      "t": "weapon",
-     "u": "Mirage Haze",
+     "u": "Phantom Glow",
      "s": [
       {
        "k": "Weapon passive",
@@ -12552,6 +13433,35 @@
    ],
    "ids": [
     "5006052"
+   ]
+  },
+  {
+   "name": "Imprisoning Shot - EX",
+   "effect": "Uses a Shotgun to attack a target, dealing 1x DMG, and applies [Drive Overload] to the target hit. If there are other enemy units within 1 ring around the target, uses the opposite Arm to execute this skill on them again.\nThis attack cannot be [Guarded].",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Skysweep",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Hunter's Scent",
+       "w": [
+        {
+         "m": "AC",
+         "n": 10,
+         "name": "Submerged Era",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-imprisoning-shot-ex"
    ]
   },
   {
@@ -12678,6 +13588,47 @@
     "50105026"
    ],
    "fam": "indulgence"
+  },
+  {
+   "name": "Inefficient Repair",
+   "effect": "Repair AMT Received -50%.",
+   "boss": true,
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Flameburst",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Ashen Wasteland",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-inefficient-repair"
+   ]
   },
   {
    "name": "Infiltrator",
@@ -13493,6 +14444,36 @@
    "carriers": [
     {
      "t": "boss",
+     "u": "Eller",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Periphery Bombing",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 1
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Rookie on the Road",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
      "u": "Hayato",
      "s": [
       {
@@ -13716,7 +14697,7 @@
      "s": [
       {
        "k": "Neural Link",
-       "n": "Pincer Tactics"
+       "n": "Coordinated Tactics"
       }
      ]
     },
@@ -13825,32 +14806,6 @@
       {
        "k": "Neural Link",
        "n": "Synchronized Command"
-      }
-     ]
-    },
-    {
-     "t": "pilot",
-     "u": "Lexuan",
-     "s": [
-      {
-       "k": "Talent",
-       "n": "Saturated Fire"
-      },
-      {
-       "k": "Neural Link",
-       "n": "CEC 1"
-      },
-      {
-       "k": "Neural Drive β",
-       "n": "CEC 3"
-      },
-      {
-       "k": "Neural Drive γ2",
-       "n": "Zone Contract 1"
-      },
-      {
-       "k": "Neural Drive γ2",
-       "n": "Zone Contract 3"
       }
      ]
     },
@@ -14092,6 +15047,32 @@
     },
     {
      "t": "pilot",
+     "u": "Zheng Lexuan",
+     "s": [
+      {
+       "k": "Talent",
+       "n": "Saturation Fire"
+      },
+      {
+       "k": "Neural Link",
+       "n": "CEC 1"
+      },
+      {
+       "k": "Neural Drive β",
+       "n": "CEC 3"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Zone Coordination 1"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Zone Coordination 3"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
      "u": "Alyson",
      "s": [
       {
@@ -14264,11 +15245,11 @@
     },
     {
      "t": "st",
-     "u": "Bawang",
+     "u": "BAWANG",
      "s": [
       {
        "k": "Module",
-       "n": "Sentry Mod"
+       "n": "Genmon Magnetic Pole Engine · Jing"
       }
      ]
     },
@@ -14304,15 +15285,15 @@
     },
     {
      "t": "weapon",
-     "u": "Delicate",
+     "u": "Opulence",
      "s": [
       {
        "k": "Weapon passive",
-       "n": "Advance and Assault"
+       "n": "Aggressive Advance"
       },
       {
        "k": "Weapon passive",
-       "n": "Now You See It"
+       "n": "Ethereal Presence"
       }
      ]
     },
@@ -14757,10 +15738,81 @@
        "n": "Agitated Resolve"
       }
      ]
+    },
+    {
+     "t": "boss",
+     "u": "Ridgewald",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Observational Strike",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Hunting Line",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 4
+        }
+       ]
+      }
+     ]
     }
    ],
    "ids": [
     "4008509"
+   ]
+  },
+  {
+   "name": "Lock Boost",
+   "effect": "DMG Taken +50%. Percentage Fixed DMG Taken +100%. Stacks. Removed after staying on [EM Shield Matrix].",
+   "boss": true,
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Ridgewald",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Observational Strike",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Hunting Line",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-lock-boost"
    ]
   },
   {
@@ -14868,6 +15920,177 @@
    ]
   },
   {
+   "name": "Magnetic Flame Terrain",
+   "effect": "Deals 15% of Max HP as [Fixed DMG] to all parts of enemy units that remain on this tile. Has high terrain priority.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Absolute Flame",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Blazing Trail",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Flameburst",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Inferno",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Ashen Wasteland",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Scorched Fury",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-magnetic-flame-terrain"
+   ]
+  },
+  {
+   "name": "Magnetic Flame Terrain v1",
+   "effect": "Deals [Fixed DMG] equal to 12% of Max HP to all parts of enemies that remain on this tile, and applies [Inefficient Repair], lasting for 2 turns. Has a high terrain priority.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Flameburst",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Ashen Wasteland",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-magnetic-flame-terrain-v1"
+   ]
+  },
+  {
+   "name": "Magnetic Flame Terrain v2",
+   "effect": "Deals [Fixed DMG] equal to 12% of Max HP to all parts of enemies that remain on this tile, and applies [Maintenance Inhibition], lasting for 2 turns. Has a high terrain priority.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Inferno",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Scorched Fury",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-magnetic-flame-terrain-v2"
+   ]
+  },
+  {
    "name": "Magnetic Lock",
    "effect": "Can be targeted by enemy [Vengeance Strike] and [Vengeance Strike β].",
    "kind": "debuff",
@@ -14936,6 +16159,47 @@
    "carriers": [],
    "ids": [
     "6008041"
+   ]
+  },
+  {
+   "name": "Maintenance Inhibition",
+   "effect": "Unable to receive repairs. Parts cannot be fixed.",
+   "boss": true,
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Inferno",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Scorched Fury",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-maintenance-inhibition"
    ]
   },
   {
@@ -15403,7 +16667,7 @@
    "name": "Morale",
    "effect": "Stacks up to 8 times. At full stacks, dispels all negative effects from self, cannot be inflicted with negative effects, and grants [Guts] to all parts, which is removed after 2 actions. If both [Presence] and [Morale] are at full stacks, DMG Dealt +50%, Final DMG Taken -50%, and gains 1 Re-Act.",
    "boss": true,
-   "kind": "other",
+   "kind": "buff",
    "carriers": [
     {
      "t": "boss",
@@ -15664,6 +16928,24 @@
    "carriers": [
     {
      "t": "boss",
+     "u": "Morgana",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Shackling Shot",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
      "u": "Douglas",
      "s": [
       {
@@ -15891,11 +17173,11 @@
    "carriers": [
     {
      "t": "weapon",
-     "u": "Delicate",
+     "u": "Opulence",
      "s": [
       {
        "k": "Weapon passive",
-       "n": "Now You See It"
+       "n": "Ethereal Presence"
       }
      ]
     }
@@ -16127,31 +17409,31 @@
    "carriers": [
     {
      "t": "pilot",
-     "u": "Lexuan",
+     "u": "Zheng Lexuan",
      "s": [
       {
        "k": "Talent",
-       "n": "Saturated Fire"
+       "n": "Saturation Fire"
       },
       {
        "k": "Neural Link",
-       "n": "Overcharged Firepower"
+       "n": "Firepower Fulcrum"
       },
       {
        "k": "Neural Link",
-       "n": "Fighting Spirit"
+       "n": "Fighting Heart"
       },
       {
        "k": "Neural Link",
-       "n": "Determination"
+       "n": "Determined Mind"
       },
       {
        "k": "Neural Drive γ2",
-       "n": "Zone Contract 2"
+       "n": "Zone Coordination 2"
       },
       {
        "k": "Neural Drive γ2",
-       "n": "Zone Contract 4"
+       "n": "Zone Coordination 4"
       }
      ]
     },
@@ -16230,11 +17512,11 @@
    "carriers": [
     {
      "t": "pilot",
-     "u": "Lexuan",
+     "u": "Zheng Lexuan",
      "s": [
       {
        "k": "Talent",
-       "n": "Saturated Fire"
+       "n": "Saturation Fire"
       }
      ]
     }
@@ -16270,6 +17552,35 @@
    ],
    "ids": [
     "boss-overload"
+   ]
+  },
+  {
+   "name": "Overloaded",
+   "effect": "Range +1. After actively attacking, inflicts [Hunting Mark] on the target hit: DMG taken increased by 50%. Lasts for 2 turns.",
+   "boss": true,
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "IDT Shin Sagara",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Hunter",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-overloaded"
    ]
   },
   {
@@ -16339,6 +17650,12 @@
        "k": "Boss skill",
        "n": "Preparedness",
        "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 1
+        },
         {
          "m": "AC",
          "n": 5,
@@ -16461,7 +17778,7 @@
      "s": [
       {
        "k": "Neural Drive γ1",
-       "n": "Emergency Repair 1"
+       "n": "Salvage Repair 1"
       }
      ]
     },
@@ -16521,11 +17838,11 @@
     },
     {
      "t": "backpack",
-     "u": "Guardian",
+     "u": "Stalwart",
      "s": [
       {
        "k": "Backpack skill",
-       "n": "Guardian Drive · Anti-Crit"
+       "n": "Stalwart Drive - Crit Resist"
       }
      ]
     },
@@ -16761,16 +18078,6 @@
     },
     {
      "t": "pilot",
-     "u": "Lexuan",
-     "s": [
-      {
-       "k": "Neural Drive γ1",
-       "n": "Perfect Position 4"
-      }
-     ]
-    },
-    {
-     "t": "pilot",
      "u": "Marcus",
      "s": [
       {
@@ -16812,6 +18119,16 @@
     {
      "t": "pilot",
      "u": "William",
+     "s": [
+      {
+       "k": "Neural Drive γ1",
+       "n": "Perfect Position 4"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
+     "u": "Zheng Lexuan",
      "s": [
       {
        "k": "Neural Drive γ1",
@@ -16951,19 +18268,19 @@
      "s": [
       {
        "k": "Neural Link",
-       "n": "Pincer Tactics"
+       "n": "Coordinated Tactics"
       },
       {
        "k": "Neural Link",
-       "n": "Charisma"
+       "n": "Crosslight Command"
       },
       {
        "k": "Neural Link",
-       "n": "Wise Leader"
+       "n": "Fated Convergence"
       },
       {
        "k": "Neural Drive γ2",
-       "n": "Conqueror Will 4"
+       "n": "Absolute Conqueror 4"
       }
      ]
     }
@@ -16993,6 +18310,35 @@
    ]
   },
   {
+   "name": "Phase",
+   "effect": "Ignores certain terrain obstructions when moving. Movement +1. Attacks are guaranteed to hit the Body. After actively attacking, inflicts [Annihilation Mark] on the target hit, lasting for 2 turns.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "IDT Shin Sagara",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Annihilator",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-phase"
+   ]
+  },
+  {
    "name": "Phase Shift 1",
    "effect": "At start of action, balances the HP percentage of all undestroyed parts.",
    "boss": true,
@@ -17019,6 +18365,35 @@
    ],
    "ids": [
     "boss-phase-shift-1"
+   ]
+  },
+  {
+   "name": "Pinning Barrage",
+   "effect": "Target's Applied DMG in the next turn -30%. Removed at the end of the turn.",
+   "boss": true,
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Morgana",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Shield Detonation",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-pinning-barrage"
    ]
   },
   {
@@ -17130,6 +18505,35 @@
    ]
   },
   {
+   "name": "Polluted",
+   "effect": "Percentage Fixed DMG Taken +100%, DMG -15%. Stacks up to 3 times. At end of action, spreads to one random ally within 1 ring.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Morgana",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Shield Detonation",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-polluted"
+   ]
+  },
+  {
    "name": "Pollution",
    "effect": "Cannot trigger [Re-Act], [Re-ATK], or [Re-Mv].",
    "boss": true,
@@ -17203,11 +18607,11 @@
     },
     {
      "t": "weapon",
-     "u": "Firework Scalpel",
+     "u": "Thermal Scalpel",
      "s": [
       {
        "k": "Weapon passive",
-       "n": "Iterative Theory"
+       "n": "Theoretical Iteration"
       }
      ]
     }
@@ -17385,6 +18789,24 @@
    "carriers": [
     {
      "t": "boss",
+     "u": "Eller",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Rookie on the Road",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
      "u": "Hayato",
      "s": [
       {
@@ -17445,6 +18867,35 @@
    ],
    "ids": [
     "boss-presence"
+   ]
+  },
+  {
+   "name": "Pretense",
+   "effect": "DMG Dealt +30%, DMG Taken +15%. Immune to displacement effects. Can stack.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "IDT Shin Sagara",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Two-Faced Hunter",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-pretense"
    ]
   },
   {
@@ -17811,6 +19262,30 @@
     },
     {
      "t": "boss",
+     "u": "Keller",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Burst Rush",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 1
+        },
+        {
+         "m": "AC",
+         "n": 5,
+         "name": "Empty Promise",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
      "u": "Genovese",
      "s": [
       {
@@ -17840,24 +19315,6 @@
          "n": 9,
          "name": "The Savage Law",
          "slot": 2
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "boss",
-     "u": "Keller",
-     "s": [
-      {
-       "k": "Boss skill",
-       "n": "Burst Rush",
-       "w": [
-        {
-         "m": "AC",
-         "n": 5,
-         "name": "Empty Promise",
-         "slot": 3
         }
        ]
       }
@@ -17943,6 +19400,12 @@
        "w": [
         {
          "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 1
+        },
+        {
+         "m": "AC",
          "n": 5,
          "name": "Empty Promise",
          "slot": 3
@@ -18011,11 +19474,11 @@
     },
     {
      "t": "st",
-     "u": "Huilong",
+     "u": "Radiant Dragon",
      "s": [
       {
        "k": "Module",
-       "n": "Radiance Mod"
+       "n": "Glint Mod"
       }
      ]
     },
@@ -18112,6 +19575,35 @@
    ],
    "variants": [
     "Unable to move. When an ally ends their action within the adjacent area, automatically performs Passive Repair on them."
+   ]
+  },
+  {
+   "name": "Rack Lock",
+   "effect": "Rack Mode. Unable to move. After any unit with [Lock] on the battlefield takes action, triggers an off-field strike on it, dealing [Fixed DMG] equal to 20% of its Maximum HP, and applies 1 stacks of [Lock Boost] to it. Teleports to a random location near a designated device each time it takes damage from 2 active attacks.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Ridgewald",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Hunting Line",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-rack-lock"
    ]
   },
   {
@@ -18513,7 +20005,7 @@
      "s": [
       {
        "k": "Neural Drive γ2",
-       "n": "Tiger Heart 2"
+       "n": "Brave Tiger Heart 2"
       }
      ]
     },
@@ -18529,7 +20021,7 @@
     },
     {
      "t": "pilot",
-     "u": "Wataru",
+     "u": "Wataru Ikusabe",
      "s": [
       {
        "k": "Neural Drive β",
@@ -18627,6 +20119,174 @@
     },
     {
      "t": "boss",
+     "u": "Eller",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Rookie on the Road",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 1
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Re-Raid",
+       "w": [
+        {
+         "m": "CO",
+         "n": 15,
+         "name": "Hidden Motives",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Aiden",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Focused Breakthrough",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 2
+        },
+        {
+         "m": "AC",
+         "n": 6,
+         "name": "Longest Night",
+         "slot": 3
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Rain of Fire",
+       "w": [
+        {
+         "m": "AC",
+         "n": 11,
+         "name": "The End of Destiny",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Ridgewald",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Hunting Line",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "IDT Shin Sagara",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Two-Faced Hunter",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Absolute Flame",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Blazing Trail",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Opportunistic Plunder",
+       "w": [
+        {
+         "m": "AC",
+         "n": 7,
+         "name": "Lost in the Desert",
+         "slot": 1
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Hyperpressure Impact",
+       "w": [
+        {
+         "m": "AC",
+         "n": 7,
+         "name": "Lost in the Desert",
+         "slot": 1
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Hyperpressure Overload",
+       "w": [
+        {
+         "m": "AC",
+         "n": 7,
+         "name": "Lost in the Desert",
+         "slot": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
      "u": "Andrea",
      "s": [
       {
@@ -18657,29 +20317,17 @@
     },
     {
      "t": "boss",
-     "u": "Aiden",
+     "u": "Genovese",
      "s": [
       {
        "k": "Boss skill",
-       "n": "Rain of Fire",
+       "n": "Underworld Godfather",
        "w": [
         {
          "m": "AC",
-         "n": 11,
-         "name": "The End of Destiny",
-         "slot": 3
-        }
-       ]
-      },
-      {
-       "k": "Boss skill",
-       "n": "Focused Breakthrough",
-       "w": [
-        {
-         "m": "AC",
-         "n": 6,
-         "name": "Longest Night",
-         "slot": 3
+         "n": 12,
+         "name": "Ride or Die",
+         "slot": 4
         }
        ]
       }
@@ -18800,48 +20448,6 @@
          "n": 8,
          "name": "Wildfire",
          "slot": 3
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "boss",
-     "u": "Meritus",
-     "s": [
-      {
-       "k": "Boss skill",
-       "n": "Opportunistic Plunder",
-       "w": [
-        {
-         "m": "AC",
-         "n": 7,
-         "name": "Lost in the Desert",
-         "slot": 1
-        }
-       ]
-      },
-      {
-       "k": "Boss skill",
-       "n": "Hyperpressure Impact",
-       "w": [
-        {
-         "m": "AC",
-         "n": 7,
-         "name": "Lost in the Desert",
-         "slot": 1
-        }
-       ]
-      },
-      {
-       "k": "Boss skill",
-       "n": "Hyperpressure Overload",
-       "w": [
-        {
-         "m": "AC",
-         "n": 7,
-         "name": "Lost in the Desert",
-         "slot": 1
         }
        ]
       }
@@ -18985,24 +20591,6 @@
          "m": "CO",
          "n": 12,
          "name": "Beneath the Shadows",
-         "slot": 2
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "boss",
-     "u": "Eller",
-     "s": [
-      {
-       "k": "Boss skill",
-       "n": "Re-Raid",
-       "w": [
-        {
-         "m": "CO",
-         "n": 15,
-         "name": "Hidden Motives",
          "slot": 2
         }
        ]
@@ -19268,7 +20856,7 @@
       },
       {
        "k": "Neural Drive γ2",
-       "n": "Conqueror Will 1"
+       "n": "Absolute Conqueror 1"
       }
      ]
     },
@@ -19702,16 +21290,6 @@
     },
     {
      "t": "pilot",
-     "u": "Lexuan",
-     "s": [
-      {
-       "k": "Neural Drive γ2",
-       "n": "Adaptive Warfare 2"
-      }
-     ]
-    },
-    {
-     "t": "pilot",
      "u": "Maat",
      "s": [
       {
@@ -19772,7 +21350,7 @@
       },
       {
        "k": "Neural Drive γ2",
-       "n": "False Doctor 4"
+       "n": "Deceiver 4"
       }
      ]
     },
@@ -20058,7 +21636,7 @@
     },
     {
      "t": "pilot",
-     "u": "Wataru",
+     "u": "Wataru Ikusabe",
      "s": [
       {
        "k": "Neural Link",
@@ -20099,6 +21677,16 @@
       {
        "k": "Neural Drive γ1",
        "n": "Mobile Warfare 4"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
+     "u": "Zheng Lexuan",
+     "s": [
+      {
+       "k": "Neural Drive γ2",
+       "n": "Adaptive Warfare 2"
       }
      ]
     },
@@ -20502,11 +22090,29 @@
     },
     {
      "t": "backpack",
-     "u": "Scout",
+     "u": "Outrider",
      "s": [
       {
        "k": "Backpack skill",
-       "n": "Scout Drive · DMG UP"
+       "n": "Outrider Drive - DMG UP"
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Morgana",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Shield Detonation",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 3
+        }
+       ]
       }
      ]
     },
@@ -21431,18 +23037,7 @@
    "name": "Reset",
    "effect": "Allows units that have already finished their turn to act again.",
    "kind": "other",
-   "carriers": [
-    {
-     "t": "weapon",
-     "u": "Delicate",
-     "s": [
-      {
-       "k": "Weapon passive",
-       "n": "Now You See It"
-      }
-     ]
-    }
-   ],
+   "carriers": [],
    "ids": [
     "900151"
    ]
@@ -21490,15 +23085,15 @@
      "s": [
       {
        "k": "Talent",
-       "n": "Good Medicine Tastes Bitter"
+       "n": "Bitter Cure"
       },
       {
        "k": "Neural Drive γ2",
-       "n": "False Doctor 1"
+       "n": "Deceiver 1"
       },
       {
        "k": "Neural Link",
-       "n": "Poison Cast"
+       "n": "Toxic Throw"
       }
      ]
     },
@@ -21516,6 +23111,62 @@
    "ids": [
     "5009418",
     "5009410"
+   ],
+   "variants": [
+    "After being actively attacked or repaired by Martini, the part with lowest HP receives <color=#F74848>0.3x</color> Martini's Manipulator Repair AMT as [Fixed DMG]. This effect is removed after triggering."
+   ]
+  },
+  {
+   "name": "Resonance Shield",
+   "effect": "Applied DMG Taken -10%. Stacks up to 10 times. All stacks are removed upon the death of [Autonomous Dias].",
+   "boss": true,
+   "kind": "buff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Taio",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Intrepid Strike",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 3
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Time to Hunt",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 3
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Will to Survive",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-resonance-shield"
    ]
   },
   {
@@ -21651,23 +23302,23 @@
      "s": [
       {
        "k": "Talent",
-       "n": "Iron-blooded Commander"
+       "n": "Ironblood Marshal"
       },
       {
        "k": "Neural Link",
-       "n": "Strategic General"
+       "n": "Integrity and Ingenuity"
       },
       {
        "k": "Neural Drive γ2",
-       "n": "Conqueror Will 1"
+       "n": "Absolute Conqueror 1"
       },
       {
        "k": "Neural Drive γ2",
-       "n": "Conqueror Will 2"
+       "n": "Absolute Conqueror 2"
       },
       {
        "k": "Neural Drive γ2",
-       "n": "Conqueror Will 4"
+       "n": "Absolute Conqueror 4"
       }
      ]
     }
@@ -21945,6 +23596,47 @@
    ]
   },
   {
+   "name": "Scorch Marks",
+   "effect": "Unable to gain any buff statuses, cannot be dispelled.",
+   "boss": true,
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Flameburst",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Inferno",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-scorch-marks"
+   ]
+  },
+  {
    "name": "Scorching Intent",
    "effect": "When using Missile Attacks, Crit Rate <color=#F74848>+2%</color>. Stacks up to <color=#F74848>15</color> times.",
    "kind": "buff",
@@ -22138,11 +23830,11 @@
    "carriers": [
     {
      "t": "st",
-     "u": "Bawang",
+     "u": "BAWANG",
      "s": [
       {
        "k": "Module",
-       "n": "Cover Fire Mod"
+       "n": "Overhead Strike Mod"
       }
      ]
     }
@@ -22270,6 +23962,35 @@
    ],
    "ids": [
     "2004501"
+   ]
+  },
+  {
+   "name": "Shatter",
+   "effect": "Armor -1%. Stacks up to 60 times. Removed at the start of action.",
+   "boss": true,
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Morgana",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Shield Detonation",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-shatter"
    ]
   },
   {
@@ -23017,11 +24738,11 @@
     },
     {
      "t": "backpack",
-     "u": "Scout",
+     "u": "Outrider",
      "s": [
       {
        "k": "Backpack skill",
-       "n": "Scout Drive · DMG UP"
+       "n": "Outrider Drive - DMG UP"
       }
      ]
     },
@@ -23032,6 +24753,24 @@
       {
        "k": "Backpack skill",
        "n": "Concealer Drive · DMG UP"
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "IDT Shin Sagara",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Two-Faced Hunter",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
       }
      ]
     },
@@ -23330,6 +25069,35 @@
    "fam": "stealth"
   },
   {
+   "name": "Stealth Assault",
+   "effect": "DMG Dealt +30%, DMG Taken -15%. Immune to displacement effects. Can stack.",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "IDT Shin Sagara",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Two-Faced Hunter",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-stealth-assault"
+   ]
+  },
+  {
    "name": "Steel Defense",
    "effect": "Immune to [Percentage-Based Fixed DMG].",
    "boss": true,
@@ -23384,6 +25152,24 @@
    "boss": true,
    "kind": "debuff",
    "carriers": [
+    {
+     "t": "boss",
+     "u": "Eller",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Multi-Lock",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 1
+        }
+       ]
+      }
+     ]
+    },
     {
      "t": "boss",
      "u": "Hayato",
@@ -24015,11 +25801,11 @@
     },
     {
      "t": "weapon",
-     "u": "Godslayer",
+     "u": "Heaven's Bane",
      "s": [
       {
        "k": "Weapon passive",
-       "n": "Will of Tomorrow"
+       "n": "Tomorrow's Will"
       }
      ]
     },
@@ -24977,6 +26763,24 @@
    "carriers": [
     {
      "t": "boss",
+     "u": "Eller",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Incineration",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
      "u": "Hayato",
      "s": [
       {
@@ -25016,6 +26820,35 @@
    ],
    "ids": [
     "900138"
+   ]
+  },
+  {
+   "name": "Tenacious",
+   "effect": "Applied DMG Taken -1%. Stacks up to 60 times. Each hit during combat converts into 1 stack of [Shatter].",
+   "boss": true,
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Morgana",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Shield Detonation",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-tenacious"
    ]
   },
   {
@@ -25211,7 +27044,7 @@
      "s": [
       {
        "k": "Neural Drive γ2",
-       "n": "Tiger Heart 2"
+       "n": "Brave Tiger Heart 2"
       }
      ]
     }
@@ -25235,11 +27068,11 @@
       },
       {
        "k": "Neural Drive γ2",
-       "n": "Tiger Heart 3"
+       "n": "Brave Tiger Heart 3"
       },
       {
        "k": "Neural Drive γ2",
-       "n": "Tiger Heart 4"
+       "n": "Brave Tiger Heart 4"
       }
      ]
     },
@@ -25414,6 +27247,35 @@
    ]
   },
   {
+   "name": "Transmission Impairment",
+   "effect": "Unable to move.",
+   "boss": true,
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Absolute Flame",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "boss-transmission-impairment"
+   ]
+  },
+  {
    "name": "Turbulent Disruption",
    "effect": "When dealing damage with an active attack, inflicts [Crash] on self after combat, lasting for 1 turn.",
    "boss": true,
@@ -25509,11 +27371,11 @@
    "carriers": [
     {
      "t": "pilot",
-     "u": "Lexuan",
+     "u": "Zheng Lexuan",
      "s": [
       {
        "k": "Talent",
-       "n": "Saturated Fire"
+       "n": "Saturation Fire"
       }
      ]
     }
@@ -25529,11 +27391,11 @@
    "carriers": [
     {
      "t": "pilot",
-     "u": "Lexuan",
+     "u": "Zheng Lexuan",
      "s": [
       {
        "k": "Talent",
-       "n": "Saturated Fire"
+       "n": "Saturation Fire"
       }
      ]
     },
@@ -25566,6 +27428,12 @@
        "k": "Boss skill",
        "n": "Burst Rush",
        "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 1
+        },
         {
          "m": "AC",
          "n": 5,
@@ -25688,6 +27556,102 @@
    "carriers": [
     {
      "t": "boss",
+     "u": "Aiden",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Emergency Arm Repair",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 2
+        },
+        {
+         "m": "AC",
+         "n": 11,
+         "name": "The End of Destiny",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Morgana",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Emergency Arm Repair - EX",
+       "w": [
+        {
+         "m": "AC",
+         "n": 15,
+         "name": "The Nameless",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "IDT Shin Sagara",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Emergency Arm Repair",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Taio",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Emergency Arm Repair",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
+     "u": "Meritus",
+     "s": [
+      {
+       "k": "Boss skill",
+       "n": "Emergency Arm Repair",
+       "w": [
+        {
+         "m": "AC",
+         "n": 14,
+         "name": "Outpost No. 9",
+         "slot": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "boss",
      "u": "Mirestomp",
      "s": [
       {
@@ -25777,24 +27741,6 @@
          "n": 12,
          "name": "Ride or Die",
          "slot": 4
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "boss",
-     "u": "Aiden",
-     "s": [
-      {
-       "k": "Boss skill",
-       "n": "Emergency Arm Repair",
-       "w": [
-        {
-         "m": "AC",
-         "n": 11,
-         "name": "The End of Destiny",
-         "slot": 3
         }
        ]
       }
@@ -26433,11 +28379,11 @@
     },
     {
      "t": "st",
-     "u": "Huilong",
+     "u": "Radiant Dragon",
      "s": [
       {
        "k": "Module",
-       "n": "Radiance Mod"
+       "n": "Glint Mod"
       }
      ]
     },
@@ -26636,7 +28582,7 @@
   },
   {
    "name": "Voltage Surge",
-   "effect": "Deals Fixed DMG equal to 10% of Max HP to enemy units within 1 tile of all units hit.",
+   "effect": "Deals Fixed DMG equal to 10% of Max HP to enemy units within 1 tile of the target unit.",
    "boss": true,
    "kind": "other",
    "carriers": [
@@ -26899,6 +28845,18 @@
          "slot": 2
         }
        ]
+      },
+      {
+       "k": "Boss skill",
+       "n": "Hunter's Scent",
+       "w": [
+        {
+         "m": "AC",
+         "n": 10,
+         "name": "Submerged Era",
+         "slot": 2
+        }
+       ]
       }
      ]
     },
@@ -26950,15 +28908,15 @@
     },
     {
      "t": "pilot",
-     "u": "Lexuan",
+     "u": "Zheng Lexuan",
      "s": [
       {
        "k": "Talent",
-       "n": "Saturated Fire"
+       "n": "Saturation Fire"
       },
       {
        "k": "Neural Link",
-       "n": "Determination"
+       "n": "Determined Mind"
       }
      ]
     },

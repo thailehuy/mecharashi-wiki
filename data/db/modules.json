@@ -1989,65 +1989,65 @@
     }
   },
   "2062": {
-    "name": "Sentry Mod",
+    "name": "Genmon Magnetic Pole Engine · Jing",
     "icon": "Icon_entry_40131",
     "category": "SuitS",
     "max_level": 4,
     "current_level": 4,
     "levels": {
       "1": {
-        "effect": "Before performing <buf ID=900002>[Link Attack]</buf>, DMG dealt increases by <color=#F74848>2%</color> and Critical Hit chance increases by <color=#F74848>1%</color>, stacking up to <color=#F74848>3</color> times, lasting for <color=#F74848>2</color> turns."
+        "effect": "Before launching a <buf ID=900002>[Link Attack]</buf>, increases this unit's DMG dealt by <color=#F74848>2%</color> and Crit Rate by <color=#F74848>1%</color>. Stacks up to <color=#F74848>3</color> times. Lasts for <color=#F74848>2</color> turns."
       },
       "2": {
-        "effect": "Before performing <buf ID=900002>[Link Attack]</buf>, DMG dealt increases by <color=#F74848>3.5%</color> and Critical Hit chance increases by <color=#F74848>1.5%</color>, stacking up to <color=#F74848>3</color> times, lasting for <color=#F74848>2</color> turns."
+        "effect": "Before launching a <buf ID=900002>[Link Attack]</buf>, increases own DMG by <color=#F74848>3.5%</color> and Crit Rate by <color=#F74848>1.5%</color>. Stacks up to <color=#F74848>3</color> times. Lasts for <color=#F74848>2</color> turns."
       },
       "3": {
-        "effect": "Before performing <buf ID=900002>[Link Attack]</buf>, DMG dealt increases by <color=#F74848>3.5%</color> and Critical Hit chance increases by <color=#F74848>1.5%</color>, stacking up to <color=#F74848>5</color> times, lasting for <color=#F74848>2</color> turns."
+        "effect": "Before launching a <buf ID=900002>[Link Attack]</buf>, increases own DMG by <color=#F74848>3.5%</color> and Crit Rate by <color=#F74848>1.5%</color>. Stacks up to <color=#F74848>5</color> times. Lasts for <color=#F74848>2</color> turns."
       },
       "4": {
-        "effect": "Before performing <buf ID=900002>[Link Attack]</buf>, DMG dealt increases by <color=#F74848>5%</color> and Critical Hit chance increases by <color=#F74848>2%</color>, stacking up to <color=#F74848>5</color> times, lasting for <color=#F74848>2</color> turns."
+        "effect": "Before launching a <buf ID=900002>[Link Attack]</buf>, increases own DMG by <color=#F74848>5%</color> and Crit Rate by <color=#F74848>2%</color>. Stacks up to <color=#F74848>5</color> times. Lasts for <color=#F74848>2</color> turns."
       }
     }
   },
   "2059": {
-    "name": "Discipline Mod",
+    "name": "Codex System",
     "icon": "Icon_skill_passive_1135",
     "category": "SuitS",
     "max_level": 4,
     "current_level": 4,
     "levels": {
       "1": {
-        "effect": "When actively attacking with Sniper Rifle, for each <color=#F74848>1</color> hit landed, increases DMG dealt and Critical Hit chance by <color=#F74848>2%</color>, stacking up to <color=#F74848>3</color> times, lasting for <color=#F74848>2</color> turns."
+        "effect": "When actively attacking with a Sniper Weapon, for every <color=#F74848>1</color> hit, increases DMG and Crit Rate by <color=#F74848>2%</color>, stacking up to <color=#F74848>3</color> times. Lasts for <color=#F74848>2</color> turns."
       },
       "2": {
-        "effect": "When actively attacking with Sniper Rifle, for each <color=#F74848>1</color> hit landed, increases DMG dealt and Critical Hit chance by <color=#F74848>3%</color>, stacking up to <color=#F74848>3</color> times, lasting for <color=#F74848>2</color> turns."
+        "effect": "When actively attacking with a Sniper Weapon, for every <color=#F74848>1</color> hit, increases DMG and Crit Rate by <color=#F74848>3%</color>, stacking up to <color=#F74848>3</color> times. Lasts for <color=#F74848>2</color> turns."
       },
       "3": {
-        "effect": "When actively attacking with Sniper Rifle, for each <color=#F74848>1</color> hit landed, increases DMG dealt and Critical Hit chance by <color=#F74848>3%</color>, stacking up to <color=#F74848>5</color> times, lasting for <color=#F74848>2</color> turns."
+        "effect": "When actively attacking with a Sniper Weapon, for every <color=#F74848>1</color> hit, increases DMG and Crit Rate by <color=#F74848>3%</color>, stacking up to <color=#F74848>5</color> times. Lasts for <color=#F74848>2</color> turns."
       },
       "4": {
-        "effect": "When actively attacking with Sniper Rifle, for each <color=#F74848>1</color> hit landed, increases DMG dealt and Critical Hit chance by <color=#F74848>4%</color>, stacking up to <color=#F74848>5</color> times, lasting for <color=#F74848>2</color> turns."
+        "effect": "When actively attacking with a Sniper Weapon, for every <color=#F74848>1</color> hit, increases DMG and Crit Rate by <color=#F74848>4%</color>, stacking up to <color=#F74848>5</color> times. Lasts for <color=#F74848>2</color> turns."
       }
     }
   },
   "2060": {
-    "name": "Wayward Engine",
+    "name": "Vector Beam Drive",
     "icon": "Icon_skill_passive_1126",
     "category": "SuitS",
     "max_level": 4,
     "current_level": 4,
     "levels": {
       "1": {
-        "effect": "For each <color=#F74848>1</color> target affected by repair effect, <buf ID=900017>[Fixed DMG]</buf> or Splash DMG from this unit, increases DMG dealt by <color=#F74848>2%</color> and Repair AMT by <color=#F74848>2%</color>, stacking up to <color=#F74848>3</color> times, lasting for <color=#F74848>2</color> turns."
+        "effect": "Each time <color=#F74848>one</color> target is affected by Repair Effect, <buf ID=900017>[Fixed DMG]</buf> or Splash DMG, DMG <color=#F74848>+2%</color>, Repair AMT <color=#F74848>+2%</color>. Stacks up to <color=#F74848>3</color> times. Lasts for <color=#F74848>2</color> turns."
       },
       "2": {
-        "effect": "For each <color=#F74848>1</color> target affected by repair effect, <buf ID=900017>[Fixed DMG]</buf> or Splash DMG from this unit, increases DMG dealt by <color=#F74848>4%</color> and Repair AMT by <color=#F74848>3%</color>, stacking up to <color=#F74848>3</color> times, lasting for <color=#F74848>2</color> turns."
+        "effect": "Each time <color=#F74848>one</color> target is affected by Repair Effect, <buf ID=900017>[Fixed DMG]</buf> or Splash DMG, DMG <color=#F74848>+4%</color>, Repair AMT <color=#F74848>+3%</color>. Stacks up to <color=#F74848>3</color> times. Lasts for <color=#F74848>2</color> turns."
       },
       "3": {
-        "effect": "For each <color=#F74848>1</color> target affected by repair effect, <buf ID=900017>[Fixed DMG]</buf> or Splash DMG from this unit, increases DMG dealt by <color=#F74848>4%</color> and Repair AMT by <color=#F74848>3%</color>, stacking up to <color=#F74848>5</color> times, lasting for <color=#F74848>2</color> turns."
+        "effect": "Each time <color=#F74848>one</color> target is affected by Repair Effect, <buf ID=900017>[Fixed DMG]</buf> or Splash DMG, DMG <color=#F74848>+4%</color>, Repair AMT <color=#F74848>+3%</color>. Stacks up to <color=#F74848>5</color> times. Lasts for <color=#F74848>2</color> turns."
       },
       "4": {
-        "effect": "For each <color=#F74848>1</color> target affected by repair effect, <buf ID=900017>[Fixed DMG]</buf> or Splash DMG from this unit, increases DMG dealt by <color=#F74848>6%</color> and Repair AMT by <color=#F74848>4%</color>, stacking up to <color=#F74848>5</color> times, lasting for <color=#F74848>2</color> turns."
+        "effect": "Each time <color=#F74848>one</color> target is affected by Repair Effect, <buf ID=900017>[Fixed DMG]</buf> or Splash DMG, DMG <color=#F74848>+6%</color>, Repair AMT <color=#F74848>+4%</color>. Stacks up to <color=#F74848>5</color> times. Lasts for <color=#F74848>2</color> turns."
       }
     }
   },
@@ -3663,20 +3663,20 @@
     }
   },
   "2064": {
-    "name": "AI Aiming Unit",
+    "name": "AI Fire Control Unit",
     "icon": "Icon_entry_40031",
     "levels": {
       "2": {
-        "effect": "Hit Rate <color=#F74848>+10%</color>"
+        "effect": "Hit Rate <color=#F74848>+10%</color>."
       }
     }
   },
   "3053": {
-    "name": "Cover Fire Mod",
+    "name": "Overhead Strike Mod",
     "icon": "Icon_entry_10103",
     "levels": {
       "8": {
-        "effect": "DMG dealt increases by <color=#F74848>12%</color>. On the <color=#F74848>5th</color> or later hit, DMG dealt additionally increases by <color=#F74848>12%</color>. When equipped with two assault weapons, DMG multiplier increases by <color=#F74848>+0.05</color>. <buf ID=206242>[Sentry Mod]</buf> max stack increases by <color=#F74848>+3</color>, and gains <color=#F74848>4</color> stacks at the start of battle."
+        "effect": "DMG <color=#F74848>+12%</color>. The damage of attacks from the <color=#F74848>5th</color> combo onward is additionally increased by <color=#F74848>12%</color>. When attacking with two Assault Weapons, damage multiplier <color=#F74848>+0.05</color>. <buf ID=206242>[Genmon Magnetic Pole Engine · Jing]</buf> maximum stacks <color=#F74848>+3</color>. Gains <color=#F74848>4</color> stacks after sortie."
       }
     }
   },
@@ -3764,69 +3764,69 @@
     }
   },
   "30482": {
-    "name": "Dragon's Might - Unfettered",
+    "name": "Dragon Might - Unchained",
     "icon": "Icon_skill_passive_5123",
     "levels": {
       "2": {
-        "effect": "Ignores unit obstruction when moving. When [Wataru] pilots the complete [Huilong], movement <color=#F74848>+1</color> and movement type changes to Levitating, allowing this unit to pass over low obstacle.",
+        "effect": "[Ignores Unit Obstruction] while moving. When [Wataru Ikusabe] pilots the complete [Radiant Dragon] set, he gains Movement <color=#F74848>+1</color>, and ST movement type changes to Levitating, enabling him to pass over low obstacles.",
         "id": "30488"
       }
     }
   },
   "30481": {
-    "name": "Dragon's Might - Enlightenment",
+    "name": "Dragon Might - Dawn",
     "icon": "Icon_skill_passive_1172",
     "levels": {
       "2": {
-        "effect": "Increases DMG dealt by allies within <color=#F74848>3</color> adjacent tiles by <color=#F74848>3%</color>. If piloted by [Wataru], this effect is doubled.",
+        "effect": "Activates the Aura: Grants DMG <color=#F74848>+3%</color> to allies within <color=#F74848>3</color> adjacent tiles. If the pilot is [Wataru Ikusabe], this effect is doubled.",
         "id": "30482"
       }
     }
   },
   "30484": {
-    "name": "Dragon's Might - Rising Wind",
+    "name": "Dragon Might - Rising Blade",
     "icon": "Icon_skill_passive_1173",
     "levels": {
       "2": {
-        "effect": "Shield cannot be equipped on right arm. When equipping other melee weapons, DMG dealt increases by <color=#F74848>5%</color>. This effect is doubled against bosses.",
+        "effect": "Current part cannot equip Shield weapons. When equipping other Melee weapons, DMG <color=#F74848>+5%</color>. This effect doubles when facing a boss.",
         "id": "30486"
       }
     }
   },
   "2057": {
-    "name": "Valor Core",
+    "name": "Courage Core",
     "icon": "Icon_skill_passive_1132",
     "levels": {
       "4": {
-        "effect": "When actively attacking, DMG dealt increases by <color=#F74848>15%</color>. This effect is doubled against bosses."
+        "effect": "When actively attacking, DMG <color=#F74848>+15%</color>. Doubles when initiating combat against bosses."
       }
     }
   },
   "3047": {
-    "name": "Radiance Mod",
+    "name": "Glint Mod",
     "icon": "Icon_entry_10098",
     "levels": {
       "8": {
-        "effect": "For each <color=#F74848>1</color> AP currently possesses, DMG dealt increases by <color=#F74848>3%</color>, up to <color=#F74848>24%</color>.\nWhen initiating combat with a skill costing <color=#F74848>6</color> AP or more, this attack cannot be dodged, <buf ID=900023>[Quick Draw]</buf> or <buf ID=900013>[Vigilant Shot]</buf> against, and will always score a critical hit."
+        "effect": "For every <color=#F74848>1</color> AP possessed, DMG <color=#F74848>+3%</color>, up to <color=#F74848>+24%</color>.\nWhen initiating combat, if a skill consuming <color=#F74848>6</color> AP or more is used, the attack cannot be dodged, <buf ID=900023>[Quick Draw]</buf> and <buf ID=900013>[Vigilant Shot]</buf> cannot trigger, and the hit is guaranteed to critically hit."
       }
     }
   },
   "30483": {
-    "name": "Dragon's Might - Guard",
+    "name": "Dragon Might - Guardianship",
     "icon": "Icon_skill_passive_2117",
     "levels": {
       "2": {
-        "effect": "When a Shield is equipped on left arm, DMG taken reduces by <color=#F74848>5%</color>. This effect is doubled against bosses.",
+        "effect": "When a Shield weapon is equipped to the current part, DMG Taken <color=#F74848>-5%</color>. This effect doubles when facing a boss.",
         "id": "30484"
       }
     }
   },
   "3051": {
-    "name": "Adaptive Energy Mod",
+    "name": "Energy Conversion Mod",
     "icon": "Icon_entry_10100",
     "levels": {
       "8": {
-        "effect": "Repair AMT increases by <color=#F74848>12%</color>. When actively using repair skills, Repair AMT additionally increases by <color=#F74848>12%</color>；\nAfter using non-attack command skills, next active attack skill AP cost reduces by <color=#F74848>-1</color>. After using active attack skills, next active non-attack command skills AP cost reduces by <color=#F74848>-1</color>. This effect can trigger <color=#F74848>1</color> time per turn."
+        "effect": "Repair AMT <color=#F74848>+12%</color>. When actively using single-target repair skills, Repair AMT is additionally increased by <color=#F74848>12%</color>.\nAfter using a non-offensive Code Skill, the next active attack skill's AP Cost is reduced by <color=#F74848>1</color>. After using an active attack skill, the next non-offensive Code Skill skill's AP Cost is reduced by <color=#F74848>1</color>. Can trigger up to <color=#F74848>1</color> time per turn."
       }
     }
   },
@@ -3976,29 +3976,29 @@
     }
   },
   "3050": {
-    "name": "Dignity Mod",
+    "name": "Dominance Mod",
     "icon": "Icon_entry_10101",
     "levels": {
       "8": {
-        "effect": "During combat, if own HP percentage is equal to or greater than the enemy, DMG dealt increases by <color=#F74848>24%</color>. When attacking, if there is an ally within <color=#F74848>3</color> adjacent tiles, AP Cost is reduced by <color=#F74848>-1</color>, to a minimum of <color=#F74848>1</color> AP. This effect can trigger <color=#F74848>1</color> time per turn."
+        "effect": "When in combat, if this unit's HP percentage is greater than or equal to the enemy's, DMG <color=#F74848>+24%</color>. When actively attacking, if there is an ally within <color=#F74848>3</color> tiles, AP Cost <color=#F74848>-1</color>, down to a minimum of <color=#F74848>1</color> point. Can be triggered up to <color=#F74848>1</color> time per turn."
       }
     }
   },
   "3049": {
-    "name": "Abnomality Mod",
+    "name": "Anomalous Mod",
     "icon": "Icon_entry_10099",
     "levels": {
       "8": {
-        "effect": "For each <color=#F74848>1</color> buff or debuff carried, DMG dealt increases by <color=#F74848>3%</color>, up to <color=#F74848>24%</color>.\nIf this unit carries <color=#F74848>6</color> or more total buffs and debuffs, assault weapon bullet count increases by <color=#F74848>+1</color>."
+        "effect": "For every <color=#F74848>1</color> buff or debuff on this unit, DMG <color=#F74848>+3%</color>, up to <color=#F74848>24%</color>.\nIf the number of buffs and debuffs possessed is greater than or equal to <color=#F74848>6</color>, Assault Weapon Bullets <color=#F74848>+1</color>."
       }
     }
   },
   "2058": {
-    "name": "Shadow Strike Mod",
+    "name": "Shadow Strike Link",
     "icon": "Icon_skill_passive_1141",
     "levels": {
       "4": {
-        "effect": "When attacking with assault weapon, DMG dealt increases by <color=#F74848>15%</color>. Critical Hit chance increases by <color=#F74848>5%</color> per <color=#F74848>1</color> bullet count, up to <color=#F74848>30%</color>."
+        "effect": "When Raiders attack, DMG increases by <color=#F74848>15%</color>. Increases Crit Rate based on hits. For each <color=#F74848>1</color> hit, Crit Rate increases by <color=#F74848>5%</color>, up to <color=#F74848>30%</color>."
       }
     }
   },
@@ -4007,7 +4007,7 @@
     "icon": "Icon_skill_passive_5123",
     "levels": {
       "2": {
-        "effect": "When [Toraoh] pilots the complete [Shadowtiger], ignores unit obstruction when moving, movement is not reduced when legs are destroyed, and movement type changes to Levitating, allowing this unit to pass over low obstacle.",
+        "effect": "When piloting a complete [Shadow Tiger] set, ST ignores unit obstruction when moving. When [Toraoh] pilots a complete [Shadow Tiger] set, Movement is not reduced when Legs are destroyed. ST movement type changes to Levitating, enabling ST to pass over low obstacles.",
         "id": "20586"
       }
     }

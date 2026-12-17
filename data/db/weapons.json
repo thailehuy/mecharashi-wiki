@@ -47,6 +47,16 @@
     "describe": "经过精密改良后的新式炎啸喷火器。尽管很多人抱怨说，新式改良款缺少了联合设计局式的粗犷美感。但在泛用性和可控性上相比旧款炎啸都获得了大幅提升。",
     "passives": [
       "53091"
+    ],
+    "crafting": [
+      {
+        "material": "uncs-bounty-medal-v",
+        "qty": 8
+      },
+      {
+        "material": "uncs-bounty-medal-iv",
+        "qty": 4
+      }
     ]
   },
   "20415121": {
@@ -89,7 +99,7 @@
     ]
   },
   "20415122": {
-    "name": "Mirage Haze",
+    "name": "Phantom Glow",
     "quality": "SSSR",
     "type1": "Assault",
     "type2": "Flamethrower",
@@ -103,7 +113,7 @@
     "atk": "1402",
     "hp": "3869",
     "understanding": "4603",
-    "describe": "「一份微不足道的礼物，送给通过考验之人……呵，我们迟早还会再见的。」",
+    "describe": "\"A humble gift for those who have passed the trial... Heh. Sooner or later, we will meet again.\"",
     "pilot": "Fregata",
     "version": "2.6",
     "ac": 14,
@@ -111,6 +121,20 @@
       "53092",
       "53093",
       "53091"
+    ],
+    "crafting": [
+      {
+        "weapon": "20414122",
+        "qty": 1
+      },
+      {
+        "material": "unsc-arsenal-handbook-vi",
+        "qty": 6
+      },
+      {
+        "material": "unsc-arsenal-handbook-vii",
+        "qty": 6
+      }
     ]
   },
   "20215121": {
@@ -473,7 +497,7 @@
     "atk": "1442",
     "hp": "3182",
     "understanding": "4603",
-    "pilot": "Lexuan",
+    "pilot": "Zheng Lexuan",
     "version": "3.6",
     "ac": 20,
     "passives": [
@@ -1378,7 +1402,7 @@
     "atk": "646",
     "hp": "3369",
     "understanding": "4603",
-    "pilot": "Wataru",
+    "pilot": "Wataru Ikusabe",
     "version": "3.5",
     "ac": 20,
     "passives": [
@@ -1427,7 +1451,7 @@
     ]
   },
   "10515124": {
-    "name": "Delicate",
+    "name": "Opulence",
     "quality": "SSSR",
     "type1": "Melee",
     "type2": "Buckler",
@@ -1441,7 +1465,7 @@
     "atk": "287",
     "hp": "3057",
     "shield": "849",
-    "describe": "联合安全总署特别改制的机兵手盾。不同于常规加固升级，该型手盾增设了传感器与微型演算模组，强调协助机兵采取优势策略以实现更立体的攻防。攻即守，守为攻，玲珑百变，无处捉摸——正如其使用者，高级探员安德森的行事风格。",
+    "describe": "A hand shield specially modified by the GSA for ST use. Unlike standard reinforcement upgrades, this model is fitted with sensors and micro-computing modules, helping STs identify tactical advantages and execute more layered offense and defense. Attack becomes defense, defense becomes attack. Adaptive, refined, and impossible to read, just like its wielder, elite agent Anderson.",
     "pilot": "Anderson",
     "version": "2.7",
     "ac": 15,
@@ -1449,6 +1473,20 @@
       "53095",
       "53096",
       "53094"
+    ],
+    "crafting": [
+      {
+        "weapon": "10514124",
+        "qty": 1
+      },
+      {
+        "material": "monolith-arsenal-handbook-v",
+        "qty": 6
+      },
+      {
+        "material": "monolith-arsenal-handbook-vi",
+        "qty": 6
+      }
     ]
   },
   "10515123": {
@@ -1598,6 +1636,16 @@
     "describe": "将旧型干扰涂层和收束核心完全替换后的升级款聚合屏障，无论是针对弹道的偏转防御还是甲片扩张后的防护范围，对比旧型都有着巨大提升。",
     "passives": [
       "53094"
+    ],
+    "crafting": [
+      {
+        "material": "monolith-bounty-medal-iv",
+        "qty": 8
+      },
+      {
+        "material": "monolith-bounty-medal-v",
+        "qty": 4
+      }
     ]
   },
   "10515122": {
@@ -1880,7 +1928,7 @@
     ]
   },
   "10315123": {
-    "name": "Godslayer",
+    "name": "Heaven's Bane",
     "quality": "SSSR",
     "type1": "Melee",
     "type2": "Rod",
@@ -1894,7 +1942,7 @@
     "atk": "738",
     "hp": "1466",
     "understanding": "4603",
-    "describe": "完全由高浓度岚原质打造的巨刃长枪，具备洞穿一切防御的力量。它本是计划中用来对抗利维坦的绝对兵器，但因设计者失踪而未能及时完成，如今不知为何以完成形态出现在路德维希旧实验室。",
+    "describe": "A colossal bladed spear forged entirely from high-concentration arashium, possessing the power to penetrate any defense. It was originally planned as the ultimate weapon against Leviathan but remained incomplete due to the designer's disappearance. Now, for unknown reasons, it appears in its ultimate form in Ludwig's old Laboratory.",
     "pilot": "Asuka",
     "version": "2.6",
     "ac": 14,
@@ -1902,6 +1950,20 @@
       "53089",
       "53090",
       "53088"
+    ],
+    "crafting": [
+      {
+        "weapon": "10314123",
+        "qty": 1
+      },
+      {
+        "material": "unsc-arsenal-handbook-iv",
+        "qty": 6
+      },
+      {
+        "material": "unsc-arsenal-handbook-v",
+        "qty": 6
+      }
     ]
   },
   "10314121": {
@@ -1982,6 +2044,16 @@
     "describe": "多尔工业重整机兵生产线后推出的改良款长柄武器，以内置的驱动核心产生的打击动能代替武器的自重打击，大幅改善了操作的灵活性与轻便性。",
     "passives": [
       "53088"
+    ],
+    "crafting": [
+      {
+        "material": "uncs-bounty-medal-iv",
+        "qty": 8
+      },
+      {
+        "material": "uncs-bounty-medal-v",
+        "qty": 4
+      }
     ]
   },
   "10315122": {
@@ -2486,7 +2558,7 @@
     ]
   },
   "30215123": {
-    "name": "Firework Scalpel",
+    "name": "Thermal Scalpel",
     "quality": "SSSR",
     "type1": "Sniper",
     "type2": "HeavySniper",
@@ -2500,7 +2572,7 @@
     "atk": "646",
     "hp": "1560",
     "understanding": "4603",
-    "describe": "认为现役武器实在缺乏个性，帕洛玛缠着萨普里娅一同设计了这一新型狙击步枪。其各项参数完全以帕洛玛个人的作战风格为基准，陪她经历了多场重要战斗，曾一度令她爱不释手……不过现在，向来对新鲜事物三分钟热度的帕洛玛似乎又产生了进一步改修的念头。",
+    "describe": "Believing current service weapons sorely lacked personality, Paloma pestered Sapientia into designing this new sniper rifle with her. Every specification is tailored entirely to Paloma's personal combat style, and it has accompanied her through many decisive battles. For a time, she could hardly put it down... But now, true to Paloma's habit of losing interest in new toys all too quickly, she seems to be considering further modifications.",
     "pilot": "Paloma",
     "version": "2.7",
     "ac": 15,
@@ -2508,6 +2580,20 @@
       "53098",
       "53099",
       "53097"
+    ],
+    "crafting": [
+      {
+        "weapon": "30214123",
+        "qty": 1
+      },
+      {
+        "material": "monolith-arsenal-handbook-vii",
+        "qty": 6
+      },
+      {
+        "material": "monolith-arsenal-handbook-viii",
+        "qty": 6
+      }
     ]
   },
   "30215121": {
@@ -2627,6 +2713,16 @@
     "describe": "顶尖狙击枪赤狐的最新改款，在粒子射线瞄准器上加装了更加先进的校准芯片和采样模组。通过调用机兵侦测器和轨迹模拟技术进一步提高命中率和易用性。",
     "passives": [
       "53097"
+    ],
+    "crafting": [
+      {
+        "material": "monolith-bounty-medal-v",
+        "qty": 8
+      },
+      {
+        "material": "monolith-bounty-medal-iv",
+        "qty": 4
+      }
     ]
   },
   "30215122": {

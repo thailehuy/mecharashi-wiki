@@ -524,7 +524,7 @@
     },
     {
       "ID": "60902406",
-      "name": "Sustainer",
+      "name": "Firekeeper",
       "quality": "SSSR",
       "weight": "150",
       "BackpackMainType": "Ammo",
@@ -533,9 +533,9 @@
       "version": "2.8",
       "skill": {
         "ID": "62313",
-        "name": "Sustainer Drive \u00b7 First Strike",
+        "name": "Firekeeper Drive - First Strike",
         "icon": "Icon_skill_passive_5227",
-        "SpecificEffects": "At the start of action, reloads <color=#F74848>1</color> Ammo into a random non-exhausted Tactical Weapon.\nTactical Weapon Ammo Capacity <color=#F74848>+2</color>.\nWhen actively attacking for the <color=#F74848>1st</color> time each turn, DMG <color=#F74848>+7.5%</color> and Crit Rate <color=#F74848>+5%</color>.\nST Body HP <color=#F74848>+10%</color> and DMG Dealt <color=#F74848>+5%</color>."
+        "SpecificEffects": "At start of turn, reloads <color=#F74848>1</color> Ammo for a random Tactical Weapon that is not reloading.\nTactical Weapon Ammo Capacity <color=#F74848>+2</color>.\nWhen initiating combat for the <color=#F74848>first</color> time each turn: DMG <color=#F74848>+7.5%</color> and Crit Rate <color=#F74848>+5%</color>.\nST Body HP <color=#F74848>+10%</color> and DMG <color=#F74848>+5%</color>."
       },
       "crafting": [
         {
@@ -559,15 +559,35 @@
         },
         {
           "kind": "material",
-          "label": "AC Blueprint",
-          "icon": "data/backpacks/materials/ac-blueprint.png",
-          "qty": 1
+          "label": "Firekeeper Blueprint",
+          "icon": "data/items/Icon_item_11530014.png",
+          "qty": 1,
+          "crafting": [
+            {
+              "kind": "material",
+              "label": "Monolith Arsenal Handbook V",
+              "icon": "data/items/Icon_item_12100048.png",
+              "qty": 3
+            },
+            {
+              "kind": "material",
+              "label": "Monolith Arsenal Handbook VII",
+              "icon": "data/items/Icon_item_12100050.png",
+              "qty": 3
+            },
+            {
+              "kind": "material",
+              "label": "Monolith Bounty Medal VI",
+              "icon": "data/items/Icon_item_12100054.png",
+              "qty": 6
+            }
+          ]
         }
       ]
     },
     {
       "ID": "60701406",
-      "name": "Guardian",
+      "name": "Stalwart",
       "quality": "SSSR",
       "weight": "1000",
       "BackpackMainType": "Heal",
@@ -576,9 +596,9 @@
       "version": "2.8",
       "skill": {
         "ID": "62314",
-        "name": "Guardian Drive \u00b7 Anti-Crit",
+        "name": "Stalwart Drive - Crit Resist",
         "icon": "Icon_skill_passive_3130",
-        "SpecificEffects": "At the start of action, randomly selects <color=#F74848>3</color> allies within <color=#F74848>3</color> tiles to perform <buf ID=900018>[Passive Repair]</buf>, equal to <color=#F74848>0.4</color>x Manipulator Repair AMT. Cannot repair destroyed parts.\nWhen in combat, enemy Crit Rate is reduced by <color=#F74848>10%</color>."
+        "SpecificEffects": "At start of action, performs <buf ID=900018>[Passive Repair]</buf> on <color=#F74848>3</color> random allies within <color=#F74848>3</color> adjacent tiles. Repair AMT is equal to <color=#F74848>0.4x</color> Manipulator Repair AMT. Cannot repair destroyed parts.\nIn combat, Enemy Crit Rate <color=#F74848>-10%</color>."
       },
       "crafting": [
         {
@@ -602,15 +622,35 @@
         },
         {
           "kind": "material",
-          "label": "AC Blueprint",
-          "icon": "data/backpacks/materials/ac-blueprint.png",
-          "qty": 1
+          "label": "Stalwart Blueprint",
+          "icon": "data/items/Icon_item_11530011.png",
+          "qty": 1,
+          "crafting": [
+            {
+              "kind": "material",
+              "label": "Monolith Arsenal Handbook VI",
+              "icon": "data/items/Icon_item_12100049.png",
+              "qty": 3
+            },
+            {
+              "kind": "material",
+              "label": "Monolith Arsenal Handbook VIII",
+              "icon": "data/items/Icon_item_12100051.png",
+              "qty": 3
+            },
+            {
+              "kind": "material",
+              "label": "Monolith Bounty Medal VI",
+              "icon": "data/items/Icon_item_12100054.png",
+              "qty": 6
+            }
+          ]
         }
       ]
     },
     {
       "ID": "60202406",
-      "name": "Pioneer",
+      "name": "Forerunner",
       "quality": "SSSR",
       "weight": "150",
       "BackpackMainType": "MovePointAdd",
@@ -619,9 +659,9 @@
       "version": "2.6",
       "skill": {
         "ID": "62311",
-        "name": "Pioneer Drive \u00b7 First Strike",
+        "name": "Forerunner Drive - First Strike",
         "icon": "Icon_skill_passive_1153",
-        "SpecificEffects": "No ST type restriction.\nST Movement <color=#F74848>+1</color>.\nWhen actively attacking for the <color=#F74848>1st</color> time each turn, DMG <color=#F74848>+7.5%</color> and Crit Rate <color=#F74848>+5%</color>.\nST Body HP <color=#F74848>+10%</color> and DMG Dealt <color=#F74848>+5%</color>."
+        "SpecificEffects": "No ST type restriction.\nST Movement <color=#F74848>+1</color>.\nFor the <color=#F74848>first</color> active attack each turn: DMG <color=#F74848>+7.5%</color> and Crit Rate <color=#F74848>+5%</color>.\nST Body HP <color=#F74848>+10%</color> and DMG <color=#F74848>+5%</color>."
       },
       "crafting": [
         {
@@ -645,15 +685,35 @@
         },
         {
           "kind": "material",
-          "label": "AC Blueprint",
-          "icon": "data/backpacks/materials/ac-blueprint.png",
-          "qty": 1
+          "label": "Forerunner Blueprint",
+          "icon": "data/items/Icon_item_11530016.png",
+          "qty": 1,
+          "crafting": [
+            {
+              "kind": "material",
+              "label": "UNSC Arsenal Handbook IV",
+              "icon": "data/items/Icon_item_12100028.png",
+              "qty": 3
+            },
+            {
+              "kind": "material",
+              "label": "UNSC Arsenal Handbook VI",
+              "icon": "data/items/Icon_item_12100030.png",
+              "qty": 3
+            },
+            {
+              "kind": "material",
+              "label": "UNCS Bounty Medal VI",
+              "icon": "data/items/Icon_item_12100033.png",
+              "qty": 6
+            }
+          ]
         }
       ]
     },
     {
       "ID": "60801706",
-      "name": "Scout",
+      "name": "Outrider",
       "quality": "SSSR",
       "weight": "150",
       "BackpackMainType": "Radar",
@@ -662,9 +722,9 @@
       "version": "2.6",
       "skill": {
         "ID": "62312",
-        "name": "Scout Drive \u00b7 DMG UP",
+        "name": "Outrider Drive - DMG UP",
         "icon": "Icon_skill_passive_5103",
-        "SpecificEffects": "View distance <color=#F74848>+1</color> in Arashi Fog stages.\nCan use Code <skill mainSkill=62312>[Radar Detection]</skill>: removes <buf ID=900033>[Stealth]</buf> from all enemy STs within <color=#F74848>4</color> tiles. Triggers <buf ID=900004>[Re-ATK]</buf> in place afterward.\nEnables the ST's adjacent <color=#F74848>2</color>-tile area to become a valid attack zone for allied Missile Launcher and Rocket Launcher attacks.\nWhen in combat, enemy DMG Taken <color=#F74848>+10%</color>.\nST Body HP <color=#F74848>+10%</color> and DMG Dealt <color=#F74848>+5%</color>."
+        "SpecificEffects": "Sight <color=#F74848>+1</color> in \u03b1 Fog stages.\nCan use the code skill <skill mainSkill=62312>[Radar Detection]</skill> : Removes <buf ID=900033>[Stealth]</buf> from all enemy units within a <color=#F74848>4</color>-tile radius around self, and can <buf ID=900004>[Re-ATK]</buf> in place after activation.\nEnables the ST's adjacent <color=#F74848>2</color>-tile area to become a valid attack zone for ally Missile Launcher and Rocket Launcher attacks.\nIn combat, increases DMG taken by enemies by <color=#F74848>10%</color>.\nST Body HP <color=#F74848>+10%</color> and DMG <color=#F74848>+5%</color>."
       },
       "crafting": [
         {
@@ -688,9 +748,29 @@
         },
         {
           "kind": "material",
-          "label": "AC Blueprint",
-          "icon": "data/backpacks/materials/ac-blueprint.png",
-          "qty": 1
+          "label": "Outrider Blueprint",
+          "icon": "data/items/Icon_item_11530018.png",
+          "qty": 1,
+          "crafting": [
+            {
+              "kind": "material",
+              "label": "UNSC Arsenal Handbook V",
+              "icon": "data/items/Icon_item_12100029.png",
+              "qty": 3
+            },
+            {
+              "kind": "material",
+              "label": "UNSC Arsenal Handbook VII",
+              "icon": "data/items/Icon_item_12100073.png",
+              "qty": 3
+            },
+            {
+              "kind": "material",
+              "label": "UNCS Bounty Medal VI",
+              "icon": "data/items/Icon_item_12100033.png",
+              "qty": 6
+            }
+          ]
         }
       ]
     },

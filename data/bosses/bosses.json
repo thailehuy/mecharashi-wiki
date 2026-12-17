@@ -281,9 +281,2112 @@
       "pilot_id": "10101106",
       "portrait": "data/unlisted/pilot_images_half/Pilot_10101106A_half.png",
       "avatar": "data/unlisted/pilot_images_raw/Pilot_10101106A_Raw.png"
+    },
+    "IDT Shin Sagara": {
+      "name": "IDT Shin Sagara",
+      "pilot_id": null,
+      "portrait": "data/unlisted/pilot_images_other/Half/Pilot_10103104A_half.png",
+      "avatar": "data/unlisted/pilot_images_other/Raw/Pilot_10103104A_Raw.png"
     }
   },
   "armed_conquest": [
+    {
+      "number": 15,
+      "name": "The Nameless",
+      "version": "2.7",
+      "stages": [
+        {
+          "slot": 1,
+          "boss": "Eller",
+          "mech": "Igniter (XR parts)",
+          "cls": "Medium",
+          "difficulties": [
+            "Normal",
+            "Hard",
+            "Extreme",
+            "Inferno"
+          ],
+          "hp": {
+            "Normal": {
+              "body": 117687,
+              "arm": 73636,
+              "legs": 87972
+            },
+            "Hard": {
+              "body": 127926,
+              "arm": 80042,
+              "legs": 95626
+            },
+            "Extreme": {
+              "body": 152641,
+              "arm": 95506,
+              "legs": 114100
+            },
+            "Inferno": {
+              "body": 232550,
+              "arm": 145505,
+              "legs": 173833
+            }
+          },
+          "title": "Imprint",
+          "skills": [
+            {
+              "name": "Multi-Lock",
+              "kind": "active",
+              "icon": "Icon_skill_order_5129",
+              "description": "Uses two Rocket Launchers to attack 2 targets, dealing 0.25x DMG to each part of all units within range. After combat, applies [Sticky Grenade] to targets, lasting for 2 turns, and inflicts [Burning Terrain] on tiles hit after combat, lasting for 2 turns.",
+              "buffs": [
+                {
+                  "name": "Sticky Grenade",
+                  "description": "Movement -1. Stacks up to 2 times."
+                },
+                {
+                  "name": "Burning Terrain",
+                  "description": "Deals [Fixed DMG] equal to 12% of Max HP to all parts of enemies that remain on this tile."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                }
+              ]
+            },
+            {
+              "name": "Incineration",
+              "kind": "active",
+              "icon": "Icon_skill_order_1123",
+              "description": "Simultaneously uses two Flamethrowers to attack all targets within range, dealing 0.35x DMG 2 times. If the target hit has Movement less than or equal to 2, additionally applies [Temperature Control], lasting for 1 turn.",
+              "buffs": [
+                {
+                  "name": "Temperature Control",
+                  "description": "Final DMG -99%. Before actively attacking, for every 1 tile moved, Final DMG +33%, up to +99%. Cannot deal damage without having moved."
+                }
+              ]
+            },
+            {
+              "name": "Periphery Bombing",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_1142",
+              "description": "At start of turn, uses a Rocket Launcher to attack all targets within Early Warning range, dealing 10,000 [Fixed DMG] to each part. Can be activated again after an interval of 1 turn.",
+              "buffs": [
+                {
+                  "name": "Limit Break",
+                  "description": "DMG Dealt +100%, Hit Rate +100%."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                }
+              ]
+            },
+            {
+              "name": "Rookie on the Road",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_4108",
+              "description": "After actively attacking, triggers [Re-Act]. Can trigger again after a 1 turn interval. At end of action, gains 1 stack of [Preheat]. Accumulating stacks grants various effects:\nWhen possessing 1 stack of [Preheat], movement ignores collision.\nWhen possessing 3 stacks of [Preheat], after actively attacking with a Tactical Weapon, applies [Blazing Terrain] to the targeted tile, lasting for 2 turns. After actively attacking with an Assault Weapon, applies [Blazing Terrain] to the targeted tile, lasting for 1 turn.\nWhen possessing 5 stacks of [Preheat], gains [Limit Break].",
+              "buffs": [
+                {
+                  "name": "Limit Break",
+                  "description": "DMG Dealt +100%, Hit Rate +100%."
+                },
+                {
+                  "name": "Re-Act",
+                  "description": "Can launch active attacks again. Before attacking, can move with full movement distance."
+                },
+                {
+                  "name": "Preheat",
+                  "description": "DMG Taken -10%."
+                },
+                {
+                  "name": "Blazing Terrain",
+                  "description": "Deals [Fixed DMG] equal to 30% of Max HP to all parts of enemies that remain on this tile."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                }
+              ]
+            }
+          ],
+          "extreme_modifiers": [
+            {
+              "name": "Proximal Defense",
+              "difficulty": "Extreme",
+              "description": "When attacked, if the attacker is less than 5 tiles away, each tile of distance closer reduces this attack's DMG by 25%, up to 100% at a distance of 1 tile."
+            }
+          ],
+          "description": "Stop chasing so hard. Do you want to become a Remnant?",
+          "bounties": [
+            {
+              "name": "Quick Resolution",
+              "conditions": {
+                "Normal": "Win within 6 turns",
+                "Hard": "Win within 6 turns",
+                "Extreme": "Win within 6 turns",
+                "Inferno": "Win within 6 turns"
+              },
+              "rewards": {
+                "Normal": "Memory Fragment ×30",
+                "Hard": "Memory Fragment ×30",
+                "Extreme": "EN Container ×1",
+                "Inferno": "Bay Bits ×40"
+              }
+            },
+            {
+              "name": "Cautiously Does It",
+              "conditions": {
+                "Normal": "Your team is damaged by Blazing Terrain no more than 2 times",
+                "Hard": "Your team is damaged by Burning Terrain or Blazing Terrain no more than 1 time",
+                "Extreme": "Your team doesn't take any damage from Burning Terrain or Blazing Terrain",
+                "Inferno": "Your team doesn't take any damage from Burning Terrain or Blazing Terrain"
+              },
+              "rewards": {
+                "Normal": "Solid Arashium ×20",
+                "Hard": "EN Container ×1",
+                "Extreme": "Solid Arashium ×20",
+                "Inferno": "Solid Arashium ×10"
+              }
+            },
+            {
+              "name": "Safe and Sound",
+              "conditions": {
+                "Normal": "All of your team members survive",
+                "Hard": "All of your team members survive",
+                "Extreme": "All of your team members survive",
+                "Inferno": "All of your team members survive"
+              },
+              "rewards": {
+                "Normal": "Solid Arashium ×35",
+                "Hard": "Solid Arashium ×35",
+                "Extreme": "Solid Arashium ×35",
+                "Inferno": "EN Container ×1"
+              }
+            }
+          ],
+          "clues": [
+            {
+              "name": "Arm Guards",
+              "subtitle": "Close-fitting and comfortable.",
+              "text": {
+                "Normal": "Made from a blend of high-stretch fabric and wear-resistant polyester, matte black, tapered to fit the forearm, and secured with finger holes.",
+                "Hard": "Made from a blend of high-stretch fabric and wear-resistant polyester, matte black, tapered to fit the forearm, and secured with finger holes. The inside is covered with silicone anti-slip texture for greater stability, and the end is thickened elastic cotton.",
+                "Extreme": "Made from a blend of high-stretch fabric and wear-resistant polyester, matte black, tapered to fit the forearm, and secured with finger holes. The inside is covered with silicone anti-slip texture for greater stability, and the end is thickened elastic cotton. After long use, one of Eller's sleeve guards has become a little damaged. She wanted to replace it, but none of the alternatives felt comfortable.",
+                "Inferno": "Made from a blend of high-stretch fabric and wear-resistant polyester, matte black, tapered to fit the forearm, and secured with finger holes. The inside is covered with silicone anti-slip texture for greater stability, and the end is thickened elastic cotton. After long use, one of Eller's sleeve guards has become a little damaged. She wanted to replace it, but none of the alternatives felt comfortable. Egbert and Ridgewald look for replacements whenever they get the chance, but unfortunately, they have not found anything especially suitable."
+              }
+            },
+            {
+              "name": "Heavy Grenade",
+              "subtitle": "A deadly threat that can be armed in an instant.",
+              "text": {
+                "Normal": "A dark gray matte-alloy surface with a red warning mark painted on the bottom.",
+                "Hard": "A dark gray matte-alloy surface with a red warning mark painted on the bottom. The mount is reinforced with a leather pad and fixed with brown cord, but Eller can remove it quickly by habit.",
+                "Extreme": "A dark gray matte-alloy surface with a red warning mark painted on the bottom. The mount is reinforced with a leather pad and fixed with brown cord, but Eller can remove it quickly by habit. After detonating at close range, the grenade instantly scatters high-speed metal fragments and creates a shockwave, dealing massive damage.",
+                "Inferno": "A dark gray matte-alloy surface with a red warning mark painted on the bottom. The mount is reinforced with a leather pad and fixed with brown cord, but Eller can remove it quickly by habit. After detonating at close range, the grenade instantly scatters high-speed metal fragments and creates a shockwave, dealing massive damage. Meritus once envied its power, but after testing its weight, he immediately gave up on carrying the same model as Eller."
+              }
+            },
+            {
+              "name": "Harmonica",
+              "subtitle": "Yes, Eller plays it very well.",
+              "text": {
+                "Normal": "A chrome-nickel alloy shell, about ten centimeters long, with a classic brushed texture and ten-hole design.",
+                "Hard": "A chrome-nickel alloy shell, about ten centimeters long, with a classic brushed texture and ten-hole design. It comes with an old dark-brown leather case, and after so many years of use, the lining often flakes off.",
+                "Extreme": "A chrome-nickel alloy shell, about ten centimeters long, with a classic brushed texture and ten-hole design. It comes with an old dark-brown leather case, and after so many years of use, the lining often flakes off. Eller learned to play harmonica from her father, and the two of them made many happy memories with that little instrument.",
+                "Inferno": "A chrome-nickel alloy shell, about ten centimeters long, with a classic brushed texture and ten-hole design. It comes with an old dark-brown leather case, and after so many years of use, the lining often flakes off. Eller learned to play harmonica from her father, and the two of them made many happy memories with that little instrument. After coming to Milkhama, Eller still plays it from time to time. The soothing music feels like a cool breeze across this hot, dry land... one of her few ways to relax."
+              }
+            }
+          ],
+          "drops": {
+            "Normal": {
+              "items": [
+                {
+                  "name": "Monolith Bounty Medal IV",
+                  "icon": "Icon_item_12100052"
+                },
+                {
+                  "name": "Monolith Bounty Medal V",
+                  "icon": "Icon_item_12100053"
+                }
+              ]
+            },
+            "Hard": {
+              "items": [
+                {
+                  "name": "Monolith Bounty Medal IV",
+                  "icon": "Icon_item_12100052"
+                },
+                {
+                  "name": "Monolith Bounty Medal V",
+                  "icon": "Icon_item_12100053"
+                }
+              ]
+            },
+            "Extreme": {
+              "first": [
+                {
+                  "name": "Eller Annihilation Voucher ×2",
+                  "boss": "Eller"
+                }
+              ]
+            },
+            "Inferno": {
+              "first": [
+                {
+                  "name": "Solid Arashium ×30",
+                  "icon": "Icon_currency_002"
+                }
+              ]
+            }
+          },
+          "maps": {
+            "Normal": 8421,
+            "Hard": 8422,
+            "Extreme": 8423,
+            "Inferno": 8424
+          }
+        },
+        {
+          "slot": 2,
+          "boss": "Aiden",
+          "mech": "Mithril (XR parts)",
+          "cls": "Medium",
+          "difficulties": [
+            "Normal",
+            "Hard",
+            "Extreme",
+            "Inferno"
+          ],
+          "hp": {
+            "Normal": {
+              "body": 117687,
+              "arm": 73636,
+              "legs": 87972
+            },
+            "Hard": {
+              "body": 127926,
+              "arm": 80042,
+              "legs": 95626
+            },
+            "Extreme": {
+              "body": 152641,
+              "arm": 95506,
+              "legs": 114100
+            },
+            "Inferno": {
+              "body": 232550,
+              "arm": 145505,
+              "legs": 173833
+            }
+          },
+          "title": "Decoy Shell‌",
+          "skills": [
+            {
+              "name": "MG Penetration",
+              "kind": "active",
+              "icon": "Icon_skill_order_1126",
+              "description": "Uses a Machine Gun to attack all targets in a 3-tile line, dealing 1.2x AoE DMG. This attack ignores 100% of the target's Armor."
+            },
+            {
+              "name": "Turbo Thrust",
+              "kind": "active",
+              "icon": "Icon_skill_main_1123",
+              "description": "Uses a Shotgun to attack a target, dealing 1.5x DMG. After combat, pushes the target back 1 tile. If the path is blocked, inflicts [Crash] on the target, lasting for 1 turn.",
+              "buffs": [
+                {
+                  "name": "Crash",
+                  "description": "Unable to take action!"
+                }
+              ]
+            },
+            {
+              "name": "Focused Breakthrough",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_5224",
+              "description": "At end of action, applies [Focused Breakthrough] to 1 random enemy unit. This effect has a 2-turn trigger interval.\nWhen possessing no less than 15 stacks of [Advantage], ATK +50%, the cooldown of [MG Penetration] is reduced to 1 turn, and can trigger [Re-Act] 1 time per turn.",
+              "buffs": [
+                {
+                  "name": "Advantage",
+                  "description": "[Fixed DMG] Dealt +10%, DMG Taken -10%. Stacks up to 40 times."
+                },
+                {
+                  "name": "Re-Act",
+                  "description": "Can launch active attacks again. Before attacking, can move with full movement distance."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                }
+              ]
+            },
+            {
+              "name": "Emergency Arm Repair",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_3101",
+              "description": "If an Arm is destroyed, repairs all current HP of the Arm before the next action and gains [Underperformance]. Each Arm can trigger this effect once.",
+              "buffs": [
+                {
+                  "name": "Underperformance",
+                  "description": "DMG -50% when attacking with the current weapon."
+                }
+              ]
+            },
+            {
+              "name": "Ambusher",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_1105",
+              "description": "At the start of battle and end of turn, gains 16 stacks of [Advantage]. Cannot trigger again for two turns after activation.\nAfter actively attacking, deals Fixed DMG equal to 12% of Weapon ATK to the target and all enemies within 2 or 3 tiles (equal to the attack range of the weapon used).\nEach time an enemy unit takes 1 instance of Fixed DMG, gains 1 stack of [Advantage]. When taking Fixed DMG, deducts 1 stack of [Advantage].",
+              "buffs": [
+                {
+                  "name": "Advantage",
+                  "description": "[Fixed DMG] Dealt +10%, DMG Taken -10%. Stacks up to 40 times."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                }
+              ]
+            }
+          ],
+          "extreme_modifiers": [
+            {
+              "name": "Circuit Breaker",
+              "difficulty": "Extreme",
+              "description": "Removes [Linked Troops] from enemy units.",
+              "buffs": [
+                {
+                  "name": "Linked Troops",
+                  "description": "When destroyed, deals [Fixed DMG] equal to 2% of Max HP to Aiden."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                }
+              ]
+            }
+          ],
+          "description": "When he arrived, he had nothing but scars.",
+          "bounties": [
+            {
+              "name": "Quick Resolution",
+              "conditions": {
+                "Normal": "Win within 6 turns",
+                "Hard": "Win within 6 turns",
+                "Extreme": "Win within 6 turns",
+                "Inferno": "Win within 6 turns"
+              },
+              "rewards": {
+                "Normal": "Memory Fragment ×30",
+                "Hard": "Memory Fragment ×30",
+                "Extreme": "EN Container ×1",
+                "Inferno": "Bay Bits ×40"
+              }
+            },
+            {
+              "name": "Cautiously Does It",
+              "conditions": {
+                "Normal": "Defeat fewer than 10 enemy refugees",
+                "Hard": "Defeat fewer than 10 enemy refugees",
+                "Extreme": "Defeat fewer than 10 enemy refugees",
+                "Inferno": "Defeat fewer than 10 enemy refugees"
+              },
+              "rewards": {
+                "Normal": "Solid Arashium ×20",
+                "Hard": "EN Container ×1",
+                "Extreme": "Solid Arashium ×20",
+                "Inferno": "Solid Arashium ×10"
+              }
+            },
+            {
+              "name": "Safe and Sound",
+              "conditions": {
+                "Normal": "All of your team members survive",
+                "Hard": "All of your team members survive",
+                "Extreme": "All of your team members survive",
+                "Inferno": "All of your team members survive"
+              },
+              "rewards": {
+                "Normal": "Solid Arashium ×35",
+                "Hard": "Solid Arashium ×35",
+                "Extreme": "Solid Arashium ×35",
+                "Inferno": "EN Container ×1"
+              }
+            }
+          ],
+          "clues": [
+            {
+              "name": "Woven Bead Hair Strand",
+              "subtitle": "A rough handmade charm carrying a blessing from home.",
+              "text": {
+                "Normal": "A hair ornament strung from handmade beads and small charms. In Aiden's hometown, mothers weave these by hand as prayers for their children's safety.",
+                "Hard": "A hair ornament strung from handmade beads and small charms. In Aiden's hometown, mothers weave these by hand as prayers for their children's safety. The one his mother made for him was lost years ago in the long wars. The one lying in his keepsake box now is only a replica his wife wove from his description.",
+                "Extreme": "A hair ornament strung from handmade beads and small charms. In Aiden's hometown, mothers weave these by hand as prayers for their children's safety. The one his mother made for him was lost years ago in the long wars. The one lying in his keepsake box now is only a replica his wife wove from his description. But that is not so bad, is it?",
+                "Inferno": "A hair ornament strung from handmade beads and small charms. In Aiden's hometown, mothers weave these by hand as prayers for their children's safety. The one his mother made for him was lost years ago in the long wars. The one lying in his keepsake box now is only a replica his wife wove from his description. But that is not so bad, is it? Aiden will treasure that feeling forever, until the day he has to enter the grave."
+              }
+            },
+            {
+              "name": "Multi-Tool Sleeve Knife",
+              "subtitle": "One more way to stay alive never hurts.",
+              "text": {
+                "Normal": "A metal folding blade about eight centimeters long, with a black anti-slip coating on the casing.",
+                "Hard": "A metal folding blade about eight centimeters long, with a black anti-slip coating on the casing. The spring clip has many tiny scratches, and there seem to be traces of fresh oil around the rivets.",
+                "Extreme": "A metal folding blade about eight centimeters long, with a black anti-slip coating on the casing. The spring clip has many tiny scratches, and there seem to be traces of fresh oil around the rivets. Long use has polished the handle to a faint shine, and the blade itself shows several worn spots...",
+                "Inferno": "A metal folding blade about eight centimeters long, with a black anti-slip coating on the casing. The spring clip has many tiny scratches, and there seem to be traces of fresh oil around the rivets. Long use has polished the handle to a faint shine, and the blade itself shows several worn spots... This is Aiden's personal weapon. When he first came to Milkhama, he could not sleep at all unless he could feel the sleeve knife against him."
+              }
+            },
+            {
+              "name": "Metal Lighter",
+              "subtitle": "An old lighter with a flame that sometimes wavers.",
+              "text": {
+                "Normal": "A slightly worn metal casing with scraps of torn advertisement paper still stuck to it. It was probably a free giveaway.",
+                "Hard": "A slightly worn metal casing with scraps of torn advertisement paper still stuck to it. It was probably a free giveaway. The striker wheel was sanded smooth to dull the sharp sensation when flicking it.",
+                "Extreme": "A slightly worn metal casing with scraps of torn advertisement paper still stuck to it. It was probably a free giveaway. The striker wheel was sanded smooth to dull the sharp sensation when flicking it. A loop of thin copper wire is wrapped around the side seam, which may mean it was once taken apart.",
+                "Inferno": "A slightly worn metal casing with scraps of torn advertisement paper still stuck to it. It was probably a free giveaway. The striker wheel was sanded smooth to dull the sharp sensation when flicking it. A loop of thin copper wire is wrapped around the side seam, which may mean it was once taken apart. So far, this lighter has only ever appeared in Aiden's kitchen."
+              }
+            }
+          ],
+          "drops": {
+            "Normal": {
+              "items": [
+                {
+                  "name": "Monolith Bounty Medal VI",
+                  "icon": "Icon_item_12100054"
+                },
+                {
+                  "name": "Monolith Bounty Medal V",
+                  "icon": "Icon_item_12100053"
+                }
+              ]
+            },
+            "Hard": {
+              "items": [
+                {
+                  "name": "Monolith Bounty Medal VI",
+                  "icon": "Icon_item_12100054"
+                },
+                {
+                  "name": "Monolith Bounty Medal V",
+                  "icon": "Icon_item_12100053"
+                }
+              ]
+            },
+            "Extreme": {
+              "first": [
+                {
+                  "name": "Aiden Annihilation Voucher ×2",
+                  "boss": "Aiden"
+                }
+              ]
+            },
+            "Inferno": {
+              "first": [
+                {
+                  "name": "Solid Arashium ×30",
+                  "icon": "Icon_currency_002"
+                }
+              ]
+            }
+          },
+          "maps": {
+            "Normal": 8417,
+            "Hard": 8418,
+            "Extreme": 8419,
+            "Inferno": 8420
+          }
+        },
+        {
+          "slot": 3,
+          "boss": "Morgana",
+          "mech": "FierceJaw (Centurion parts)",
+          "cls": "Heavy",
+          "difficulties": [
+            "Normal",
+            "Hard",
+            "Extreme",
+            "Inferno"
+          ],
+          "hp": {
+            "Normal": {
+              "body": 99304,
+              "arm": 49903,
+              "legs": 74444
+            },
+            "Hard": {
+              "body": 132926,
+              "arm": 66799,
+              "legs": 99649
+            },
+            "Extreme": {
+              "body": 183997,
+              "arm": 92463,
+              "legs": 137934
+            },
+            "Inferno": {
+              "body": 280322,
+              "arm": 140869,
+              "legs": 210145
+            }
+          },
+          "title": "Prey",
+          "skills": [
+            {
+              "name": "Armor-Crushing Strike",
+              "kind": "active",
+              "icon": "Icon_skill_main_1018",
+              "description": "Uses a Large Shield to attack a target, dealing [Fixed DMG] equal to 5% of the current Arm's Max HP plus 20% of its current HP. Guaranteed 100% Hit and targets the Body, dealing Splash DMG equal to 50% of the damage dealt to all other parts. Upon hit, destroys the current Arm.",
+              "buffs": [
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                }
+              ]
+            },
+            {
+              "name": "Shackling Shot",
+              "kind": "active",
+              "icon": "Icon_skill_main_1125",
+              "description": "Uses a Machine Gun to deal 1.5x DMG to the target, deals [Fixed DMG] equal to 12% of its Max HP, and applies [Movement Inhibition II] to the target hit, lasting for 1 turn.",
+              "buffs": [
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                },
+                {
+                  "name": "Movement Inhibition II",
+                  "description": "Movement -2"
+                }
+              ]
+            },
+            {
+              "name": "Backup Shield",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_3101",
+              "description": "After taking action, if the shield Arm is destroyed, repairs the shield Arm and restores 80% of its HP. Triggers [Balance], up to 2 times.",
+              "buffs": [
+                {
+                  "name": "Balance",
+                  "description": "Equalizes HP percentage across all parts. Destroyed parts are not included."
+                }
+              ]
+            },
+            {
+              "name": "Emergency Arm Repair - EX",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_3101",
+              "description": "If a non-shield Arm is destroyed, repairs all HP of the Arm before the next action and gains [Underperformance]. Can only trigger 1 time.",
+              "buffs": [
+                {
+                  "name": "Underperformance",
+                  "description": "DMG -50% when attacking with the current weapon."
+                }
+              ]
+            },
+            {
+              "name": "Shield Detonation",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_5207",
+              "description": "When the Shield Arm is destroyed, deals [Fixed DMG] equal to 10% of Max HP to all enemy units within 1 tile of the attacker and applies [Polluted] to the target.\nObtains 60 stacks of [Tenacious] at the start and beginning of action. When hit during combat, removes 1 stack of [Tenacious] per 1 hit and converts it into 1 stack of [Shatter].\nWhen Body Max HP first drops to 60% or below, deals [Fixed DMG] equal to 10% of Max HP to self and to all enemy units within 1 block of the farthest enemy target and applies [Polluted].\nThen repairs 50% HP of its Arm and switches its Weapon to Dual Guns, enabling the use of [Pinning Barrage]. Each turn, can launch 1 [Re-ATK].",
+              "buffs": [
+                {
+                  "name": "Shatter",
+                  "description": "Armor -1%. Stacks up to 60 times. Removed at the start of action."
+                },
+                {
+                  "name": "Tenacious",
+                  "description": "Applied DMG Taken -1%. Stacks up to 60 times. Each hit during combat converts into 1 stack of [Shatter]."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                },
+                {
+                  "name": "Polluted",
+                  "description": "Percentage Fixed DMG Taken +100%, DMG -15%. Stacks up to 3 times. At end of action, spreads to one random ally within 1 ring."
+                },
+                {
+                  "name": "Pinning Barrage",
+                  "description": "Target's Applied DMG in the next turn -30%. Removed at the end of the turn."
+                },
+                {
+                  "name": "Re-ATK",
+                  "description": "After the current attack ends, trigger one additional attack. Unable to move before the additional attack unless stated otherwise."
+                }
+              ]
+            }
+          ],
+          "extreme_modifiers": [
+            {
+              "name": "Emergency Evacuation",
+              "difficulty": "Extreme",
+              "description": "Each time a part is destroyed, Dodge Rate +10%. Stacks up to 3 times."
+            }
+          ],
+          "description": "The blade remembers your blood. We will meet again.",
+          "bounties": [
+            {
+              "name": "Quick Resolution",
+              "conditions": {
+                "Normal": "Win within 6 turns",
+                "Hard": "Win within 6 turns",
+                "Extreme": "Win within 6 turns",
+                "Inferno": "Win within 6 turns"
+              },
+              "rewards": {
+                "Normal": "EN Container ×1",
+                "Hard": "EN Container ×1",
+                "Extreme": "EN Container ×1",
+                "Inferno": "Bay Bits ×40"
+              }
+            },
+            {
+              "name": "Secondary Wear",
+              "conditions": {
+                "Normal": "The boss's shield is destroyed by allies no more than 2 times",
+                "Hard": "The boss's shield is destroyed by allies no more than 2 times",
+                "Extreme": "The boss's shield is destroyed by allies no more than 2 times",
+                "Inferno": "The boss's shield is destroyed by allies no more than 2 times"
+              },
+              "rewards": {
+                "Normal": "Memory Fragment ×30",
+                "Hard": "Solid Arashium ×20",
+                "Extreme": "Solid Arashium ×20",
+                "Inferno": "Solid Arashium ×10"
+              }
+            },
+            {
+              "name": "Safe and Sound",
+              "conditions": {
+                "Normal": "All of your team members survive",
+                "Hard": "All of your team members survive",
+                "Extreme": "All of your team members survive",
+                "Inferno": "All of your team members survive"
+              },
+              "rewards": {
+                "Normal": "Solid Arashium ×35",
+                "Hard": "Solid Arashium ×35",
+                "Extreme": "Solid Arashium ×35",
+                "Inferno": "EN Container ×1"
+              }
+            }
+          ],
+          "clues": [
+            {
+              "name": "Arm Pouch",
+              "subtitle": "Sturdy, practical, and common among frontline operators.",
+              "text": {
+                "Normal": "A small storage pouch that fits the arm perfectly, allowing quick access to weapon parts during stealth or close combat.",
+                "Hard": "A small storage pouch that fits the arm perfectly, allowing quick access to weapon parts during stealth or close combat. It is a flat, narrow strip made from high-density tear-resistant canvas with a waterproof coating.",
+                "Extreme": "A small storage pouch that fits the arm perfectly, allowing quick access to weapon parts during stealth or close combat. It is a flat, narrow strip made from high-density tear-resistant canvas with a waterproof coating. The lining is made of light cut-resistant material and can hold sharp accessories.",
+                "Inferno": "A small storage pouch that fits the arm perfectly, allowing quick access to weapon parts during stealth or close combat. It is a flat, narrow strip made from high-density tear-resistant canvas with a waterproof coating. The lining is made of light cut-resistant material and can hold sharp accessories. Morgana has always taken good care of her belongings, so this little pouch still looks new even after countless firefights."
+              }
+            },
+            {
+              "name": "Voice Recorder",
+              "subtitle": "Built with a strong encryption chip, so there is no need to worry about leaks.",
+              "text": {
+                "Normal": "A slim titanium-alloy recorder body, light, compact, and waterproofed.",
+                "Hard": "A slim titanium-alloy recorder body, light, compact, and waterproofed. It has a rubber anti-slip strip and record button on the side, plus a dedicated external memory-card slot on the bottom, though Morgana rarely uses it.",
+                "Extreme": "A slim titanium-alloy recorder body, light, compact, and waterproofed. It has a rubber anti-slip strip and record button on the side, plus a dedicated external memory-card slot on the bottom, though Morgana rarely uses it. During missions, Morgana uses the voice recorder to make simple verbal notes on the operation, then organizes and archives them afterward.",
+                "Inferno": "A slim titanium-alloy recorder body, light, compact, and waterproofed. It has a rubber anti-slip strip and record button on the side, plus a dedicated external memory-card slot on the bottom, though Morgana rarely uses it. During missions, Morgana uses the voice recorder to make simple verbal notes on the operation, then organizes and archives them afterward. The recorder has a built-in detonation program and can be remotely destroyed if lost."
+              }
+            },
+            {
+              "name": "Pocket Watch",
+              "subtitle": "An item that does not quite seem to match Morgana.",
+              "text": {
+                "Normal": "An old wind-up pocket watch with a silver case, embossed with scrollwork and rose patterns.",
+                "Hard": "An old wind-up pocket watch with a silver case, embossed with scrollwork and rose patterns. The round domed glass has yellowed slightly, meaning this watch has probably been with its owner for a long time.",
+                "Extreme": "An old wind-up pocket watch with a silver case, embossed with scrollwork and rose patterns. The round domed glass has yellowed slightly, meaning this watch has probably been with its owner for a long time. A short serial number is engraved on the inner cover, and the movement can be faintly seen through the cutouts.",
+                "Inferno": "An old wind-up pocket watch with a silver case, embossed with scrollwork and rose patterns. The round domed glass has yellowed slightly, meaning this watch has probably been with its owner for a long time. A short serial number is engraved on the inner cover, and the movement can be faintly seen through the cutouts. Morgana always carries it with her, but rarely shows it to anyone. Maybe it holds something from her past... Does it? Who knows."
+              }
+            }
+          ],
+          "drops": {
+            "Normal": {
+              "items": [
+                {
+                  "name": "Monolith Bounty Medal IV",
+                  "icon": "Icon_item_12100052"
+                },
+                {
+                  "name": "Monolith Bounty Medal VI",
+                  "icon": "Icon_item_12100054"
+                }
+              ]
+            },
+            "Hard": {
+              "items": [
+                {
+                  "name": "Monolith Bounty Medal IV",
+                  "icon": "Icon_item_12100052"
+                },
+                {
+                  "name": "Monolith Bounty Medal VI",
+                  "icon": "Icon_item_12100054"
+                }
+              ]
+            },
+            "Extreme": {
+              "first": [
+                {
+                  "name": "Morgana Annihilation Voucher ×2",
+                  "boss": "Morgana"
+                }
+              ]
+            },
+            "Inferno": {
+              "first": [
+                {
+                  "name": "Solid Arashium ×30",
+                  "icon": "Icon_currency_002"
+                }
+              ]
+            }
+          },
+          "maps": {
+            "Normal": 8425,
+            "Hard": 8426,
+            "Extreme": 8427,
+            "Inferno": 8428
+          }
+        },
+        {
+          "slot": 4,
+          "boss": "Ridgewald",
+          "mech": "Fenrisúlfr (XR parts)",
+          "cls": "Medium",
+          "difficulties": [
+            "Normal",
+            "Hard",
+            "Extreme",
+            "Inferno"
+          ],
+          "hp": {
+            "Normal": {
+              "body": 117687,
+              "arm": 73636,
+              "legs": 87972
+            },
+            "Hard": {
+              "body": 127926,
+              "arm": 80042,
+              "legs": 95626
+            },
+            "Extreme": {
+              "body": 152641,
+              "arm": 95506,
+              "legs": 114100
+            },
+            "Inferno": {
+              "body": 232550,
+              "arm": 145505,
+              "legs": 173833
+            }
+          },
+          "title": "Echoes",
+          "skills": [
+            {
+              "name": "Observational Strike",
+              "kind": "active",
+              "icon": "Icon_skill_order_1002",
+              "description": "Prioritizes attacking one enemy unit on a [EM Shield Matrix] across the battlefield, using a Missile Launcher to deal 1.3x DMG to the target. Removes the [EM Shield Matrix] from the impacted tile, and applies [Lock] and 1 stack of [Lock Boost] to the target.",
+              "buffs": [
+                {
+                  "name": "EM Shield Matrix",
+                  "description": "If an allied unit remains on this tile, removes [Lock] and [Lock Boost] from that unit, this terrain has the highest priority."
+                },
+                {
+                  "name": "Lock",
+                  "description": "Boss units can ignore distance when attacking this unit."
+                },
+                {
+                  "name": "Lock Boost",
+                  "description": "DMG Taken +50%. Percentage Fixed DMG Taken +100%. Stacks. Removed after staying on [EM Shield Matrix]."
+                }
+              ]
+            },
+            {
+              "name": "Adequate Supplies",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_5136",
+              "description": "At the start of each turn, fully reloads all Ammo and additionally restores 3 AP."
+            },
+            {
+              "name": "Hunting Line",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_5008",
+              "description": "After an enemy takes action, if they are not within [EM Shield Matrix] and do not have [Lock], applies [Lock] to them.\nInitially enters [Rack Lock]. While in [Rack Lock], after an enemy unit with [Lock] acts, launches [Far-Fire Command] on them.\nFor every 2 active attack damage instances it receives, it teleports to a random location near a designated device.\nWhen the Body's HP drops below 50% for the first time, removes the [Rack Lock] state, gains 1 [Re-Act] per turn, and can use [Great Eagle Offensive].",
+              "buffs": [
+                {
+                  "name": "Lock",
+                  "description": "Boss units can ignore distance when attacking this unit."
+                },
+                {
+                  "name": "Lock Boost",
+                  "description": "DMG Taken +50%. Percentage Fixed DMG Taken +100%. Stacks. Removed after staying on [EM Shield Matrix]."
+                },
+                {
+                  "name": "EM Shield Matrix",
+                  "description": "If an allied unit remains on this tile, removes [Lock] and [Lock Boost] from that unit, this terrain has the highest priority."
+                },
+                {
+                  "name": "Rack Lock",
+                  "description": "Rack Mode. Unable to move. After any unit with [Lock] on the battlefield takes action, triggers an off-field strike on it, dealing [Fixed DMG] equal to 20% of its Maximum HP, and applies 1 stacks of [Lock Boost] to it. Teleports to a random location near a designated device each time it takes damage from 2 active attacks."
+                },
+                {
+                  "name": "Far-Fire Command",
+                  "description": "Summons an off-field strike, dealing [Fixed DMG] equal to 20% of Max HP to all enemy units within 1 ring of the target, and applies 1 stack of [Lock Boost] to the target."
+                },
+                {
+                  "name": "Re-Act",
+                  "description": "Can launch active attacks again. Before attacking, can move with full movement distance."
+                },
+                {
+                  "name": "Great Eagle Offensive",
+                  "description": "Uses a Missile Launcher to attack all targets with [Lock]. Each missile deals 0.8x DMG to the part hit and Splash DMG equal to 50% of this damage to other parts. Applies [Lock Boost] to targets hit. Attacks 5 times in total, prioritizing targets that have not been attacked."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                }
+              ]
+            }
+          ],
+          "extreme_modifiers": [
+            {
+              "name": "Preventive Shield",
+              "difficulty": "Extreme",
+              "description": "Immune to the first instance of damage from each attack."
+            }
+          ],
+          "description": "Submit under my gun, and I will hear your last words.",
+          "bounties": [
+            {
+              "name": "Safe and Sound",
+              "conditions": {
+                "Normal": "All of your team members survive",
+                "Hard": "All of your team members survive",
+                "Extreme": "All of your team members survive",
+                "Inferno": "All of your team members survive"
+              },
+              "rewards": {
+                "Normal": "Transit Voucher ×1",
+                "Hard": "Transit Voucher ×1",
+                "Extreme": "Transit Voucher ×1",
+                "Inferno": "Bulk Voucher ×2"
+              }
+            }
+          ],
+          "clue_unlock": {
+            "Normal": 9,
+            "Hard": 18,
+            "Extreme": 27,
+            "Inferno": 36
+          },
+          "drops": {
+            "Normal": {
+              "items": [
+                {
+                  "name": "Monolith Arsenal Handbook V",
+                  "icon": "Icon_item_12100048"
+                },
+                {
+                  "name": "Monolith Arsenal Handbook VI",
+                  "icon": "Icon_item_12100049"
+                },
+                {
+                  "name": "Monolith Arsenal Handbook VII",
+                  "icon": "Icon_item_12100050"
+                },
+                {
+                  "name": "Monolith Arsenal Handbook VIII",
+                  "icon": "Icon_item_12100051"
+                }
+              ]
+            },
+            "Hard": {
+              "items": [
+                {
+                  "name": "Monolith Arsenal Handbook V",
+                  "icon": "Icon_item_12100048"
+                },
+                {
+                  "name": "Monolith Arsenal Handbook VI",
+                  "icon": "Icon_item_12100049"
+                },
+                {
+                  "name": "Monolith Arsenal Handbook VII",
+                  "icon": "Icon_item_12100050"
+                },
+                {
+                  "name": "Monolith Arsenal Handbook VIII",
+                  "icon": "Icon_item_12100051"
+                }
+              ]
+            },
+            "Extreme": {
+              "first": [
+                {
+                  "name": "Ridgewald Annihilation Voucher ×3",
+                  "boss": "Ridgewald"
+                }
+              ]
+            },
+            "Inferno": {
+              "first": [
+                {
+                  "name": "Upgrade Gunport Deployment Permit ×1",
+                  "icon": "Icon_item_mecha_EliteShield"
+                }
+              ]
+            }
+          },
+          "maps": {
+            "Normal": 8429,
+            "Hard": 8430,
+            "Extreme": 8431,
+            "Inferno": 8432
+          }
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "name": "Outpost No. 9",
+      "version": "2.6",
+      "stages": [
+        {
+          "slot": 1,
+          "boss": "Keller",
+          "mech": "Kong (Centurion parts)",
+          "cls": "Heavy",
+          "difficulties": [
+            "Normal",
+            "Hard",
+            "Extreme",
+            "Inferno"
+          ],
+          "hp": {
+            "Normal": {
+              "body": 99304,
+              "arm": 49903,
+              "legs": 74444
+            },
+            "Hard": {
+              "body": 111647,
+              "arm": 56105,
+              "legs": 83696
+            },
+            "Extreme": {
+              "body": 162717,
+              "arm": 81770,
+              "legs": 121982
+            },
+            "Inferno": {
+              "body": 259043,
+              "arm": 130176,
+              "legs": 194193
+            }
+          },
+          "title": "Dead Angle",
+          "skills": [
+            {
+              "name": "Armor Crush",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_1126",
+              "description": "When all parts are undestroyed, reduces DMG taken by the Body by 50%, while other parts take 25% increased DMG.\nWhen any part is destroyed, [[Preparedness]]'s effect changes, granting [Comprehensive Armor] to all undestroyed parts and dealing Splash DMG equal to 50% of the damage dealt to 3 parts other than the part hit when attacking.",
+              "buffs": [
+                {
+                  "name": "Comprehensive Armor",
+                  "description": "Gains 5% Temporary HP."
+                }
+              ]
+            },
+            {
+              "name": "Burst Rush",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_1153",
+              "description": "Movement is not obstructed by enemy units. When attacked, triggers [Pursuit] and moves 2 tiles. When successfully reaching the target, executes [Pursuit Retaliation], dealing 2x1.0 DMG.",
+              "buffs": [
+                {
+                  "name": "Pursuit",
+                  "description": "Automatically moves toward any enemy that attacks you."
+                },
+                {
+                  "name": "Pursuit Retaliation",
+                  "description": "If unable to retaliate in combat, triggers [Pursuit] and moves 2 tiles toward the attacker after combat. When successfully reaching the target, executes [Two-Handed Retaliation], dealing 1x2 DMG."
+                },
+                {
+                  "name": "Two-Handed Retaliation (Dual Gun Retaliation)",
+                  "description": "After the enemy attacks this unit, uses two Machine Guns to retaliate."
+                }
+              ]
+            },
+            {
+              "name": "Unbound Mobility",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_5103",
+              "description": "Immune to Movement Down."
+            },
+            {
+              "name": "Preparedness",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_2103",
+              "description": "When subjected to an active attack and not possessing extra HP before combat, randomly grants [Partial Armor] to 1 part after combat.\nDamage of enemies within 3 tiles decreases by 20%, with an additional decrease of 40% for each tile closer they are, up to a maximum decrease of 100%.\nIf possessing extra HP during combat, Crit Rate +100%, attacks cannot be dodged, and prioritizes the Body.\nMovement is not reduced due to Legs Vulnerability.",
+              "buffs": [
+                {
+                  "name": "Partial Armor",
+                  "description": "Gains 15% Temporary HP."
+                },
+                {
+                  "name": "DMG Down III",
+                  "description": "DMG Dealt -100%."
+                }
+              ]
+            }
+          ],
+          "extreme_modifiers": [
+            {
+              "name": "Beacon Reboot",
+              "difficulty": "Extreme",
+              "description": "Reactivates destroyed beacons on the fourth turn."
+            }
+          ],
+          "description": "\"They're probably dead by now.\" But faced with stack after stack of cash, he swallows the words.",
+          "bounties": [
+            {
+              "name": "Quick Resolution",
+              "conditions": {
+                "Normal": "Win within 6 turns",
+                "Hard": "Win within 6 turns",
+                "Extreme": "Win within 6 turns",
+                "Inferno": "Win within 6 turns"
+              },
+              "rewards": {
+                "Normal": "Memory Fragment ×30",
+                "Hard": "Memory Fragment ×30",
+                "Extreme": "EN Container ×1",
+                "Inferno": "Bay Bits ×40"
+              }
+            },
+            {
+              "name": "Stable Survival",
+              "conditions": {
+                "Normal": "All parts of your units are undestroyed at the time of victory",
+                "Hard": "All parts of your units are undestroyed at the time of victory",
+                "Extreme": "All parts of your units are undestroyed at the time of victory",
+                "Inferno": "All parts of your units are undestroyed at the time of victory"
+              },
+              "rewards": {
+                "Normal": "Solid Arashium ×20",
+                "Hard": "EN Container ×1",
+                "Extreme": "Solid Arashium ×20",
+                "Inferno": "Solid Arashium ×10"
+              }
+            },
+            {
+              "name": "Safe and Sound",
+              "conditions": {
+                "Normal": "All of your team members survive",
+                "Hard": "All of your team members survive",
+                "Extreme": "All of your team members survive",
+                "Inferno": "All of your team members survive"
+              },
+              "rewards": {
+                "Normal": "Solid Arashium ×35",
+                "Hard": "Solid Arashium ×35",
+                "Extreme": "Solid Arashium ×35",
+                "Inferno": "EN Container ×1"
+              }
+            }
+          ],
+          "clues": [
+            {
+              "name": "Portable Longwave Radio",
+              "subtitle": "Tuned and ready at any time.",
+              "text": {
+                "Normal": "A compact, lightweight handheld radio with a slightly worn casing.",
+                "Hard": "A compact, lightweight handheld radio with a slightly worn casing. The knob on the side is marked with obvious oil stains, and the external antenna port is protected by crude but practical soldering and heat-shrink tubing.",
+                "Extreme": "A compact, lightweight handheld radio with a slightly worn casing. The knob on the side is marked with obvious oil stains, and the external antenna port is protected by crude but practical soldering and heat-shrink tubing. This is Keller's personal communicator, his main tool for staying in contact with several long-time clients.",
+                "Inferno": "A compact, lightweight handheld radio with a slightly worn casing. The knob on the side is marked with obvious oil stains, and the external antenna port is protected by crude but practical soldering and heat-shrink tubing. This is Keller's personal communicator, his main tool for staying in contact with several long-time clients. When field work makes things inconvenient, Keller repairs it himself whenever he gets the chance."
+              }
+            },
+            {
+              "name": "Solar Charger",
+              "subtitle": "Always comes in handy when it counts.",
+              "text": {
+                "Normal": "Four foldable photovoltaic panels, with the seams reinforced using electrical tape.",
+                "Hard": "Four foldable photovoltaic panels, with the seams reinforced using electrical tape. One corner of the panel is covered in clear resin, with faint burn marks visible underneath. It was probably patched in a hurry at some point.",
+                "Extreme": "Four foldable photovoltaic panels, with the seams reinforced using electrical tape. One corner of the panel is covered in clear resin, with faint burn marks visible underneath. It was probably patched in a hurry at some point. They are usually stored in a tactical vest together with an external power display and spare battery compartment.",
+                "Inferno": "Four foldable photovoltaic panels, with the seams reinforced using electrical tape. One corner of the panel is covered in clear resin, with faint burn marks visible underneath. It was probably patched in a hurry at some point. They are usually stored in a tactical vest together with an external power display and spare battery compartment. One of the few small things that can keep equipment alive in no man's land, convenient, filthy, and life-saving."
+              }
+            },
+            {
+              "name": "Smart Monocular",
+              "subtitle": "Essential support gear for anyone moving at night.",
+              "text": {
+                "Normal": "An ordinary monocular with a matte camouflage finish.",
+                "Hard": "An ordinary monocular with a matte camouflage finish. It has a front end for mounting filters and a port for a night-vision amplifier.",
+                "Extreme": "An ordinary monocular with a matte camouflage finish. It has a front end for mounting filters and a port for a night-vision amplifier. Long field operations have left the body covered in scratches, with no other notable personal markings.",
+                "Inferno": "An ordinary monocular with a matte camouflage finish. It has a front end for mounting filters and a port for a night-vision amplifier. Long field operations have left the body covered in scratches, with no other notable personal markings. Keller does not use it often, since he does not like taking jobs at night, but it always has a place in his tactical vest just in case."
+              }
+            }
+          ],
+          "drops": {
+            "Normal": {
+              "items": [
+                {
+                  "name": "UNCS Bounty Medal IV",
+                  "icon": "Icon_item_12100031"
+                },
+                {
+                  "name": "UNCS Bounty Medal V",
+                  "icon": "Icon_item_12100032"
+                }
+              ]
+            },
+            "Hard": {
+              "items": [
+                {
+                  "name": "UNCS Bounty Medal IV",
+                  "icon": "Icon_item_12100031"
+                },
+                {
+                  "name": "UNCS Bounty Medal V",
+                  "icon": "Icon_item_12100032"
+                }
+              ]
+            },
+            "Extreme": {
+              "first": [
+                {
+                  "name": "Keller Annihilation Voucher ×2",
+                  "boss": "Keller"
+                }
+              ]
+            },
+            "Inferno": {
+              "first": [
+                {
+                  "name": "Solid Arashium ×30",
+                  "icon": "Icon_currency_002"
+                }
+              ]
+            }
+          },
+          "maps": {
+            "Normal": 8401,
+            "Hard": 8402,
+            "Extreme": 8403,
+            "Inferno": 8404
+          }
+        },
+        {
+          "slot": 2,
+          "boss": "IDT Shin Sagara",
+          "mech": "Dopplesoldner",
+          "cls": "Light",
+          "difficulties": [
+            "Normal",
+            "Hard",
+            "Extreme",
+            "Inferno"
+          ],
+          "hp": {
+            "Normal": {
+              "body": 149670,
+              "arm": 75461,
+              "legs": 112370
+            },
+            "Hard": {
+              "body": 160521,
+              "arm": 80932,
+              "legs": 120517
+            },
+            "Extreme": {
+              "body": 186714,
+              "arm": 94137,
+              "legs": 140182
+            },
+            "Inferno": {
+              "body": 271402,
+              "arm": 136835,
+              "legs": 203764
+            }
+          },
+          "title": "Deep Dive",
+          "skills": [
+            {
+              "name": "Savage Plunder",
+              "kind": "active",
+              "icon": "Icon_skill_main_1159",
+              "description": "Uses an Alter-Blade to attack a target, dealing 1.2x DMG. This attack prioritizes the Body."
+            },
+            {
+              "name": "Anti-Armor Barrage",
+              "kind": "active",
+              "icon": "Icon_skill_main_1117",
+              "description": "Simultaneously uses two Machine Guns to attack a target, dealing 0.7x DMG 2 times. This attack ignores 50% of the target's Armor."
+            },
+            {
+              "name": "Hunter",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_4135",
+              "description": "When equipped with two Machine Guns, gains [Overloaded].\nWhen hit by Tracer - α's [High-Explosive Shell], if both Arms are undestroyed, switches two-handed weapon to Alter-Blades, and this skill is converted to [Annihilator].",
+              "buffs": [
+                {
+                  "name": "Overloaded",
+                  "description": "Range +1. After actively attacking, inflicts [Hunting Mark] on the target hit: DMG taken increased by 50%. Lasts for 2 turns."
+                },
+                {
+                  "name": "High-Explosive Shell",
+                  "description": "When Snipers are in combat, deals [Fixed DMG] equal to 5% of the target's Max HP to all parts of the target after combat. When Snipers engage in a Link Attack, this effect can stack."
+                },
+                {
+                  "name": "Hunting Mark",
+                  "description": "DMG Taken +50%."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                }
+              ]
+            },
+            {
+              "name": "Annihilator",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_4135",
+              "description": "When equipped with two Alter-Blades, gains [Phase]. Prioritizes attacking player units not affected by [Annihilation Mark].\nWhen a Tracer - α's [High-Explosive Shell] hits, if both Arms are undestroyed, switches two-handed weapon to a Machine Gun, and this skill is converted to [Hunter].",
+              "buffs": [
+                {
+                  "name": "Phase",
+                  "description": "Ignores certain terrain obstructions when moving. Movement +1. Attacks are guaranteed to hit the Body. After actively attacking, inflicts [Annihilation Mark] on the target hit, lasting for 2 turns."
+                },
+                {
+                  "name": "Annihilation Mark",
+                  "description": "Unable to receive repairs."
+                },
+                {
+                  "name": "High-Explosive Shell",
+                  "description": "When Snipers are in combat, deals [Fixed DMG] equal to 5% of the target's Max HP to all parts of the target after combat. When Snipers engage in a Link Attack, this effect can stack."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                }
+              ]
+            },
+            {
+              "name": "Guidance Protocol",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_1104",
+              "description": "At the start of the action, if an enemy unit has [Guidance Mark] and both of its own Arms are undestroyed, simultaneously uses two Missile Launchers to attack the target possessing [Guidance Mark]. Each missile deals 0.75x DMG 2 times to all parts of each target. This skill does not consume Ammo.",
+              "buffs": [
+                {
+                  "name": "Guidance Mark",
+                  "description": "Guidance Protocol Track Target"
+                }
+              ]
+            },
+            {
+              "name": "Emergency Arm Repair",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_3101",
+              "description": "If an Arm is destroyed, repairs all current HP of the Arm before the next action and gains [Underperformance]. Each Arm can trigger this effect once.",
+              "buffs": [
+                {
+                  "name": "Underperformance",
+                  "description": "DMG -50% when attacking with the current weapon."
+                }
+              ]
+            },
+            {
+              "name": "Two-Faced Hunter",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_5142",
+              "description": "After actively attacking, triggers [Re-Act]. Can only trigger 1 time per turn.\nAt end of action, gains 1 stack of [Pretense].",
+              "buffs": [
+                {
+                  "name": "Re-Act",
+                  "description": "Can launch active attacks again. Before attacking, can move with full movement distance."
+                },
+                {
+                  "name": "Pretense",
+                  "description": "DMG Dealt +30%, DMG Taken +15%. Immune to displacement effects. Can stack."
+                }
+              ]
+            },
+            {
+              "name": "Two-Faced Hunter",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_5142",
+              "description": "Initially gains 2 stacks of [Stealth Assault].\nAfter actively attacking, triggers [Re-Act]. Can only trigger 1 time per turn.\nAt end of action, gains 1 stack of [Stealth Assault]. When [Stealth Assault] reaches 2 or more stacks, gains [Stealth] effect that cannot be forcibly removed.",
+              "buffs": [
+                {
+                  "name": "Stealth Assault",
+                  "description": "DMG Dealt +30%, DMG Taken -15%. Immune to displacement effects. Can stack."
+                },
+                {
+                  "name": "Re-Act",
+                  "description": "Can launch active attacks again. Before attacking, can move with full movement distance."
+                },
+                {
+                  "name": "Stealth",
+                  "description": "Cannot be targeted by active attacks. [Stealth] is forcibly removed when taking damage, or if enemies exist within 1 adjacent tile."
+                }
+              ]
+            }
+          ],
+          "extreme_modifiers": [
+            {
+              "name": "Falcon's Might",
+              "difficulty": "Extreme",
+              "description": "Shin Sagara gains [Chain Suppression].",
+              "buffs": [
+                {
+                  "name": "Chain Suppression",
+                  "description": "After actively attacking, inflicts [Overclocked] on the target hit."
+                },
+                {
+                  "name": "Overclocked",
+                  "description": "At end of action, loses 10% of Max HP and spreads [Overclocked] to allied units within 1 ring, lasting for 2 turns."
+                }
+              ]
+            }
+          ],
+          "description": "They'll track down every last prey, then open the door to the end.",
+          "bounties": [
+            {
+              "name": "Quick Resolution",
+              "conditions": {
+                "Normal": "Win within 6 turns",
+                "Hard": "Win within 6 turns",
+                "Extreme": "Win within 6 turns",
+                "Inferno": "Win within 6 turns"
+              },
+              "rewards": {
+                "Normal": "Memory Fragment ×30",
+                "Hard": "Memory Fragment ×30",
+                "Extreme": "EN Container ×1",
+                "Inferno": "Bay Bits ×40"
+              }
+            },
+            {
+              "name": "Stable Survival",
+              "conditions": {
+                "Normal": "Tracer - α's HP is above 90% upon victory",
+                "Hard": "Tracer - α's HP is above 90% upon victory",
+                "Extreme": "Tracer - α's HP is above 90% upon victory",
+                "Inferno": "Tracer - α's HP is above 90% upon victory"
+              },
+              "rewards": {
+                "Normal": "Solid Arashium ×20",
+                "Hard": "EN Container ×1",
+                "Extreme": "Solid Arashium ×20",
+                "Inferno": "Solid Arashium ×10"
+              }
+            },
+            {
+              "name": "Safe and Sound",
+              "conditions": {
+                "Normal": "All of your team members survive",
+                "Hard": "All of your team members survive",
+                "Extreme": "All of your team members survive",
+                "Inferno": "All of your team members survive"
+              },
+              "rewards": {
+                "Normal": "Solid Arashium ×35",
+                "Hard": "Solid Arashium ×35",
+                "Extreme": "Solid Arashium ×35",
+                "Inferno": "EN Container ×1"
+              }
+            }
+          ],
+          "clues": [
+            {
+              "name": "Alloy Nameplate",
+              "subtitle": "It is unclear whether it's only worn as a nameplate.",
+              "text": {
+                "Normal": "A thin rectangular plate made of titanium alloy, with a matte finish and laser engraving that has long since become unreadable.",
+                "Hard": "A thin rectangular plate made of titanium alloy, with a matte finish and laser engraving that has long since become unreadable. The bottom of the nameplate has a uniform notch, and a careful touch reveals tiny grooves.",
+                "Extreme": "A thin rectangular plate made of titanium alloy, with a matte finish and laser engraving that has long since become unreadable. The bottom of the nameplate has a uniform notch, and a careful touch reveals tiny grooves. Shin Sagara's two nameplates have always made his teammates curious, and someone once asked where the other one came from...",
+                "Inferno": "A thin rectangular plate made of titanium alloy, with a matte finish and laser engraving that has long since become unreadable. The bottom of the nameplate has a uniform notch, and a careful touch reveals tiny grooves. Shin Sagara's two nameplates have always made his teammates curious, and someone once asked where the other one came from... He said it was a bomb."
+              }
+            },
+            {
+              "name": "Vintage Blade",
+              "subtitle": "A melee weapon that can occasionally reach farther than expected.",
+              "text": {
+                "Normal": "A single-edged alloy blade about one meter long.",
+                "Hard": "A single-edged alloy blade about one meter long. The sheath is made of reinforced composite material and fitted with shoulder-strap rings.",
+                "Extreme": "A single-edged alloy blade about one meter long. The sheath is made of reinforced composite material and fitted with shoulder-strap rings. In an age full of firearms, Shin Sagara still favors old cold weapons. Holding the hilt gives him a sense of steadiness, as if it were another extension of his body.",
+                "Inferno": "A single-edged alloy blade about one meter long. The sheath is made of reinforced composite material and fitted with shoulder-strap rings. In an age full of firearms, Shin Sagara still favors old cold weapons. Holding the hilt gives him a sense of steadiness, as if it were another extension of his body. Still, he has never been foolish enough to block bullets with a blade... and he advises his subordinates not to entertain that stupid idea either."
+              }
+            },
+            {
+              "name": "Mech Gloves",
+              "subtitle": "Dodge with everything you have when you see him throw a punch.",
+              "text": {
+                "Normal": "Its outer shell is made from a combination of composite alloy and high-strength fibers, with small tactile pads around the knuckles.",
+                "Hard": "Its outer shell is made from a combination of composite alloy and high-strength fibers, with small tactile pads around the knuckles. The glove lining uses breathable mesh, with soft pads of suitable thickness at the joints for cushioning.",
+                "Extreme": "Its outer shell is made from a combination of composite alloy and high-strength fibers, with small tactile pads around the knuckles. The glove lining uses breathable mesh, with soft pads of suitable thickness at the joints for cushioning. Shin Sagara has considerable muscle strength, and with the reinforced gloves, a full-power punch from him is enough to kill someone on the spot.",
+                "Inferno": "Its outer shell is made from a combination of composite alloy and high-strength fibers, with small tactile pads around the knuckles. The glove lining uses breathable mesh, with soft pads of suitable thickness at the joints for cushioning. Shin Sagara has considerable muscle strength, and with the reinforced gloves, a full-power punch from him is enough to kill someone on the spot. These days, though, very few people choose to fight him head-on."
+              }
+            }
+          ],
+          "drops": {
+            "Normal": {
+              "items": [
+                {
+                  "name": "UNCS Bounty Medal VI",
+                  "icon": "Icon_item_12100033"
+                },
+                {
+                  "name": "UNCS Bounty Medal V",
+                  "icon": "Icon_item_12100032"
+                }
+              ]
+            },
+            "Hard": {
+              "items": [
+                {
+                  "name": "UNCS Bounty Medal VI",
+                  "icon": "Icon_item_12100033"
+                },
+                {
+                  "name": "UNCS Bounty Medal V",
+                  "icon": "Icon_item_12100032"
+                }
+              ]
+            },
+            "Extreme": {
+              "first": [
+                {
+                  "name": "Shin Sagara Annihilation Voucher ×2"
+                }
+              ]
+            },
+            "Inferno": {
+              "first": [
+                {
+                  "name": "Solid Arashium ×30",
+                  "icon": "Icon_currency_002"
+                }
+              ]
+            }
+          },
+          "maps": {
+            "Normal": 8405,
+            "Hard": 8406,
+            "Extreme": 8407,
+            "Inferno": 8408
+          }
+        },
+        {
+          "slot": 3,
+          "boss": "Taio",
+          "mech": "Euclase (Centurion parts)",
+          "cls": "Heavy",
+          "difficulties": [
+            "Normal",
+            "Hard",
+            "Extreme",
+            "Inferno"
+          ],
+          "hp": {
+            "Normal": {
+              "body": 99304,
+              "arm": 49903,
+              "legs": 74444
+            },
+            "Hard": {
+              "body": 111647,
+              "arm": 56105,
+              "legs": 83696
+            },
+            "Extreme": {
+              "body": 162717,
+              "arm": 81770,
+              "legs": 121982
+            },
+            "Inferno": {
+              "body": 259043,
+              "arm": 130176,
+              "legs": 194193
+            }
+          },
+          "title": "Intercept Protocol",
+          "skills": [
+            {
+              "name": "Intrepid Strike",
+              "kind": "active",
+              "icon": "Icon_skill_order_1108",
+              "description": "Uses a Sniper Rifle to attack all targets within a 1x4-tile line ahead, dealing 1x AoE DMG. If 2 or more targets are hit, generates 2 stacks of [Resonance Shield] for self.",
+              "buffs": [
+                {
+                  "name": "Resonance Shield",
+                  "description": "Applied DMG Taken -10%. Stacks up to 10 times. All stacks are removed upon the death of [Autonomous Dias]."
+                }
+              ]
+            },
+            {
+              "name": "Time to Hunt",
+              "kind": "active",
+              "icon": "Icon_skill_order_1134",
+              "description": "Uses a Sniper Rifle to attack different enemies within range 5 times in order of their HP from lowest to highest, dealing 1x DMG. Always targets the part with the lowest HP.\nIf the unit has [Resonance Shield], applies [Drive Overload] to targets hit for 2 turns.",
+              "buffs": [
+                {
+                  "name": "Resonance Shield",
+                  "description": "Applied DMG Taken -10%. Stacks up to 10 times. All stacks are removed upon the death of [Autonomous Dias]."
+                },
+                {
+                  "name": "Drive Overload",
+                  "description": "DMG Taken +10%. Cannot move or be displaced."
+                }
+              ]
+            },
+            {
+              "name": "Global Link Retaliation",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_4135",
+              "description": "Launches a distance-ignoring Link Retaliation against Autonomous Dias, dealing 1x DMG."
+            },
+            {
+              "name": "Emergency Arm Repair",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_3101",
+              "description": "If an Arm is destroyed, repairs all current HP of the Arm before the next action and gains [Underperformance]. Each Arm can trigger this effect once.",
+              "buffs": [
+                {
+                  "name": "Underperformance",
+                  "description": "DMG -50% when attacking with the current weapon."
+                }
+              ]
+            },
+            {
+              "name": "Will to Survive",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_3106",
+              "description": "At end of action, if [Resonance Shield] exists, repairs 5% of Max HP for every 1 stack of [Resonance Shield]. Can repair damaged parts.\nWhen taking an active attack or Code attack with retaliation disabled, applies [Enfeebled] to the attacker.",
+              "buffs": [
+                {
+                  "name": "Resonance Shield",
+                  "description": "Applied DMG Taken -10%. Stacks up to 10 times. All stacks are removed upon the death of [Autonomous Dias]."
+                },
+                {
+                  "name": "Enfeebled",
+                  "description": "Final DMG dealt to [Taio] decreased by 50% and Final DMG received from [Taio] increased by 50% for 1 turn."
+                }
+              ]
+            }
+          ],
+          "extreme_modifiers": [
+            {
+              "name": "Backwater",
+              "difficulty": "Extreme",
+              "description": "At the start of each turn, Autonomous Dias additionally applies 1 stack of [Resonance Shield] to Taio.",
+              "buffs": [
+                {
+                  "name": "Resonance Shield",
+                  "description": "Applied DMG Taken -10%. Stacks up to 10 times. All stacks are removed upon the death of [Autonomous Dias]."
+                }
+              ]
+            }
+          ],
+          "description": "For both sides to win, both sides have to compromise.",
+          "bounties": [
+            {
+              "name": "Quick Resolution",
+              "conditions": {
+                "Normal": "Win within 6 turns",
+                "Hard": "Win within 6 turns",
+                "Extreme": "Win within 6 turns",
+                "Inferno": "Win within 6 turns"
+              },
+              "rewards": {
+                "Normal": "EN Container ×1",
+                "Hard": "EN Container ×1",
+                "Extreme": "EN Container ×1",
+                "Inferno": "Bay Bits ×40"
+              }
+            },
+            {
+              "name": "Cautiously Does It",
+              "conditions": {
+                "Normal": "Taio's Resonance Shield never exceeds 4 stacks",
+                "Hard": "Taio's Resonance Shield never exceeds 4 stacks",
+                "Extreme": "Taio's Resonance Shield never exceeds 3 stacks",
+                "Inferno": "Taio's Resonance Shield never exceeds 3 stacks"
+              },
+              "rewards": {
+                "Normal": "Memory Fragment ×30",
+                "Hard": "Solid Arashium ×20",
+                "Extreme": "Solid Arashium ×20",
+                "Inferno": "Solid Arashium ×10"
+              }
+            },
+            {
+              "name": "Safe and Sound",
+              "conditions": {
+                "Normal": "All of your team members survive",
+                "Hard": "All of your team members survive",
+                "Extreme": "All of your team members survive",
+                "Inferno": "All of your team members survive"
+              },
+              "rewards": {
+                "Normal": "Solid Arashium ×35",
+                "Hard": "Solid Arashium ×35",
+                "Extreme": "Solid Arashium ×35",
+                "Inferno": "EN Container ×1"
+              }
+            }
+          ],
+          "clues": [
+            {
+              "name": "Tactical Flashlight",
+              "subtitle": "Small body, big beam.",
+              "text": {
+                "Normal": "A tail-switch flashlight with three modes, strobe, low beam, and high beam.",
+                "Hard": "A tail-switch flashlight with three modes, strobe, low beam, and high beam. Although the tail cap has a magnetic mount and a lanyard ring, Taio still wears it horizontally at his waist.",
+                "Extreme": "A tail-switch flashlight with three modes, strobe, low beam, and high beam. Although the tail cap has a magnetic mount and a lanyard ring, Taio still wears it horizontally at his waist. Tiny smoke stains on the inside of the lens show it was once used at an explosion site or in a close-range firefight.",
+                "Inferno": "A tail-switch flashlight with three modes, strobe, low beam, and high beam. Although the tail cap has a magnetic mount and a lanyard ring, Taio still wears it horizontally at his waist. Tiny smoke stains on the inside of the lens show it was once used at an explosion site or in a close-range firefight. There is a line of cursive print at the end of the flashlight, now impossible to read."
+              }
+            },
+            {
+              "name": "Denim Vest",
+              "subtitle": "An old vest stained by dust from thousands of kilometers of road.",
+              "text": {
+                "Normal": "A dark red denim vest lined with warm synthetic fur.",
+                "Hard": "A dark red denim vest lined with warm synthetic fur. It was originally an ordinary jacket, but Taio cut it into a vest after deciding the long sleeves would get in the way.",
+                "Extreme": "A dark red denim vest lined with warm synthetic fur. It was originally an ordinary jacket, but Taio cut it into a vest after deciding the long sleeves would get in the way. In addition to the two outer pockets, Taio added a small pocket to the inner lining, satisfying his need to carry things to the fullest.",
+                "Inferno": "A dark red denim vest lined with warm synthetic fur. It was originally an ordinary jacket, but Taio cut it into a vest after deciding the long sleeves would get in the way. In addition to the two outer pockets, Taio added a small pocket to the inner lining, satisfying his need to carry things to the fullest. No matter how many times it has been washed, the vest still carries a faint smell of diesel, as if reminding Taio of those days gone by."
+              }
+            },
+            {
+              "name": "Alloy Keychain",
+              "subtitle": "Past and present both hang at his waist.",
+              "text": {
+                "Normal": "A slightly oversized alloy ring with many worn marks on the surface, likely scratches left by several keys rubbing against it over a long time.",
+                "Hard": "A slightly oversized alloy ring with many worn marks on the surface, likely scratches left by several keys rubbing against it over a long time. Now, only three attachments remain on the plain silver ring.",
+                "Extreme": "A slightly oversized alloy ring with many worn marks on the surface, likely scratches left by several keys rubbing against it over a long time. Now, only three attachments remain on the plain silver ring. A signal ID card, an ordinary key, and a cylindrical metal ring with no clear use.",
+                "Inferno": "A slightly oversized alloy ring with many worn marks on the surface, likely scratches left by several keys rubbing against it over a long time. Now, only three attachments remain on the plain silver ring. A signal ID card, an ordinary key, and a cylindrical metal ring with no clear use. The surfaces of all three attachments are free of oil and dust, which means Taio uses them often."
+              }
+            }
+          ],
+          "drops": {
+            "Normal": {
+              "items": [
+                {
+                  "name": "UNCS Bounty Medal IV",
+                  "icon": "Icon_item_12100031"
+                },
+                {
+                  "name": "UNCS Bounty Medal VI",
+                  "icon": "Icon_item_12100033"
+                }
+              ]
+            },
+            "Hard": {
+              "items": [
+                {
+                  "name": "UNCS Bounty Medal IV",
+                  "icon": "Icon_item_12100031"
+                },
+                {
+                  "name": "UNCS Bounty Medal VI",
+                  "icon": "Icon_item_12100033"
+                }
+              ]
+            },
+            "Extreme": {
+              "first": [
+                {
+                  "name": "Taio Annihilation Voucher ×2",
+                  "boss": "Taio"
+                }
+              ]
+            },
+            "Inferno": {
+              "first": [
+                {
+                  "name": "Solid Arashium ×30",
+                  "icon": "Icon_currency_002"
+                }
+              ]
+            }
+          },
+          "maps": {
+            "Normal": 8409,
+            "Hard": 8410,
+            "Extreme": 8411,
+            "Inferno": 8412
+          }
+        },
+        {
+          "slot": 4,
+          "boss": "Meritus",
+          "mech": "Thanatos (Centurion parts)",
+          "cls": "Heavy",
+          "difficulties": [
+            "Normal",
+            "Hard",
+            "Extreme",
+            "Inferno"
+          ],
+          "hp": {
+            "Normal": {
+              "body": 141864,
+              "arm": 71290,
+              "legs": 106349
+            },
+            "Hard": {
+              "body": 154206,
+              "arm": 77492,
+              "legs": 115601
+            },
+            "Extreme": {
+              "body": 183997,
+              "arm": 92463,
+              "legs": 137934
+            },
+            "Inferno": {
+              "body": 280322,
+              "arm": 140869,
+              "legs": 210145
+            }
+          },
+          "title": "The Periphery",
+          "skills": [
+            {
+              "name": "Absolute Flame",
+              "kind": "active",
+              "icon": "Icon_skill_order_1128",
+              "description": "Uses a Flamethrower to attack all targets in a 1x4-tile line or a diagonal 3-tile range, dealing 1x AoE DMG. Dispels all dispellable buffs from enemies within skill range. After this skill ends, triggers 1 instance of [Re-Act].\nIf Meritus is in [Flame Siphon] status, additionally inflicts [Transmission Impairment] on enemies within the skill range for 1 turn.",
+              "buffs": [
+                {
+                  "name": "Re-Act",
+                  "description": "Can launch active attacks again. Before attacking, can move with full movement distance."
+                },
+                {
+                  "name": "Flame Siphon",
+                  "description": "For each enemy unit that triggers [Magnetic Flame Terrain], [Meritus] restores 5% HP."
+                },
+                {
+                  "name": "Transmission Impairment",
+                  "description": "Unable to move."
+                },
+                {
+                  "name": "Magnetic Flame Terrain",
+                  "description": "Deals 15% of Max HP as [Fixed DMG] to all parts of enemy units that remain on this tile. Has high terrain priority."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                }
+              ]
+            },
+            {
+              "name": "Blazing Trail",
+              "kind": "active",
+              "icon": "Icon_skill_main_1151",
+              "description": "Uses a Flamethrower to attack the main target, dealing 1x DMG and dealing 10% [Flame DMG] to other targets in the path. After combat, deals 0.5x Weapon ATK as [Fixed DMG] to the main target and other targets. After the skill ends, triggers 1 [Re-Act].\nIf Meritus is under the effect of [Flame Siphon], the [Fixed DMG] based on Weapon ATK is increased to 1x.",
+              "buffs": [
+                {
+                  "name": "Flame DMG",
+                  "description": "Damage dealt is based on the multiplier percentage of the main skill."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                },
+                {
+                  "name": "Re-Act",
+                  "description": "Can launch active attacks again. Before attacking, can move with full movement distance."
+                },
+                {
+                  "name": "Flame Siphon",
+                  "description": "For each enemy unit that triggers [Magnetic Flame Terrain], [Meritus] restores 5% HP."
+                },
+                {
+                  "name": "Magnetic Flame Terrain",
+                  "description": "Deals 15% of Max HP as [Fixed DMG] to all parts of enemy units that remain on this tile. Has high terrain priority."
+                }
+              ]
+            },
+            {
+              "name": "Flameburst",
+              "kind": "active",
+              "icon": "Icon_skill_main_1166",
+              "description": "Simultaneously uses two Flamethrowers to attack a single target, dealing 0.75x DMG 2 times. Generates [Magnetic Flame Terrain v1] on tiles within 1 ring and tiles under the enemy unit, lasting for 2 turns.\nIf Meritus is under the effect of [Flame Siphon], applies [Scorch Marks], lasting for 2 turns.",
+              "difficulties": [
+                "Normal",
+                "Hard"
+              ],
+              "buffs": [
+                {
+                  "name": "Magnetic Flame Terrain v1",
+                  "description": "Deals [Fixed DMG] equal to 12% of Max HP to all parts of enemies that remain on this tile, and applies [Inefficient Repair], lasting for 2 turns. Has a high terrain priority."
+                },
+                {
+                  "name": "Flame Siphon",
+                  "description": "For each enemy unit that triggers [Magnetic Flame Terrain], [Meritus] restores 5% HP."
+                },
+                {
+                  "name": "Scorch Marks",
+                  "description": "Unable to gain any buff statuses, cannot be dispelled."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                },
+                {
+                  "name": "Inefficient Repair",
+                  "description": "Repair AMT Received -50%."
+                },
+                {
+                  "name": "Magnetic Flame Terrain",
+                  "description": "Deals 15% of Max HP as [Fixed DMG] to all parts of enemy units that remain on this tile. Has high terrain priority."
+                }
+              ]
+            },
+            {
+              "name": "Inferno",
+              "kind": "active",
+              "icon": "Icon_skill_main_1166",
+              "description": "Simultaneously uses two Flamethrowers to attack a single target, dealing 0.75x DMG 2 times. Generates [Magnetic Flame Terrain v2] on tiles within 1 ring and under the enemy unit, lasting for 3 turns.\nIf Meritus is under the effect of [Flame Siphon], applies [Scorch Marks], lasting for 2 turns.",
+              "difficulties": [
+                "Extreme",
+                "Inferno"
+              ],
+              "buffs": [
+                {
+                  "name": "Magnetic Flame Terrain v2",
+                  "description": "Deals [Fixed DMG] equal to 12% of Max HP to all parts of enemies that remain on this tile, and applies [Maintenance Inhibition], lasting for 2 turns. Has a high terrain priority."
+                },
+                {
+                  "name": "Flame Siphon",
+                  "description": "For each enemy unit that triggers [Magnetic Flame Terrain], [Meritus] restores 5% HP."
+                },
+                {
+                  "name": "Scorch Marks",
+                  "description": "Unable to gain any buff statuses, cannot be dispelled."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                },
+                {
+                  "name": "Maintenance Inhibition",
+                  "description": "Unable to receive repairs. Parts cannot be fixed."
+                },
+                {
+                  "name": "Magnetic Flame Terrain",
+                  "description": "Deals 15% of Max HP as [Fixed DMG] to all parts of enemy units that remain on this tile. Has high terrain priority."
+                }
+              ]
+            },
+            {
+              "name": "Emergency Arm Repair",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_3101",
+              "description": "If an Arm is destroyed, repairs all current HP of the Arm before the next action and gains [Underperformance]. Each Arm can trigger this effect once.",
+              "buffs": [
+                {
+                  "name": "Underperformance",
+                  "description": "DMG -50% when attacking with the current weapon."
+                }
+              ]
+            },
+            {
+              "name": "Ashen Wasteland",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_5131",
+              "description": "After using a skill, applies [Magnetic Flame Terrain v1] to the skill's area, lasting for 2 turns.\nWhen an enemy unit moves, applies [Magnetic Flame Terrain v1] to the tiles along the path of its movement, lasting for 2 turns.\nMovement consumption is halved when moving on allied [Magnetic Flame Terrain v1].\nIf there are 15 or more allied [Magnetic Flame Terrain v1] tiles on the battlefield, enters [Flame Siphon].\nWhen taking DMG, applies [Fortified Barrier] to self, lasting for 1 turn.",
+              "buffs": [
+                {
+                  "name": "Fortified Barrier",
+                  "description": "DMG Taken -10%. Stacks up to 10 times. Removed when action ends."
+                },
+                {
+                  "name": "Magnetic Flame Terrain v1",
+                  "description": "Deals [Fixed DMG] equal to 12% of Max HP to all parts of enemies that remain on this tile, and applies [Inefficient Repair], lasting for 2 turns. Has a high terrain priority."
+                },
+                {
+                  "name": "Flame Siphon",
+                  "description": "For each enemy unit that triggers [Magnetic Flame Terrain], [Meritus] restores 5% HP."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                },
+                {
+                  "name": "Inefficient Repair",
+                  "description": "Repair AMT Received -50%."
+                },
+                {
+                  "name": "Magnetic Flame Terrain",
+                  "description": "Deals 15% of Max HP as [Fixed DMG] to all parts of enemy units that remain on this tile. Has high terrain priority."
+                }
+              ],
+              "difficulties": [
+                "Normal",
+                "Hard"
+              ]
+            },
+            {
+              "name": "Scorched Fury",
+              "kind": "passive",
+              "icon": "Icon_skill_talent_5131",
+              "description": "After casting a skill, applies [Magnetic Flame Terrain v2] to tiles within the skill's range, lasting for 3 turns.\nWhen enemy units undergo displacement, applies [Magnetic Flame Terrain v2] to the tiles along the path of this action, lasting for 3 turns.\nConsumes half the Movement when moving on allied [Magnetic Flame Terrain v2].\nIf there are 15 or more allied [Magnetic Flame Terrain v2] tiles on the battlefield, enters [Flame Siphon].\nWhen taking damage, applies [Fortified Barrier] to itself, lasting for 1 turn.",
+              "buffs": [
+                {
+                  "name": "Fortified Barrier",
+                  "description": "DMG Taken -10%. Stacks up to 10 times. Removed when action ends."
+                },
+                {
+                  "name": "Magnetic Flame Terrain v2",
+                  "description": "Deals [Fixed DMG] equal to 12% of Max HP to all parts of enemies that remain on this tile, and applies [Maintenance Inhibition], lasting for 2 turns. Has a high terrain priority."
+                },
+                {
+                  "name": "Flame Siphon",
+                  "description": "For each enemy unit that triggers [Magnetic Flame Terrain], [Meritus] restores 5% HP."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                },
+                {
+                  "name": "Maintenance Inhibition",
+                  "description": "Unable to receive repairs. Parts cannot be fixed."
+                },
+                {
+                  "name": "Magnetic Flame Terrain",
+                  "description": "Deals 15% of Max HP as [Fixed DMG] to all parts of enemy units that remain on this tile. Has high terrain priority."
+                }
+              ],
+              "difficulties": [
+                "Extreme",
+                "Inferno"
+              ]
+            }
+          ],
+          "extreme_modifiers": [
+            {
+              "name": "Infernal Blaze",
+              "difficulty": "Extreme",
+              "description": "[Magnetic Flame Terrain v1]Effect enhanced to [Magnetic Flame Terrain v2].",
+              "buffs": [
+                {
+                  "name": "Magnetic Flame Terrain v1",
+                  "description": "Deals [Fixed DMG] equal to 12% of Max HP to all parts of enemies that remain on this tile, and applies [Inefficient Repair], lasting for 2 turns. Has a high terrain priority."
+                },
+                {
+                  "name": "Magnetic Flame Terrain v2",
+                  "description": "Deals [Fixed DMG] equal to 12% of Max HP to all parts of enemies that remain on this tile, and applies [Maintenance Inhibition], lasting for 2 turns. Has a high terrain priority."
+                },
+                {
+                  "name": "Fixed DMG",
+                  "description": "Ignores Armor and DMG Reduction to deal damage once."
+                },
+                {
+                  "name": "Inefficient Repair",
+                  "description": "Repair AMT Received -50%."
+                },
+                {
+                  "name": "Maintenance Inhibition",
+                  "description": "Unable to receive repairs. Parts cannot be fixed."
+                }
+              ]
+            }
+          ],
+          "description": "You'd seek worldly ruin in exchange for immortality of the soul?",
+          "bounties": [
+            {
+              "name": "Safe and Sound",
+              "conditions": {
+                "Normal": "All of your team members survive",
+                "Hard": "All of your team members survive",
+                "Extreme": "All of your team members survive",
+                "Inferno": "All of your team members survive"
+              },
+              "rewards": {
+                "Normal": "Transit Voucher ×1",
+                "Hard": "Transit Voucher ×1",
+                "Extreme": "Transit Voucher ×1",
+                "Inferno": "Bulk Voucher ×2"
+              }
+            }
+          ],
+          "clue_unlock": {
+            "Normal": 9,
+            "Hard": 18,
+            "Extreme": 27,
+            "Inferno": 36
+          },
+          "drops": {
+            "Normal": {
+              "items": [
+                {
+                  "name": "UNSC Arsenal Handbook IV",
+                  "icon": "Icon_item_12100028"
+                },
+                {
+                  "name": "UNSC Arsenal Handbook V",
+                  "icon": "Icon_item_12100029"
+                },
+                {
+                  "name": "UNSC Arsenal Handbook VI",
+                  "icon": "Icon_item_12100030"
+                },
+                {
+                  "name": "UNSC Arsenal Handbook VII",
+                  "icon": "Icon_item_12100073"
+                }
+              ]
+            },
+            "Hard": {
+              "items": [
+                {
+                  "name": "UNSC Arsenal Handbook IV",
+                  "icon": "Icon_item_12100028"
+                },
+                {
+                  "name": "UNSC Arsenal Handbook V",
+                  "icon": "Icon_item_12100029"
+                },
+                {
+                  "name": "UNSC Arsenal Handbook VI",
+                  "icon": "Icon_item_12100030"
+                },
+                {
+                  "name": "UNSC Arsenal Handbook VII",
+                  "icon": "Icon_item_12100073"
+                }
+              ]
+            },
+            "Extreme": {
+              "first": [
+                {
+                  "name": "Meritus Annihilation Voucher ×3",
+                  "boss": "Meritus"
+                }
+              ]
+            },
+            "Inferno": {
+              "first": [
+                {
+                  "name": "Upgrade Gunport Deployment Permit ×1",
+                  "icon": "Icon_item_mecha_EliteShield"
+                }
+              ]
+            }
+          },
+          "maps": {
+            "Normal": 8413,
+            "Hard": 8414,
+            "Extreme": 8415,
+            "Inferno": 8416
+          }
+        }
+      ]
+    },
     {
       "number": 13,
       "name": "Survival Edge",
@@ -918,7 +3021,7 @@
           ],
           "clues": [
             {
-              "name": "Flamethrower",
+              "name": "FT",
               "subtitle": "Fire, substantial, lava-like fire.",
               "text": {
                 "Normal": "A dual-tank composite fuel system paired with heat-resistant ceramic nozzles, capable of projecting a jet up to twelve meters.",
@@ -1090,7 +3193,7 @@
                 },
                 {
                   "name": "Voltage Surge",
-                  "description": "Deals Fixed DMG equal to 10% of Max HP to enemy units within 1 tile of all units hit."
+                  "description": "Deals Fixed DMG equal to 10% of Max HP to enemy units within 1 tile of the target unit."
                 }
               ],
               "difficulties": [
@@ -1114,7 +3217,7 @@
               "name": "Bloodfire Offensive β",
               "kind": "passive",
               "icon": "Icon_skill_passive_5157",
-              "description": "When Douglas is on the battlefield, all allied units can perform Link Retaliation and gain +2 Retaliation Range.\nStarts with 3 stacks of [Crossfire Boost].\nAt the start of each turn, gains 1 stack of [Crossfire Boost].\nAfter each retaliation, gains 1 stack of [Crossfire Boost].\nIf Douglas's skill hits 2 or more targets simultaneously, triggers [Voltage Surge].",
+              "description": "When Douglas is on the battlefield, all allied units can perform Link Retaliation and gain +2 Link Retaliation Range.\nStarts with 3 stacks of [Crossfire Boost].\nAt the start of each turn, gains 1 stack of [Crossfire Boost].\nAfter each retaliation, gains 1 stack of [Crossfire Boost].\nIf Douglas's skill hits 2 or more targets simultaneously, triggers [Voltage Surge].",
               "buffs": [
                 {
                   "name": "Crossfire Boost",
@@ -1122,7 +3225,7 @@
                 },
                 {
                   "name": "Voltage Surge",
-                  "description": "Deals Fixed DMG equal to 10% of Max HP to enemy units within 1 tile of all units hit."
+                  "description": "Deals Fixed DMG equal to 10% of Max HP to enemy units within 1 tile of the target unit."
                 }
               ],
               "difficulties": [
@@ -2061,6 +4164,18 @@
                 {
                   "name": "Glory Unbound",
                   "description": "Loses 2 AP."
+                },
+                {
+                  "name": "Frenzied Discipline",
+                  "description": "When possessing [Combat Focus], consumes [Combat Focus], and uses a Machine Gun to deal 2.0x DMG to the target, inflicting [Crash] on the target. Lasts for 1 turn. After combat, repairs HP of all parts by 10% of damage dealt. Can repair 1 part. Then, immediately switches Two-Handed Weapon and triggers [Re-Act]."
+                },
+                {
+                  "name": "Crash",
+                  "description": "Unable to take action!"
+                },
+                {
+                  "name": "Re-Act",
+                  "description": "Can launch active attacks again. Before attacking, can move with full movement distance."
                 }
               ]
             }
@@ -2086,7 +4201,13 @@
             {
               "name": "Momentum Collapse",
               "difficulty": "Extreme",
-              "description": "[Enemy] After Genovese retaliates or pursues, applies [Normal Attack Disabled] to the target hit, lasting for 1 turn."
+              "description": "[Enemy] After Genovese retaliates or pursues, applies [Normal Attack Disabled] to the target hit, lasting for 1 turn.",
+              "buffs": [
+                {
+                  "name": "Normal Attack Disabled",
+                  "description": "Affected by interference from William. Unable to use normal attacks. Cannot be dispelled."
+                }
+              ]
             }
           ],
           "description": "Loyalty and camaraderie have faded away, leaving only the creed of \"profit.\"",
@@ -3449,6 +5570,10 @@
                 {
                   "name": "Drive Overload",
                   "description": "DMG Taken +10%. Cannot move or be displaced."
+                },
+                {
+                  "name": "Guarded",
+                  "description": "Protects allies within 1 adjacent tile from specific weapon types."
                 }
               ]
             },
@@ -3519,8 +5644,28 @@
                   "description": "Skill enhancement for [Imprisoning Shot - EX] and [Electromagnetic Roar - EX]. When initiating combat, automatically uses [Electromagnetic Roar - EX] to launch a Flurry Strike against the target and can trigger [Re-Act]. Can only trigger 1 time per turn."
                 },
                 {
+                  "name": "Imprisoning Shot - EX",
+                  "description": "Uses a Shotgun to attack a target, dealing 1x DMG, and applies [Drive Overload] to the target hit. If there are other enemy units within 1 ring around the target, uses the opposite Arm to execute this skill on them again.\nThis attack cannot be [Guarded]."
+                },
+                {
+                  "name": "Electromagnetic Roar - EX",
+                  "description": "Can only trigger Flurry Strike with [Berserk Mode]. Uses a Rail Gun to attack all targets within a 3x5-tile area, dealing 1.0x AoE DMG. Inflicts [Weapon Inhibition] on targets hit. Deals 50% increased damage to targets with [Prey Brand]."
+                },
+                {
                   "name": "Re-Act",
                   "description": "Can launch active attacks again. Before attacking, can move with full movement distance."
+                },
+                {
+                  "name": "Drive Overload",
+                  "description": "DMG Taken +10%. Cannot move or be displaced."
+                },
+                {
+                  "name": "Guarded",
+                  "description": "Protects allies within 1 adjacent tile from specific weapon types."
+                },
+                {
+                  "name": "Weapon Inhibition",
+                  "description": "Cannot execute weapon skills and attack codes, except for normal attacks."
                 }
               ]
             }
@@ -3577,7 +5722,21 @@
             {
               "name": "Force Field Amplification",
               "difficulty": "Extreme",
-              "description": "Repulsion Unit skill is enhanced to [Shock Wave - EX]."
+              "description": "Repulsion Unit skill is enhanced to [Shock Wave - EX].",
+              "buffs": [
+                {
+                  "name": "Shock Wave - EX",
+                  "description": "Knocks all targets in a 3x5-tile line back 2 tiles, applying [Maneuver Failure] to targets hit."
+                },
+                {
+                  "name": "Maneuver Failure",
+                  "description": "Movement -2. Cannot [Guard]."
+                },
+                {
+                  "name": "Guard",
+                  "description": "Protects allies within <color=#F74848>1</color> adjacent tile from specific weapon types."
+                }
+              ]
             }
           ],
           "clues": [
@@ -4225,11 +6384,7 @@
                   "description": "DMG Taken -10%."
                 }
               ],
-              "kind": "passive",
-              "difficulties": [
-                "Extreme",
-                "Inferno"
-              ]
+              "kind": "passive"
             },
             {
               "name": "Intrepid Advance I",
@@ -4249,6 +6404,26 @@
               "difficulties": [
                 "Normal",
                 "Hard"
+              ]
+            },
+            {
+              "name": "Intrepid Advance I",
+              "kind": "passive",
+              "icon": "Icon_skill_passive_5011",
+              "description": "At the start of battle, gains [Barrier-Breaking Charge] and 5 stacks of [Resentment].\nWhen possessing [Barrier-Breaking Charge], loses 1 stack of [Resentment] when actively attacked within and beyond 3 tiles.\nWhen not possessing [Barrier-Breaking Charge], gains 1 stack of [Resentment] after being actively attacked.\nAt the end of each turn, gains 2 stacks of [Resentment].\nWhen possessing more than 5 stacks of Resentment, gains [Barrier-Breaking Charge]. When not possessing [Resentment], clears [Barrier-Breaking Charge].",
+              "buffs": [
+                {
+                  "name": "Barrier-Breaking Charge",
+                  "description": "Movement +3. Ignores unit obstruction when moving. Immune to displacement. Final DMG +50%. If a part is destroyed, triggers Re-ATK. Can trigger up to 2 times per turn."
+                },
+                {
+                  "name": "Resentment",
+                  "description": "DMG Taken -10%."
+                }
+              ],
+              "difficulties": [
+                "Extreme",
+                "Inferno"
               ]
             }
           ],
@@ -6453,6 +8628,10 @@
                     "Non-Dispellable",
                     "Non-Replicable"
                   ]
+                },
+                {
+                  "name": "Hyperpressure Overload - EX",
+                  "description": "Uses a Heavy Machine Gun to deal 1x DMG to all targets within attack range. Applies [Pollution] to targets hit, lasting for 2 turns."
                 },
                 {
                   "name": "Pollution",

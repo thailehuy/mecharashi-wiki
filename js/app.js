@@ -1,4 +1,4 @@
-var GLOBAL_VERSION = 2.5;
+var GLOBAL_VERSION = 2.6;
 
 $(function () {
   // Glossary data is pre-loaded via data/glossary.js; just init tooltips

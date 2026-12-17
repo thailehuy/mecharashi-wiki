@@ -59,6 +59,8 @@ AC_SEASONS = [
     'The End of Destiny',
     'Ride or Die',
     'Survival Edge',
+    'Outpost No. 9',
+    'The Nameless',
 ]
 # Each season's version is its weapons' version, as on the weapons page.
 # AC1 brought no weapons.
@@ -316,7 +318,7 @@ def effects_for(rows, boss):
 # Bracketed words that name a side, a turn, a weapon type or a unit rather
 # than an effect, so they need no explanation. Pilot names are added too.
 NOT_TERMS = {'enemy', 'ally', 'all', 'enemy turn', 'your turn', 'machine gun', 'machine guns', 'shield', 'alter-blades',
-             'assault', 'eston', 'vincenza'}
+             'assault', 'eston', 'vincenza', 'autonomous dias'}
 # Terms the skill text calls by another name than the effect's own; the
 # explanation is shown as "Term (Effect)".
 TERM_ALIASES = {
@@ -330,7 +332,8 @@ def term_lookup():
     """(name, stage skill IDs) -> the description of the effect named, or
     None: the buff of that name the stage's skills link to, else the wiki
     glossary's entry, else the DB's buff of that name when all its copies
-    agree."""
+    agree, else the game's own keyword (terrains, summoned strikes) or stage
+    effect of that name."""
     con = sqlite3.connect(DB)
     by_name = {}
     for b, name, desc in con.execute('SELECT buff_id, name, description FROM buffs ORDER BY buff_id'):
@@ -344,6 +347,16 @@ def term_lookup():
                 links.setdefault(int(sid), set()).add(int(x))
     for sid, b in skill_buff_links(con):
         links.setdefault(sid, set()).add(b)
+    game_terms = {}
+    for q in ('SELECT name, description FROM glossary',
+              "SELECT name, description FROM stage_effects WHERE content = 'Armed Conquest'"):
+        found = {}
+        for name, desc in con.execute(q):
+            if name and (desc or '').strip() not in ('', name):
+                found.setdefault(name.lower(), set()).add(desc.strip())
+        for name, descs in found.items():
+            if len(descs) == 1:
+                game_terms.setdefault(name, next(iter(descs)))
     con.close()
     with open(GLOSSARY, encoding='utf-8') as f:
         g = json.load(f)
@@ -377,7 +390,7 @@ def term_lookup():
         cands = by_name.get(name.lower(), [])
         keyword = [desc for b, desc in cands if b < 10 ** 6]
         descs = {desc for _, desc in cands}
-        return keyword[0] if keyword else descs.pop() if len(descs) == 1 else None
+        return keyword[0] if keyword else descs.pop() if len(descs) == 1 else game_terms.get(name.lower())
     return lookup
 
 
@@ -809,6 +822,7 @@ def main():
     lookup = term_lookup()
     with open(PILOTS, encoding='utf-8') as f:
         NOT_TERMS.update(p['PilotName'].lower() for p in json.load(f)['pilots'])
+    NOT_TERMS.update(b['name'].lower() for b in bosses.values())
     for s in ac.values():
         season = (buff_defs(s['stages']), set().union(*(stage_ids[id(st)] for st in s['stages'])))
         for st in s['stages']:

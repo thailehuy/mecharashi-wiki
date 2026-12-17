@@ -49,15 +49,15 @@ var AVAILABILITY_INFO = {
   CL: { cls: 'avail-cl', label: 'Collab Limited', desc: 'Collab limited unit (will not be added to the normal pool nor rerun again)' },
 };
 var PILOT_AVAILABILITY = {
-  'Asuka': 'CL', 'Shinji': 'CL', 'Rei': 'CL', 'Wataru': 'CL', 'Toraoh': 'CL',
+  'Asuka': 'CL', 'Shinji': 'CL', 'Rei': 'CL', 'Wataru Ikusabe': 'CL', 'Toraoh': 'CL',
   'Rosa: Judgment': 'L', 'Hailis': 'L', 'Lustre': 'L',
-  'Fregata': 'C', 'Cosette': 'C', 'Sylar': 'C', 'Lexuan': 'C',
+  'Fregata': 'C', 'Cosette': 'C', 'Sylar': 'C', 'Zheng Lexuan': 'C',
 };
 var MECH_AVAILABILITY = {
-  'REV-00': 'CL', 'REV-01': 'CL', 'REV-02': 'CL', 'Huilong': 'CL', 'Shadowtiger': 'CL',
+  'REV-00': 'CL', 'REV-01': 'CL', 'REV-02': 'CL', 'Radiant Dragon': 'CL', 'Shadow Tiger': 'CL',
   'Erinys': 'L', 'Demiurge': 'L', 'Asteria': 'L',
   'Shadowrabbit': 'C', 'Blue Anonymous Bird': 'C', 'Medusa MKII': 'C',
-  'Eye of Faith': 'C', 'Pascal': 'C', 'Bawang': 'C',
+  'Eye of Faith': 'C', 'Pascal': 'C', 'BAWANG': 'C',
 };
 // Collab source title per unit (pilot or mech name), shown in the availability tooltip.
 var COLLAB_SOURCE = {
@@ -65,9 +65,9 @@ var COLLAB_SOURCE = {
   'REV-00': 'Neon Genesis Evangelion', 'REV-01': 'Neon Genesis Evangelion', 'REV-02': 'Neon Genesis Evangelion',
   'Fregata': 'Bird Binary', 'Cosette': 'Bird Binary', 'Sylar': 'Bird Binary',
   'Shadowrabbit': 'Bird Binary', 'Blue Anonymous Bird': 'Bird Binary', 'Medusa MKII': 'Bird Binary',
-  'Wataru': 'Mashin Hero Wataru', 'Toraoh': 'Mashin Hero Wataru',
-  'Huilong': 'Mashin Hero Wataru', 'Shadowtiger': 'Mashin Hero Wataru',
-  'Lexuan': 'Progenitor Effect', 'Bawang': 'Progenitor Effect',
+  'Wataru Ikusabe': 'Mashin Hero Wataru', 'Toraoh': 'Mashin Hero Wataru',
+  'Radiant Dragon': 'Mashin Hero Wataru', 'Shadow Tiger': 'Mashin Hero Wataru',
+  'Zheng Lexuan': 'Progenitor Effect', 'BAWANG': 'Progenitor Effect',
   'Eye of Faith': 'ROG', 'Pascal': 'Nvidia',
 };
 
@@ -100,7 +100,7 @@ var PILOT_RELEASE_ORDER = [
   'Rosa', 'Hong', 'Sylvie', 'Eileen', 'Camilla', 'Erisa', 'Lorna', 'Kelly', 'Tiphys', 'Fia',
   'Dean', 'Asuka', 'Shinji', 'Rei', 'Cassha', 'Arthur', 'Ophelia', 'Anderson', 'Fregata',
   'Rosa: Judgment', 'Paloma', 'Matilda', 'Rosemary', 'Adele', 'Wyatt', 'Ada', 'Sapientia',
-  'Veronica', 'Vincenza', 'Colin', 'Zoey', 'Wataru', 'Toraoh', 'Martini', 'Lexuan', 'Audrey',
+  'Veronica', 'Vincenza', 'Colin', 'Zoey', 'Wataru Ikusabe', 'Toraoh', 'Martini', 'Zheng Lexuan', 'Audrey',
   'Hailis', 'Maat', 'Hardaway', 'Tang', 'Gisele', 'Bertha', 'Kaidan the Invincible', 'Ann', 'Blackout', 'Niall', 'Lustre', 'Alena', 'Sylar', 'Cosette', 'Sonya', 'Morgana', 'Blightblade Ophelia', 'Echo',
 ];
 

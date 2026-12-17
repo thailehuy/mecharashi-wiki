@@ -439,7 +439,7 @@
     ]
   },
   "60902406": {
-    "name": "Sustainer",
+    "name": "Firekeeper",
     "quality": "SSSR",
     "weight": "150",
     "main_type": "Ammo",
@@ -450,9 +450,9 @@
     "version": "2.8",
     "skill": {
       "id": "62313",
-      "name": "Sustainer Drive · First Strike",
+      "name": "Firekeeper Drive - First Strike",
       "icon": "Icon_skill_passive_5227",
-      "effect": "At the start of action, reloads <color=#F74848>1</color> Ammo into a random non-exhausted Tactical Weapon.\nTactical Weapon Ammo Capacity <color=#F74848>+2</color>.\nWhen actively attacking for the <color=#F74848>1st</color> time each turn, DMG <color=#F74848>+7.5%</color> and Crit Rate <color=#F74848>+5%</color>.\nST Body HP <color=#F74848>+10%</color> and DMG Dealt <color=#F74848>+5%</color>."
+      "effect": "At start of turn, reloads <color=#F74848>1</color> Ammo for a random Tactical Weapon that is not reloading.\nTactical Weapon Ammo Capacity <color=#F74848>+2</color>.\nWhen initiating combat for the <color=#F74848>first</color> time each turn: DMG <color=#F74848>+7.5%</color> and Crit Rate <color=#F74848>+5%</color>.\nST Body HP <color=#F74848>+10%</color> and DMG <color=#F74848>+5%</color>."
     },
     "crafting": [
       {
@@ -470,13 +470,13 @@
         "qty": 3
       },
       {
-        "material": "ac-blueprint",
+        "material": "firekeeper-blueprint",
         "qty": 1
       }
     ]
   },
   "60701406": {
-    "name": "Guardian",
+    "name": "Stalwart",
     "quality": "SSSR",
     "weight": "1000",
     "main_type": "Heal",
@@ -488,9 +488,9 @@
     "version": "2.8",
     "skill": {
       "id": "62314",
-      "name": "Guardian Drive · Anti-Crit",
+      "name": "Stalwart Drive - Crit Resist",
       "icon": "Icon_skill_passive_3130",
-      "effect": "At the start of action, randomly selects <color=#F74848>3</color> allies within <color=#F74848>3</color> tiles to perform <buf ID=900018>[Passive Repair]</buf>, equal to <color=#F74848>0.4</color>x Manipulator Repair AMT. Cannot repair destroyed parts.\nWhen in combat, enemy Crit Rate is reduced by <color=#F74848>10%</color>."
+      "effect": "At start of action, performs <buf ID=900018>[Passive Repair]</buf> on <color=#F74848>3</color> random allies within <color=#F74848>3</color> adjacent tiles. Repair AMT is equal to <color=#F74848>0.4x</color> Manipulator Repair AMT. Cannot repair destroyed parts.\nIn combat, Enemy Crit Rate <color=#F74848>-10%</color>."
     },
     "crafting": [
       {
@@ -508,13 +508,13 @@
         "qty": 3
       },
       {
-        "material": "ac-blueprint",
+        "material": "stalwart-blueprint",
         "qty": 1
       }
     ]
   },
   "60202406": {
-    "name": "Pioneer",
+    "name": "Forerunner",
     "quality": "SSSR",
     "weight": "150",
     "main_type": "MovePointAdd",
@@ -525,9 +525,9 @@
     "version": "2.6",
     "skill": {
       "id": "62311",
-      "name": "Pioneer Drive · First Strike",
+      "name": "Forerunner Drive - First Strike",
       "icon": "Icon_skill_passive_1153",
-      "effect": "No ST type restriction.\nST Movement <color=#F74848>+1</color>.\nWhen actively attacking for the <color=#F74848>1st</color> time each turn, DMG <color=#F74848>+7.5%</color> and Crit Rate <color=#F74848>+5%</color>.\nST Body HP <color=#F74848>+10%</color> and DMG Dealt <color=#F74848>+5%</color>."
+      "effect": "No ST type restriction.\nST Movement <color=#F74848>+1</color>.\nFor the <color=#F74848>first</color> active attack each turn: DMG <color=#F74848>+7.5%</color> and Crit Rate <color=#F74848>+5%</color>.\nST Body HP <color=#F74848>+10%</color> and DMG <color=#F74848>+5%</color>."
     },
     "crafting": [
       {
@@ -545,13 +545,13 @@
         "qty": 3
       },
       {
-        "material": "ac-blueprint",
+        "material": "forerunner-blueprint",
         "qty": 1
       }
     ]
   },
   "60801706": {
-    "name": "Scout",
+    "name": "Outrider",
     "quality": "SSSR",
     "weight": "150",
     "main_type": "Radar",
@@ -562,9 +562,9 @@
     "version": "2.6",
     "skill": {
       "id": "62312",
-      "name": "Scout Drive · DMG UP",
+      "name": "Outrider Drive - DMG UP",
       "icon": "Icon_skill_passive_5103",
-      "effect": "View distance <color=#F74848>+1</color> in Arashi Fog stages.\nCan use Code <skill mainSkill=62312>[Radar Detection]</skill>: removes <buf ID=900033>[Stealth]</buf> from all enemy STs within <color=#F74848>4</color> tiles. Triggers <buf ID=900004>[Re-ATK]</buf> in place afterward.\nEnables the ST's adjacent <color=#F74848>2</color>-tile area to become a valid attack zone for allied Missile Launcher and Rocket Launcher attacks.\nWhen in combat, enemy DMG Taken <color=#F74848>+10%</color>.\nST Body HP <color=#F74848>+10%</color> and DMG Dealt <color=#F74848>+5%</color>."
+      "effect": "Sight <color=#F74848>+1</color> in α Fog stages.\nCan use the code skill <skill mainSkill=62312>[Radar Detection]</skill> : Removes <buf ID=900033>[Stealth]</buf> from all enemy units within a <color=#F74848>4</color>-tile radius around self, and can <buf ID=900004>[Re-ATK]</buf> in place after activation.\nEnables the ST's adjacent <color=#F74848>2</color>-tile area to become a valid attack zone for ally Missile Launcher and Rocket Launcher attacks.\nIn combat, increases DMG taken by enemies by <color=#F74848>10%</color>.\nST Body HP <color=#F74848>+10%</color> and DMG <color=#F74848>+5%</color>."
     },
     "crafting": [
       {
@@ -582,7 +582,7 @@
         "qty": 3
       },
       {
-        "material": "ac-blueprint",
+        "material": "outrider-blueprint",
         "qty": 1
       }
     ]

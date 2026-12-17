@@ -43,7 +43,10 @@ TAG = re.compile(r'<(buf|skill|neural)\s+(\w+)=(\d+)>')
 NEURAL = 'neural:'
 PLACEHOLDER = {'TEST', '无'}
 # Release-order lists that name the units: a renamed pilot/ST is renamed there too.
-NAME_LISTS = {'pilots': os.path.join(ROOT, 'js', 'pages', 'pilots.js'), 'mechs': os.path.join(ROOT, 'js', 'pages', 'sts.js')}
+# (pilots.js also has the collab/limited tags of both, dispatch.json the STs of the dispatch table.)
+PILOTS_JS = os.path.join(ROOT, 'js', 'pages', 'pilots.js')
+NAME_LISTS = {'pilots': [PILOTS_JS],
+              'mechs': [os.path.join(ROOT, 'js', 'pages', 'sts.js'), PILOTS_JS, os.path.join(ROOT, 'data', 'dispatch.json')]}
 # GLOBAL_VERSION, the version the global server is on (set_global_version.py): its text and older are taken in already.
 APP_JS = os.path.join(ROOT, 'js', 'app.js')
 ZERO_WIDTH = re.compile('[​-‍﻿]')
@@ -173,13 +176,18 @@ class Taker:
 
     def module(self, family):
         row = self.t['modules'].get(family)
-        entry = self.g.c.execute('select NameStrKey_EN from ConfigDataWapEntryInfo where EntryLevelIdList like ?',
-                                 (f'%{int(family) * 10 + 1}%',)).fetchone()
-        if row is None or entry is None:
+        if row is None:
+            return
+        # A level's game ID is <family><level>, unless the level row sets its own `id`.
+        ids = {level: int(lv.get('id') or int(family) * 10 + int(level)) for level, lv in row.get('levels', {}).items()}
+        entry = next((e for e in self.g.c.execute('select NameStrKey_EN, EntryLevelIdList from ConfigDataWapEntryInfo')
+                      if set(ids.values()) & {int(x) for x in re.findall(r'\d+', e['EntryLevelIdList'] or '')}), None)
+        if entry is None:
+            self.notes.append(f'modules[{family}] {row.get("name")}: not found in the game, text left alone')
             return
         self.set(f'modules[{family}]', row, 'name', entry['NameStrKey_EN'])
         for level, lv in row.get('levels', {}).items():
-            r = self.g.row('ConfigDataPassiveSkillInfo', int(family) * 10 + int(level))
+            r = self.g.row('ConfigDataPassiveSkillInfo', ids[level])
             if r:
                 self.set(f'modules[{family}].levels[{level}]', lv, 'effect', r['SkillDescStrKey_EN'])
 
@@ -351,6 +359,10 @@ def main():
     for wid, w in t['weapons'].items():
         if w.get('pilot') in k.renames['pilots']:
             k.set(f'weapons[{wid}]', w, 'pilot', k.renames['pilots'][w['pilot']])
+    # ... and the STs' Transmog tabs.
+    for bid, m in t['mechs'].items():
+        if m.get('transmog', {}).get('pilot') in k.renames['pilots']:
+            k.set(f'mechs[{bid}].transmog', m['transmog'], 'pilot', k.renames['pilots'][m['transmog']['pilot']])
 
     for where, field, old, new in k.changes:
         print(f'  {where}.{field}: {json.dumps(old, ensure_ascii=False)[:80]} -> {json.dumps(new, ensure_ascii=False)[:80]}')
@@ -367,13 +379,15 @@ def main():
     for table, renames in k.renames.items():
         if not renames:
             continue
-        with open(NAME_LISTS[table], encoding='utf-8') as f:
-            js = f.read()
-        for old, new in renames.items():
-            js = js.replace(f"'{old}'", f"'{new}'")
-        with open(NAME_LISTS[table], 'w', encoding='utf-8', newline='') as f:
-            f.write(js)
-        print(f'Renamed in {os.path.relpath(NAME_LISTS[table], ROOT)}: '
+        for path in NAME_LISTS[table]:
+            with open(path, encoding='utf-8', newline='') as f:
+                js = f.read()
+            for old, new in renames.items():
+                for q in '\'"':
+                    js = js.replace(q + old + q, q + new + q)
+            with open(path, 'w', encoding='utf-8', newline='') as f:
+                f.write(js)
+        print(f'Renamed in {", ".join(os.path.relpath(p, ROOT) for p in NAME_LISTS[table])}: '
               + ', '.join(f'{o} -> {n}' for o, n in renames.items()) + ' (check bosses.json / ac-guide.json links too)')
 
 

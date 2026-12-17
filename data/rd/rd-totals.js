@@ -670,7 +670,7 @@ window.RDTotalsData = {
     }
   },
   "weapon": {
-    "Alter-Blade weapons": {
+    "AB weapons": {
       "ActorWeaponCriticalAppendAdd": {
         "total": 2598.0,
         "nodes": 33
@@ -716,7 +716,7 @@ window.RDTotalsData = {
         "nodes": 6
       }
     },
-    "Chainsaw weapons": {
+    "CS weapons": {
       "ActorWeaponCriticalAppendAdd": {
         "total": 2598.0,
         "nodes": 33
@@ -762,7 +762,7 @@ window.RDTotalsData = {
         "nodes": 33
       }
     },
-    "Cutter weapons": {
+    "CUTTER weapons": {
       "ActorWeaponCriticalAppendAdd": {
         "total": 2598.0,
         "nodes": 33
@@ -800,7 +800,7 @@ window.RDTotalsData = {
         "nodes": 6
       }
     },
-    "Flamethrower weapons": {
+    "FT weapons": {
       "ActorWeaponCriticalAppendAdd": {
         "total": 2598.0,
         "nodes": 33
@@ -1042,6 +1042,52 @@ window.RDTotalsData = {
         "nodes": 33
       }
     },
+    "PA weapons": {
+      "ActorWeaponCriticalAppendAdd": {
+        "total": 2598.0,
+        "nodes": 33
+      },
+      "BladeAttackAdd": {
+        "total": 60.0,
+        "nodes": 6
+      },
+      "BladeHitValueAdd": {
+        "total": 120.0,
+        "nodes": 6
+      },
+      "KnuckleAttackAdd": {
+        "total": 60.0,
+        "nodes": 6
+      },
+      "KnuckleHitValueAdd": {
+        "total": 120.0,
+        "nodes": 6
+      },
+      "PileBunkerAttackAdd": {
+        "total": 60.0,
+        "nodes": 6
+      },
+      "PileBunkerHitValueAdd": {
+        "total": 120.0,
+        "nodes": 6
+      },
+      "RodAttackAdd": {
+        "total": 554.0,
+        "nodes": 33
+      },
+      "RodHitValueAdd": {
+        "total": 894.0,
+        "nodes": 33
+      },
+      "SawAttackAdd": {
+        "total": 674.0,
+        "nodes": 33
+      },
+      "SawHitValueAdd": {
+        "total": 1038.0,
+        "nodes": 33
+      }
+    },
     "PB weapons": {
       "ActorWeaponCriticalAppendAdd": {
         "total": 2598.0,
@@ -1086,52 +1132,6 @@ window.RDTotalsData = {
       "SawHitValueAdd": {
         "total": 120.0,
         "nodes": 6
-      }
-    },
-    "Polearm weapons": {
-      "ActorWeaponCriticalAppendAdd": {
-        "total": 2598.0,
-        "nodes": 33
-      },
-      "BladeAttackAdd": {
-        "total": 60.0,
-        "nodes": 6
-      },
-      "BladeHitValueAdd": {
-        "total": 120.0,
-        "nodes": 6
-      },
-      "KnuckleAttackAdd": {
-        "total": 60.0,
-        "nodes": 6
-      },
-      "KnuckleHitValueAdd": {
-        "total": 120.0,
-        "nodes": 6
-      },
-      "PileBunkerAttackAdd": {
-        "total": 60.0,
-        "nodes": 6
-      },
-      "PileBunkerHitValueAdd": {
-        "total": 120.0,
-        "nodes": 6
-      },
-      "RodAttackAdd": {
-        "total": 554.0,
-        "nodes": 33
-      },
-      "RodHitValueAdd": {
-        "total": 894.0,
-        "nodes": 33
-      },
-      "SawAttackAdd": {
-        "total": 674.0,
-        "nodes": 33
-      },
-      "SawHitValueAdd": {
-        "total": 1038.0,
-        "nodes": 33
       }
     },
     "RG weapons": {

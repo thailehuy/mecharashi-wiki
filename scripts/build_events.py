@@ -63,7 +63,7 @@ RESETS = {'RefreshTimeRuleType_Day': 'daily', 'RefreshTimeRuleType_Week': 'weekl
 # H.I.V.E.'s random shop has no name of its own; its currencies call it this.
 RANDOM_SHOP_NAMES = {115011: 'Intel Shop'}
 # Events whose main screen is all filled in at run time (H.I.V.E.'s is a feed): a texture instead.
-IMAGES = {13: 'Img_Web_Shop_BG_Raw'}
+IMAGES = {13: 'Img_Web_Shop_BG_Raw', 17: 'Img_Web_Shop_BG_Raw'}
 
 
 def battle_achievements(con, rewards, map_ids, where):

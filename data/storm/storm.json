@@ -5,7 +5,7 @@
     {
       "id": 1,
       "name": "Storm Shadows",
-      "text": "Now you can experience the training intensity of the Reversion Squad. Powerful enemies from the past roar like a storm, and only by glimpsing the dawn in the shadows can you ultimately achieve transformation.",
+      "text": "Now you can experience the intense training of the Reversion Squad. Formidable foes from the past rage like a storm. Only by finding the dawn within the darkness can you truly be transformed.",
       "bonusEnergy": 30,
       "normalEnergy": [
         {
@@ -942,8 +942,8 @@
     },
     {
       "id": 3,
-      "name": "Hunters' Trial",
-      "text": "For years, Professor Nehru has searched for the end point of the Rebirth Experiment, and each of his experiments means a brand-new hell for its test subjects. But pass it, complete the proof of his hypothesis, and power will be your reward.",
+      "name": "Hunter's Trial",
+      "text": "Professor Nehru has spent years searching for the end point of the Rebirth experiments. Every experiment is a new hell for the testers. But if you can survive it and prove the hypothesis, power will be your reward.",
       "bonusEnergy": 30,
       "normalEnergy": [
         {
@@ -1420,8 +1420,7 @@
           ]
         }
       ],
-      "fan": true,
-      "opens": null,
+      "opens": "2027-01-28",
       "closed": false,
       "version": "2.6"
     },
@@ -2078,6 +2077,102 @@
           "name": "Armor VI",
           "icon": "Icon_skill_talent_2103",
           "text": "Max HP increased by 60%.",
+          "side": "enemies"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Realm of Legacy",
+      "sub": "Abyss of Darkness III",
+      "opens": "2026-12-17",
+      "closes": "2027-01-28",
+      "win": "Destroy as many enemies as you can!",
+      "lose": "Your team is wiped out!",
+      "scoring": [
+        "For every 1 enemy unit defeated, gain 100 Points",
+        "For every 1 elite enemy unit defeated, gain an additional 100 Points",
+        "Starting from the 4th turn, earn 1 Point for every 700 damage dealt to newly spawned enemy units (up to 20 Points per unit). Defeating a unit grants maximum Points instantly"
+      ],
+      "modifiers": [
+        {
+          "name": "Energy-Storage Chassis",
+          "icon": "Icon_entry_10086",
+          "text": "If on allied terrain, gains <buf ID=900005>[Re-Act]</buf>. Triggers once per turn.",
+          "side": "allies"
+        },
+        {
+          "name": "Rising Path",
+          "icon": "Icon_skill_passive_2122",
+          "text": "Movement +1.",
+          "side": "allies"
+        },
+        {
+          "name": "Piece of Cake",
+          "icon": "Icon_skill_passive_2118",
+          "text": "When there are allies within 2 adjacent tiles, DMG Taken -40%.",
+          "side": "enemies"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Hunter's Legacy",
+      "sub": "Hunter's Legacy I",
+      "opens": "2027-01-28",
+      "closes": "2099-09-26",
+      "win": "Destroy as many enemies as you can!",
+      "lose": "Your team is wiped out!",
+      "scoring": [
+        "For every 1 enemy unit defeated, gain 100 Points",
+        "For every 1 elite enemy unit defeated, gain an additional 100 Points",
+        "Starting from the 4th turn, earn 1 Point for every 700 damage dealt to newly spawned enemy units (up to 20 Points per unit). Defeating a unit grants maximum Points instantly"
+      ],
+      "modifiers": [
+        {
+          "name": "Razorwheel Strike - Showdown",
+          "icon": "Icon_skill_passive_1147",
+          "text": "After using a DMG Code Skill, the next active combat attack gains [Sharp Edge - Showdown]: DMG of the next active combat attack +150%.",
+          "side": "allies"
+        },
+        {
+          "name": "Razorwheel Strike - Code",
+          "icon": "Icon_skill_passive_4120",
+          "text": "After each use of an active combat skill, the next Code Skill gains [Sharp Edge - Code Skill]: DMG +120%.",
+          "side": "allies"
+        },
+        {
+          "name": "Armor VI",
+          "icon": "Icon_skill_talent_2103",
+          "text": "Max HP increased by 60%.",
+          "side": "enemies"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Hunter's Legacy",
+      "sub": "Hunter's Legacy II",
+      "opens": null,
+      "closes": null,
+      "win": "Destroy as many enemies as you can!",
+      "lose": "Your team is wiped out!",
+      "scoring": [
+        "For every 1 enemy unit defeated, gain 100 Points",
+        "For every 1 elite enemy unit defeated, gain an additional 100 Points",
+        "Starting from the 4th turn, earn 1 Point for every 700 damage dealt to newly spawned enemy units (up to 20 Points per unit). Defeating a unit grants maximum Points instantly"
+      ],
+      "modifiers": [
+        {
+          "name": "Flexible Chain Link",
+          "icon": "Icon_skill_passive_2104",
+          "text": "After Re-ATK, gains Movement +1. Stacks up to 2 times. Removed at end of action.",
+          "side": "allies"
+        },
+        {
+          "name": "Stacked Edge",
+          "icon": "Icon_skill_talent_5154",
+          "text": "When attacked, if the distance from the attacker is less than 6 tiles, each tile of distance closer reduces this attack's DMG by 25%, up to 125% at a distance of 1 tile.",
           "side": "enemies"
         }
       ]

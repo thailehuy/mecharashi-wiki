@@ -10,7 +10,8 @@ cropped to the screen, 2400x1080 around its centre, then scaled to WIDTH
 screen's shape. The
 prefabs are in ui_prefabs_plotactivity*_abs, their textures in the
 ui_uiimages_uiplotactivity*/uiactivity* bundles (newest copy wins) and the
-English title art in the installed ui_textimages_*activity_abs.en (the
+English title art in the installed ui_textimages_*activity_abs.en and the
+per-patch ui_textimages_ob<patch>_abs.en (the
 downloaded copies are the game's language). Images already in the assets repo
 are skipped unless --force is given.
 
@@ -34,7 +35,7 @@ EVENTS = os.path.join(ROOT, 'data', 'events', 'events.json')
 OUT_DIR = os.path.join(eb.ASSETS_DIR, 'data', 'events')
 BUNDLES = ['ui_prefabs_plotactivity_abs.b', 'ui_prefabs_plotactivitydetective_abs.b',
            'ui_uiimages_uiplotactivity*_abs*.b', 'ui_uiimages_uiactivity_abs_*.b']
-TEXT_BUNDLES = ['ui_textimages_plotactivity_abs.en', 'ui_textimages_activity_abs.en']
+TEXT_BUNDLES = ['ui_textimages_plotactivity_abs.en', 'ui_textimages_activity_abs.en', 'ui_textimages_ob*_abs.en']
 SCREEN = (2400, 1080)
 WIDTH = 1200
 
@@ -75,15 +76,21 @@ def ada(ls):
     return out
 
 
+def no_war(ls):
+    """No War in Those Days' stage cards are laid out at run time (all stacked in one corner here): left out."""
+    return [L for L in ls if L[0].read().m_Name not in ('Img_OnlyChallenge_frameNew', 'Img_OnlyChallenge_completed')]
+
+
 # Prefabs whose layers need fixing up.
-TWEAKS = {'PlotActivityOnlyChallengeOB12UIPrefab': gilded, 'UIPlotActivityAdaMainUIPrefab': ada}
+TWEAKS = {'PlotActivityOnlyChallengeOB12UIPrefab': gilded, 'UIPlotActivityAdaMainUIPrefab': ada,
+          'PlotActivityOnlyChallengeOB17UIPrefab': no_war}
 
 
 def render(ls):
     """The layers on a screen-sized canvas centred on the prefab's origin."""
     w, h = SCREEN
     canvas = Image.new('RGBA', SCREEN, (0, 0, 0, 255))
-    for img, x, y, lw, lh, alpha in ls:
+    for img, x, y, lw, lh, alpha, *_ in ls:
         im = img.read().image.convert('RGBA').resize((max(1, round(lw)), max(1, round(lh))), Image.LANCZOS)
         if alpha < 1:
             im.putalpha(im.getchannel('A').point(lambda v: int(v * alpha)))
@@ -117,7 +124,7 @@ def main():
         return
     UnityPy.set_assetbundle_decrypt_key(eb.settings.BUNDLE_KEY)
     names = {os.path.basename(p) for pat in BUNDLES for p in glob.glob(os.path.join(eb.BUNDLE_DIR, pat))}
-    paths = [eb.newest(n) for n in sorted(names)] + [os.path.join(eb.BUNDLE_DIR, n) for n in TEXT_BUNDLES]
+    paths = [eb.newest(n) for n in sorted(names)] + [p for n in TEXT_BUNDLES for p in sorted(glob.glob(os.path.join(eb.BUNDLE_DIR, n)))]
     b = eb.Bundles(paths)
     found = b.prefabs(todo)
     os.makedirs(OUT_DIR, exist_ok=True)

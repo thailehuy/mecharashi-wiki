@@ -650,13 +650,13 @@
     },
     {
       "ID": "20430103",
-      "name": "Bawang",
+      "name": "BAWANG",
       "type": "Medium",
       "quality": "SSR",
       "icon": "Icon_mecha_wap2043",
       "lihuiIcon": "icon_lihui_wap2043",
       "manufacturerBg": "AP",
-      "introduce": "MCT-AP07 \u9738\u738b\n\u5168\u79f0\u4e3a\u300c\u5854\u7f57\u65af\u7cbe\u795e\u529b\u673a\u7532\u4e9a\u592a\u4e03\u53f7\u673a\u00b7\u9738\u738b\u300d\uff0c\u96b6\u5c5e\u4e8e\u4e9a\u592a\u6218\u533a\uff0c\u9002\u914d\u9a7e\u9a76\u5458\u4e3a\u90d1\u4e50\u8431\u3002\n\u8be5\u673a\u6536\u96c6\u4e86\u539f\u5c5e\u4e16\u754c\u79e6\u672b\u65f6\u671f\u8457\u540d\u5c06\u9886\u3001\u519b\u4e8b\u5bb6\u897f\u695a\u9738\u738b\u9879\u7fbd\u7684\u7cbe\u795e\u7c92\u5b50\u4f5c\u4e3a\u52a8\u529b\u7089\u5185\u6838\uff0c\u4ee5\u9ad8\u5f3a\u5ea6\u6846\u67b6\u4e0e\u8bf8\u591a\u53ef\u62d3\u5c55\u6a21\u5757\u6784\u7b51\u673a\u8eab\uff0c\u5e76\u642d\u8f7d\u4e86\u72ec\u7279\u7684\u7384\u95e8\u78c1\u6781\u5f15\u64ce\u00b7\u666f\u2014\u2014\u8fd9\u4e00\u7cfb\u5217\u8bbe\u8ba1\u786e\u4fdd\u9738\u738b\u62e5\u6709\u6781\u4e3a\u51fa\u8272\u7684\u9632\u5fa1\u4e0e\u706b\u529b\u6295\u5c04\u80fd\u529b\uff0c\u8db3\u4ee5\u5728\u4efb\u4f55\u6218\u573a\u80dc\u4efb\u300c\u524d\u6cbf\u652f\u70b9\u300d\u7684\u804c\u8d23\u3002",
+      "introduce": "MCT-AP07 BAWANG\nIts full designation is Talos Psychic Mecha APAC Mecha No.7 - BAWANG. It belongs to the Asia-Pacific Theater and is compatible with Zheng Lexuan as its pilot.\nThe unit uses Psychic Particles collected from Xiang Yu, the famed general, strategist, and Hegemon-King of Western Chu from the late Qin period of its original world, as the core of its Power Reactor. Its body is built from a high-strength frame and numerous expandable modules, and it is equipped with the unique Genmon Magnetic Pole Engine \u00b7 Jing. Together, these designs give BAWANG exceptional defensive power and firepower projection, making it fully capable of serving as a frontline fulcrum on any battlefield.",
       "output": "1955",
       "Armor": "96",
       "fire": "127",
@@ -712,8 +712,8 @@
         },
         {
           "ID": "20642",
-          "name": "AI Aiming Unit",
-          "SpecificEffects": "Hit Rate <color=#F74848>+10%</color>",
+          "name": "AI Fire Control Unit",
+          "SpecificEffects": "Hit Rate <color=#F74848>+10%</color>.",
           "SkillIcon": "Icon_entry_40031",
           "icon": "Icon_entry_40031",
           "id": "2064",
@@ -721,8 +721,8 @@
         },
         {
           "ID": "30538",
-          "name": "Cover Fire Mod",
-          "SpecificEffects": "DMG dealt increases by <color=#F74848>12%</color>. On the <color=#F74848>5th</color> or later hit, DMG dealt additionally increases by <color=#F74848>12%</color>. When equipped with two assault weapons, DMG multiplier increases by <color=#F74848>+0.05</color>. <buf ID=206242>[Sentry Mod]</buf> max stack increases by <color=#F74848>+3</color>, and gains <color=#F74848>4</color> stacks at the start of battle.",
+          "name": "Overhead Strike Mod",
+          "SpecificEffects": "DMG <color=#F74848>+12%</color>. The damage of attacks from the <color=#F74848>5th</color> combo onward is additionally increased by <color=#F74848>12%</color>. When attacking with two Assault Weapons, damage multiplier <color=#F74848>+0.05</color>. <buf ID=206242>[Genmon Magnetic Pole Engine \u00b7 Jing]</buf> maximum stacks <color=#F74848>+3</color>. Gains <color=#F74848>4</color> stacks after sortie.",
           "SkillIcon": "Icon_entry_10103",
           "icon": "Icon_entry_10103",
           "id": "3053",
@@ -730,8 +730,8 @@
         },
         {
           "ID": "20624",
-          "name": "Sentry Mod",
-          "SpecificEffects": "Before performing <buf ID=900002>[Link Attack]</buf>, DMG dealt increases by <color=#F74848>5%</color> and Critical Hit chance increases by <color=#F74848>2%</color>, stacking up to <color=#F74848>5</color> times, lasting for <color=#F74848>2</color> turns.",
+          "name": "Genmon Magnetic Pole Engine \u00b7 Jing",
+          "SpecificEffects": "Before launching a <buf ID=900002>[Link Attack]</buf>, increases own DMG by <color=#F74848>5%</color> and Crit Rate by <color=#F74848>2%</color>. Stacks up to <color=#F74848>5</color> times. Lasts for <color=#F74848>2</color> turns.",
           "SkillIcon": "Icon_entry_40131",
           "icon": "Icon_entry_40131",
           "id": "2062",
@@ -741,7 +741,7 @@
       "dispatchGroup": "Arsenal",
       "dispatchVersion": "3.0",
       "transmog": {
-        "pilot": "Lexuan",
+        "pilot": "Zheng Lexuan",
         "items": [
           {
             "position": "Left Hand",
@@ -2989,145 +2989,6 @@
       "version": "1.0"
     },
     {
-      "ID": "33020103",
-      "name": "Huilong",
-      "type": "Heavy",
-      "quality": "SSR",
-      "icon": "Icon_mecha_wap3302",
-      "lihuiIcon": "icon_lihui_wap3302",
-      "manufacturerBg": "Laniakea",
-      "introduce": "DMS-000 \u8f89\u9f99\n\u7531\u6e29\u65af\u987f\u535a\u58eb\u8bbe\u8ba1\uff0c\u62c9\u5c3c\u4e9a\u51ef\u4e9a\u5236\u9020\u7684\u91cd\u578b\u673a\u5175\u3002\u8be5\u673a\u6574\u5408\u4e86\u5168\u94a2\u5c9a\u5408\u91d1\u6846\u67b6\u3001\u673a\u68b0\u4e0e\u8111\u6ce2\u590d\u5408\u9a71\u52a8\u7cfb\u7edf\u7b49\u65b0\u6280\u672f\uff0c\u62e5\u6709\u4f18\u79c0\u7684\u57fa\u7840\u6027\u80fd\u3002\u5728\u53d7\u5230\u5f02\u4e16\u754c\u9f99\u795e\u52a0\u62a4\u4e4b\u540e\uff0c\u5b83\u7684\u5916\u5f62\u548c\u64cd\u4f5c\u6a21\u5f0f\u53d1\u751f\u4e86\u8fdb\u4e00\u6b65\u53d8\u5316\u3002",
-      "output": "2015",
-      "Armor": "144",
-      "fire": "116",
-      "Antiriot": "770",
-      "parts": [
-        {
-          "position": "Body",
-          "aircraftWeight": "360",
-          "maxHp": "13206",
-          "Armor": "1412",
-          "Hit": null,
-          "Dodge": null,
-          "Antiriot": "4472"
-        },
-        {
-          "position": "L-Arm",
-          "aircraftWeight": "185",
-          "maxHp": "5755",
-          "Armor": "941",
-          "Hit": "1852",
-          "Dodge": null,
-          "Antiriot": null
-        },
-        {
-          "position": "R-Arm",
-          "aircraftWeight": "185",
-          "maxHp": "5755",
-          "Armor": "941",
-          "Hit": "1852",
-          "Dodge": null,
-          "Antiriot": null
-        },
-        {
-          "position": "Legs",
-          "aircraftWeight": "235",
-          "maxHp": "9258",
-          "Armor": "941",
-          "Hit": null,
-          "Dodge": "3287",
-          "Antiriot": null
-        }
-      ],
-      "manjiFirepower": "1137",
-      "modules": [
-        {
-          "ID": "30488",
-          "name": "Dragon's Might - Unfettered",
-          "SpecificEffects": "Ignores unit obstruction when moving. When [Wataru] pilots the complete [Huilong], movement <color=#F74848>+1</color> and movement type changes to Levitating, allowing this unit to pass over low obstacle.",
-          "SkillIcon": "Icon_skill_passive_5123",
-          "icon": "Icon_skill_passive_5123",
-          "id": "30482",
-          "level": 2
-        },
-        {
-          "ID": "30482",
-          "name": "Dragon's Might - Enlightenment",
-          "SpecificEffects": "Increases DMG dealt by allies within <color=#F74848>3</color> adjacent tiles by <color=#F74848>3%</color>. If piloted by [Wataru], this effect is doubled.",
-          "SkillIcon": "Icon_skill_passive_1172",
-          "icon": "Icon_skill_passive_1172",
-          "id": "30481",
-          "level": 2
-        },
-        {
-          "ID": "30486",
-          "name": "Dragon's Might - Rising Wind",
-          "SpecificEffects": "Shield cannot be equipped on right arm. When equipping other melee weapons, DMG dealt increases by <color=#F74848>5%</color>. This effect is doubled against bosses.",
-          "SkillIcon": "Icon_skill_passive_1173",
-          "icon": "Icon_skill_passive_1173",
-          "id": "30484",
-          "level": 2
-        },
-        {
-          "ID": "20574",
-          "name": "Valor Core",
-          "SpecificEffects": "When actively attacking, DMG dealt increases by <color=#F74848>15%</color>. This effect is doubled against bosses.",
-          "SkillIcon": "Icon_skill_passive_1132",
-          "icon": "Icon_skill_passive_1132",
-          "id": "2057",
-          "level": 4
-        },
-        {
-          "ID": "30478",
-          "name": "Radiance Mod",
-          "SpecificEffects": "For each <color=#F74848>1</color> AP currently possesses, DMG dealt increases by <color=#F74848>3%</color>, up to <color=#F74848>24%</color>.\nWhen initiating combat with a skill costing <color=#F74848>6</color> AP or more, this attack cannot be dodged, <buf ID=900023>[Quick Draw]</buf> or <buf ID=900013>[Vigilant Shot]</buf> against, and will always score a critical hit.",
-          "SkillIcon": "Icon_entry_10098",
-          "icon": "Icon_entry_10098",
-          "id": "3047",
-          "level": 8
-        },
-        {
-          "ID": "30484",
-          "name": "Dragon's Might - Guard",
-          "SpecificEffects": "When a Shield is equipped on left arm, DMG taken reduces by <color=#F74848>5%</color>. This effect is doubled against bosses.",
-          "SkillIcon": "Icon_skill_passive_2117",
-          "icon": "Icon_skill_passive_2117",
-          "id": "30483",
-          "level": 2
-        },
-        {
-          "ID": "40274",
-          "name": "Firepower Module",
-          "SpecificEffects": "Firepower <color=#F74848>+10%</color>.",
-          "SkillIcon": "Icon_skill_passive_1126",
-          "icon": "Icon_skill_passive_1126",
-          "id": "4027",
-          "level": 4
-        }
-      ],
-      "transmog": {
-        "pilot": "Wataru",
-        "items": [
-          {
-            "position": "Left Hand",
-            "equipped": "Buckler",
-            "icon": "weapons/icons/AB/Icon_weapon_10700501_b"
-          },
-          {
-            "position": "Right Hand",
-            "equipped": "Blade",
-            "icon": "weapons/icons/AB/Icon_weapon_10700501"
-          },
-          {
-            "position": "Backpack",
-            "equipped": "Any backpack",
-            "icon": "backpacks/icons/Icon_backpack_60350501"
-          }
-        ]
-      },
-      "version": "2.6"
-    },
-    {
       "ID": "20420103",
       "name": "Igniter",
       "type": "Medium",
@@ -3229,7 +3090,7 @@
       "icon": "Icon_mecha_wap1036",
       "lihuiIcon": "icon_lihui_wap1036",
       "manufacturerBg": "UKB",
-      "introduce": "HU-41E \u5e7b\u60d1\n\u8054\u5408\u8bbe\u8ba1\u5c40\u5168\u65b0\u7814\u53d1\u7684\u8f7b\u578b\u673a\u5175\uff0c\u76ee\u524d\u4ecd\u5904\u4e8e\u5b9e\u6218\u9a8c\u8bc1\u9636\u6bb5\uff0c\u5c1a\u672a\u6210\u89c4\u6a21\u5217\u88c5\u3002\n\u8be5\u673a\u578b\u5b8c\u5168\u91c7\u7528\u5965\u7ef4\u7279\u6280\u672f\u6253\u9020\uff0c\u4e0d\u4ec5\u62e5\u6709\u72ec\u7279\u7684\u5916\u5f62\uff0c\u5176\u5185\u90e8\u7684\u94a2\u5c9a\u5408\u91d1\u6846\u67b6\u3001\u6a21\u5757\u8fde\u63a5\u7ed3\u6784\u3001\u52a8\u529b\u5355\u5143\u4e43\u81f3\u4e3b\u63a7\u7cfb\u7edf\u66f4\u662f\u4e0e\u7c73\u8d6b\u739b\u5c9b\u4e0a\u7684\u5176\u4ed6\u673a\u5175\u6709\u7740\u4e0d\u5c0f\u7684\u5dee\u522b\u3002\u8fd9\u79cd\u975e\u5e38\u89c4\u7684\u8bbe\u8ba1\u4f7f\u5f97HU-41E\u62e5\u6709\u4f18\u79c0\u7684\u57fa\u7840\u6027\u80fd\uff0c\u4e14\u53ef\u5b9e\u73b0\u975e\u5e38\u89c4\u7684\u6b66\u88c5\u642d\u914d\uff0c\u4f46\u8fd9\u540c\u65f6\u4e5f\u610f\u5473\u7740\u53ea\u6709\u8db3\u591f\u4f18\u79c0\u7684\u6574\u5907\u5458\u4e0e\u673a\u5e08\u624d\u80fd\u53d1\u6325\u5176\u771f\u6b63\u7684\u4f5c\u6218\u80fd\u529b\u3002",
+      "introduce": "HU-41E Illusion\nA light ST newly developed by UKB-1. It is still undergoing field validation and has yet to enter mass deployment.\nThis model is built entirely with Ovett technology. Beyond its distinctive appearance, its arashium alloy frame, modular connection structure, power unit, and main control system all differ significantly from other STs on Milkhama Island. This unconventional design gives the HU-41E excellent baseline performance and allows for unusual weapon configurations. At the same time, it also means that only truly capable technicians and pilots can bring out its full combat potential.",
       "output": "1680",
       "Armor": "48",
       "fire": "119",
@@ -3285,8 +3146,8 @@
         },
         {
           "ID": "30518",
-          "name": "Adaptive Energy Mod",
-          "SpecificEffects": "Repair AMT increases by <color=#F74848>12%</color>. When actively using repair skills, Repair AMT additionally increases by <color=#F74848>12%</color>\uff1b\nAfter using non-attack command skills, next active attack skill AP cost reduces by <color=#F74848>-1</color>. After using active attack skills, next active non-attack command skills AP cost reduces by <color=#F74848>-1</color>. This effect can trigger <color=#F74848>1</color> time per turn.",
+          "name": "Energy Conversion Mod",
+          "SpecificEffects": "Repair AMT <color=#F74848>+12%</color>. When actively using single-target repair skills, Repair AMT is additionally increased by <color=#F74848>12%</color>.\nAfter using a non-offensive Code Skill, the next active attack skill's AP Cost is reduced by <color=#F74848>1</color>. After using an active attack skill, the next non-offensive Code Skill skill's AP Cost is reduced by <color=#F74848>1</color>. Can trigger up to <color=#F74848>1</color> time per turn.",
           "SkillIcon": "Icon_entry_10100",
           "icon": "Icon_entry_10100",
           "id": "3051",
@@ -3294,8 +3155,8 @@
         },
         {
           "ID": "20604",
-          "name": "Wayward Engine",
-          "SpecificEffects": "For each <color=#F74848>1</color> target affected by repair effect, <buf ID=900017>[Fixed DMG]</buf> or Splash DMG from this unit, increases DMG dealt by <color=#F74848>6%</color> and Repair AMT by <color=#F74848>4%</color>, stacking up to <color=#F74848>5</color> times, lasting for <color=#F74848>2</color> turns.",
+          "name": "Vector Beam Drive",
+          "SpecificEffects": "Each time <color=#F74848>one</color> target is affected by Repair Effect, <buf ID=900017>[Fixed DMG]</buf> or Splash DMG, DMG <color=#F74848>+6%</color>, Repair AMT <color=#F74848>+4%</color>. Stacks up to <color=#F74848>5</color> times. Lasts for <color=#F74848>2</color> turns.",
           "SkillIcon": "Icon_skill_passive_1126",
           "icon": "Icon_skill_passive_1126",
           "id": "2060",
@@ -3314,6 +3175,100 @@
         "S1": "Golden Mirage"
       },
       "version": "2.7"
+    },
+    {
+      "ID": "20560103",
+      "name": "Imperium",
+      "type": "Medium",
+      "quality": "SSR",
+      "icon": "Icon_mecha_wap2056",
+      "lihuiIcon": "icon_lihui_wap2056",
+      "manufacturerBg": "Laniakea",
+      "introduce": "LTX-AB01 Imperium\nA Medium command-specialized ST developed by Laniakea specifically for the Bluecher family. Rumor has it the pilot personally took part in its design and tuning.\nLTX-AB01 is built entirely around the core concept of upper-hand tactics. Its Codex Tactical Decision System represents Laniakea at the cutting edge of information warfare. Through wide-area sensor arrays across the frame, the system gathers and integrates every kind of battlefield data in real time, from optical, electromagnetic, and acoustic signatures to more subtle signals. Backed by the Bluecher family's vast combat records, it deconstructs enemy formation dynamics, ammunition consumption, communication patterns, and even the tactical habits of individual STs. With final adjustments from the pilot, it can simulate several possible battlefield developments almost in real time, accurately predicting enemy weak points and the best action path for allied forces. In the end, the system condenses the single optimal solution into concise tactical commands for the pilot, turning information superiority into irreversible victory.",
+      "output": "1950",
+      "Armor": "96",
+      "fire": "129",
+      "Antiriot": "770",
+      "parts": [
+        {
+          "position": "Body",
+          "aircraftWeight": "270",
+          "maxHp": "12316",
+          "Armor": "941",
+          "Hit": null,
+          "Dodge": null,
+          "Antiriot": "4472"
+        },
+        {
+          "position": "L-Arm",
+          "aircraftWeight": "165",
+          "maxHp": "4865",
+          "Armor": "627",
+          "Hit": "2091",
+          "Dodge": null,
+          "Antiriot": null
+        },
+        {
+          "position": "R-Arm",
+          "aircraftWeight": "165",
+          "maxHp": "4865",
+          "Armor": "627",
+          "Hit": "2091",
+          "Dodge": null,
+          "Antiriot": null
+        },
+        {
+          "position": "Legs",
+          "aircraftWeight": "200",
+          "maxHp": "7923",
+          "Armor": "627",
+          "Hit": null,
+          "Dodge": "3885",
+          "Antiriot": null
+        }
+      ],
+      "manjiFirepower": "1264",
+      "modules": [
+        {
+          "ID": "20594",
+          "name": "Codex System",
+          "SpecificEffects": "When actively attacking with a Sniper Weapon, for every <color=#F74848>1</color> hit, increases DMG and Crit Rate by <color=#F74848>4%</color>, stacking up to <color=#F74848>5</color> times. Lasts for <color=#F74848>2</color> turns.",
+          "SkillIcon": "Icon_skill_passive_1135",
+          "icon": "Icon_skill_passive_1135",
+          "id": "2059",
+          "level": 4
+        },
+        {
+          "ID": "40034",
+          "name": "Crit DMG Mod",
+          "SpecificEffects": "Crit DMG <color=#F74848>+10%</color>.",
+          "SkillIcon": "Icon_entry_40031",
+          "icon": "Icon_entry_40031",
+          "id": "4003",
+          "level": 4
+        },
+        {
+          "ID": "30508",
+          "name": "Dominance Mod",
+          "SpecificEffects": "When in combat, if this unit's HP percentage is greater than or equal to the enemy's, DMG <color=#F74848>+24%</color>. When actively attacking, if there is an ally within <color=#F74848>3</color> tiles, AP Cost <color=#F74848>-1</color>, down to a minimum of <color=#F74848>1</color> point. Can be triggered up to <color=#F74848>1</color> time per turn.",
+          "SkillIcon": "Icon_entry_10101",
+          "icon": "Icon_entry_10101",
+          "id": "3050",
+          "level": 8
+        }
+      ],
+      "AlternateSkins": [
+        "S1"
+      ],
+      "dispatchGroup": "GeekX",
+      "dispatchVersion": "3.2",
+      "SkinVersions": {
+        "S1": "3.4"
+      },
+      "SkinNames": {
+        "S1": "Glory of Conquest"
+      },
+      "version": "2.8"
     },
     {
       "ID": "30520103",
@@ -5368,6 +5323,145 @@
       "version": "1.5"
     },
     {
+      "ID": "33020103",
+      "name": "Radiant Dragon",
+      "type": "Heavy",
+      "quality": "SSR",
+      "icon": "Icon_mecha_wap3302",
+      "lihuiIcon": "icon_lihui_wap3302",
+      "manufacturerBg": "Laniakea",
+      "introduce": "DMS-000 Radiant Dragon\nDesigned by Dr. Winston and manufactured by Laniakea, this heavy ST integrates cutting-edge technologies such as a full arashium alloy frame and a hybrid mechanical-neural control system, giving it excellent baseline performance. After receiving the blessing of Ryujin from another world, its appearance and control scheme changed even further.",
+      "output": "2015",
+      "Armor": "144",
+      "fire": "116",
+      "Antiriot": "770",
+      "parts": [
+        {
+          "position": "Body",
+          "aircraftWeight": "360",
+          "maxHp": "13206",
+          "Armor": "1412",
+          "Hit": null,
+          "Dodge": null,
+          "Antiriot": "4472"
+        },
+        {
+          "position": "L-Arm",
+          "aircraftWeight": "185",
+          "maxHp": "5755",
+          "Armor": "941",
+          "Hit": "1852",
+          "Dodge": null,
+          "Antiriot": null
+        },
+        {
+          "position": "R-Arm",
+          "aircraftWeight": "185",
+          "maxHp": "5755",
+          "Armor": "941",
+          "Hit": "1852",
+          "Dodge": null,
+          "Antiriot": null
+        },
+        {
+          "position": "Legs",
+          "aircraftWeight": "235",
+          "maxHp": "9258",
+          "Armor": "941",
+          "Hit": null,
+          "Dodge": "3287",
+          "Antiriot": null
+        }
+      ],
+      "manjiFirepower": "1137",
+      "modules": [
+        {
+          "ID": "30488",
+          "name": "Dragon Might - Unchained",
+          "SpecificEffects": "[Ignores Unit Obstruction] while moving. When [Wataru Ikusabe] pilots the complete [Radiant Dragon] set, he gains Movement <color=#F74848>+1</color>, and ST movement type changes to Levitating, enabling him to pass over low obstacles.",
+          "SkillIcon": "Icon_skill_passive_5123",
+          "icon": "Icon_skill_passive_5123",
+          "id": "30482",
+          "level": 2
+        },
+        {
+          "ID": "30482",
+          "name": "Dragon Might - Dawn",
+          "SpecificEffects": "Activates the Aura: Grants DMG <color=#F74848>+3%</color> to allies within <color=#F74848>3</color> adjacent tiles. If the pilot is [Wataru Ikusabe], this effect is doubled.",
+          "SkillIcon": "Icon_skill_passive_1172",
+          "icon": "Icon_skill_passive_1172",
+          "id": "30481",
+          "level": 2
+        },
+        {
+          "ID": "30486",
+          "name": "Dragon Might - Rising Blade",
+          "SpecificEffects": "Current part cannot equip Shield weapons. When equipping other Melee weapons, DMG <color=#F74848>+5%</color>. This effect doubles when facing a boss.",
+          "SkillIcon": "Icon_skill_passive_1173",
+          "icon": "Icon_skill_passive_1173",
+          "id": "30484",
+          "level": 2
+        },
+        {
+          "ID": "20574",
+          "name": "Courage Core",
+          "SpecificEffects": "When actively attacking, DMG <color=#F74848>+15%</color>. Doubles when initiating combat against bosses.",
+          "SkillIcon": "Icon_skill_passive_1132",
+          "icon": "Icon_skill_passive_1132",
+          "id": "2057",
+          "level": 4
+        },
+        {
+          "ID": "30478",
+          "name": "Glint Mod",
+          "SpecificEffects": "For every <color=#F74848>1</color> AP possessed, DMG <color=#F74848>+3%</color>, up to <color=#F74848>+24%</color>.\nWhen initiating combat, if a skill consuming <color=#F74848>6</color> AP or more is used, the attack cannot be dodged, <buf ID=900023>[Quick Draw]</buf> and <buf ID=900013>[Vigilant Shot]</buf> cannot trigger, and the hit is guaranteed to critically hit.",
+          "SkillIcon": "Icon_entry_10098",
+          "icon": "Icon_entry_10098",
+          "id": "3047",
+          "level": 8
+        },
+        {
+          "ID": "30484",
+          "name": "Dragon Might - Guardianship",
+          "SpecificEffects": "When a Shield weapon is equipped to the current part, DMG Taken <color=#F74848>-5%</color>. This effect doubles when facing a boss.",
+          "SkillIcon": "Icon_skill_passive_2117",
+          "icon": "Icon_skill_passive_2117",
+          "id": "30483",
+          "level": 2
+        },
+        {
+          "ID": "40274",
+          "name": "Firepower Module",
+          "SpecificEffects": "Firepower <color=#F74848>+10%</color>.",
+          "SkillIcon": "Icon_skill_passive_1126",
+          "icon": "Icon_skill_passive_1126",
+          "id": "4027",
+          "level": 4
+        }
+      ],
+      "transmog": {
+        "pilot": "Wataru Ikusabe",
+        "items": [
+          {
+            "position": "Left Hand",
+            "equipped": "Buckler",
+            "icon": "weapons/icons/AB/Icon_weapon_10700501_b"
+          },
+          {
+            "position": "Right Hand",
+            "equipped": "Blade",
+            "icon": "weapons/icons/AB/Icon_weapon_10700501"
+          },
+          {
+            "position": "Backpack",
+            "equipped": "Any backpack",
+            "icon": "backpacks/icons/Icon_backpack_60350501"
+          }
+        ]
+      },
+      "version": "2.6"
+    },
+    {
       "ID": "30320103",
       "name": "Ranger",
       "type": "Heavy",
@@ -5463,100 +5557,6 @@
         "S2": "Undaunted Spirit"
       },
       "version": "1.4"
-    },
-    {
-      "ID": "20560103",
-      "name": "Regalia",
-      "type": "Medium",
-      "quality": "SSR",
-      "icon": "Icon_mecha_wap2056",
-      "lihuiIcon": "icon_lihui_wap2056",
-      "manufacturerBg": "Laniakea",
-      "introduce": "LTX-AB01 \u541b\u6743\n\u7531\u62c9\u5c3c\u4e9a\u51ef\u4e9a\u516c\u53f8\u4e3a\u5e03\u5415\u5e0c\u5c14\u5bb6\u65cf\u4e13\u95e8\u7814\u53d1\u7684\u4e2d\u578b\u6307\u6325\u7279\u5316\u673a\u5175\uff0c\u4f20\u95fb\u7531\u9a7e\u9a76\u5458\u4eb2\u81ea\u53c2\u4e0e\u8bbe\u8ba1\u3001\u8c03\u8bd5\u3002\nLTX-AB01\u5728\u8bbe\u8ba1\u4e0a\u5f7b\u5e95\u670d\u52a1\u4e8e\u201c\u4f18\u52bf\u6218\u672f\u201d\u7684\u6838\u5fc3\u7406\u5ff5\uff0c\u5176\u642d\u8f7d\u7684\u201c\u6cd5\u5178\u201d\u6218\u672f\u51b3\u7b56\u7cfb\u7edf\uff0c\u662f\u62c9\u5c3c\u4e9a\u51ef\u4e9a\u5728\u4fe1\u606f\u6218\u9886\u57df\u7684\u5c16\u7aef\u7ed3\u6676\u3002\u8be5\u7cfb\u7edf\u80fd\u901a\u8fc7\u673a\u4f53\u5404\u90e8\u7684\u5e7f\u57df\u4f20\u611f\u5668\u9635\u5217\uff0c\u5b9e\u65f6\u91c7\u96c6\u5e76\u878d\u5408\u6218\u573a\u4e0a\u7684\u5149\u5b66\u3001\u7535\u78c1\u3001\u58f0\u7eb9\u7b49\u4e00\u5207\u4fe1\u606f\uff0c\u5728\u5e03\u5415\u5e0c\u5c14\u5bb6\u65cf\u63d0\u4f9b\u7684\u6d77\u91cf\u4f5c\u6218\u6570\u636e\u652f\u6301\u4e0b\uff0c\u901a\u8fc7\u89e3\u6784\u654c\u65b9\u7684\u9635\u578b\u52a8\u6001\u3001\u5f39\u836f\u6d88\u8017\u3001\u901a\u8baf\u6a21\u5f0f\u751a\u81f3\u4e2a\u4f53\u673a\u5175\u7684\u6218\u672f\u4e60\u60ef\uff0c\u5728\u9a7e\u9a76\u5458\u7684\u6700\u7ec8\u8c03\u6574\u4e0b\uff0c\u80fd\u591f\u8fd1\u4e4e\u5b9e\u65f6\u5730\u63a8\u6f14\u51fa\u672a\u6765\u6570\u79cd\u6218\u573a\u6001\u52bf\uff0c\u7cbe\u51c6\u9884\u5224\u654c\u65b9\u7684\u8584\u5f31\u73af\u8282\u4e0e\u6211\u65b9\u7684\u6700\u4f18\u884c\u52a8\u8def\u5f84\u3002\u6700\u7ec8\uff0c\u7cfb\u7edf\u4f1a\u5c06\u552f\u4e00\u7684\u201c\u6700\u4f18\u89e3\u201d\u5316\u4e3a\u7b80\u6d01\u7684\u6218\u672f\u6555\u4ee4\u5448\u9012\u7ed9\u9a7e\u9a76\u5458\uff0c\u5c06\u4fe1\u606f\u4f18\u52bf\u8f6c\u5316\u4e3a\u4e0d\u53ef\u9006\u8f6c\u7684\u80dc\u5229\u3002",
-      "output": "1950",
-      "Armor": "96",
-      "fire": "129",
-      "Antiriot": "770",
-      "parts": [
-        {
-          "position": "Body",
-          "aircraftWeight": "270",
-          "maxHp": "12316",
-          "Armor": "941",
-          "Hit": null,
-          "Dodge": null,
-          "Antiriot": "4472"
-        },
-        {
-          "position": "L-Arm",
-          "aircraftWeight": "165",
-          "maxHp": "4865",
-          "Armor": "627",
-          "Hit": "2091",
-          "Dodge": null,
-          "Antiriot": null
-        },
-        {
-          "position": "R-Arm",
-          "aircraftWeight": "165",
-          "maxHp": "4865",
-          "Armor": "627",
-          "Hit": "2091",
-          "Dodge": null,
-          "Antiriot": null
-        },
-        {
-          "position": "Legs",
-          "aircraftWeight": "200",
-          "maxHp": "7923",
-          "Armor": "627",
-          "Hit": null,
-          "Dodge": "3885",
-          "Antiriot": null
-        }
-      ],
-      "manjiFirepower": "1264",
-      "modules": [
-        {
-          "ID": "20594",
-          "name": "Discipline Mod",
-          "SpecificEffects": "When actively attacking with Sniper Rifle, for each <color=#F74848>1</color> hit landed, increases DMG dealt and Critical Hit chance by <color=#F74848>4%</color>, stacking up to <color=#F74848>5</color> times, lasting for <color=#F74848>2</color> turns.",
-          "SkillIcon": "Icon_skill_passive_1135",
-          "icon": "Icon_skill_passive_1135",
-          "id": "2059",
-          "level": 4
-        },
-        {
-          "ID": "40034",
-          "name": "Crit DMG Mod",
-          "SpecificEffects": "Crit DMG <color=#F74848>+10%</color>.",
-          "SkillIcon": "Icon_entry_40031",
-          "icon": "Icon_entry_40031",
-          "id": "4003",
-          "level": 4
-        },
-        {
-          "ID": "30508",
-          "name": "Dignity Mod",
-          "SpecificEffects": "During combat, if own HP percentage is equal to or greater than the enemy, DMG dealt increases by <color=#F74848>24%</color>. When attacking, if there is an ally within <color=#F74848>3</color> adjacent tiles, AP Cost is reduced by <color=#F74848>-1</color>, to a minimum of <color=#F74848>1</color> AP. This effect can trigger <color=#F74848>1</color> time per turn.",
-          "SkillIcon": "Icon_entry_10101",
-          "icon": "Icon_entry_10101",
-          "id": "3050",
-          "level": 8
-        }
-      ],
-      "AlternateSkins": [
-        "S1"
-      ],
-      "dispatchGroup": "GeekX",
-      "dispatchVersion": "3.2",
-      "SkinVersions": {
-        "S1": "3.4"
-      },
-      "SkinNames": {
-        "S1": "Glory of Conquest"
-      },
-      "version": "2.8"
     },
     {
       "ID": "10120103",
@@ -5729,6 +5729,108 @@
       "version": "1.0"
     },
     {
+      "ID": "13030103",
+      "name": "Shadow Tiger",
+      "type": "Light",
+      "quality": "SSR",
+      "icon": "Icon_mecha_wap1303",
+      "lihuiIcon": "icon_lihui_wap1303",
+      "manufacturerBg": "Doll",
+      "introduce": "DMS-001 Shadow Tiger\nA light ST designed by Dr. Cicero and manufactured by Doll Industries. This unit features a high-purity Arashi Material Frame and newly developed composite armor, giving it excellent offensive and defensive performance. Its finely tuned sensor-assist system also grants it unrivaled breakthrough capability in close- to mid-range combat.",
+      "output": "1655",
+      "Armor": "48",
+      "fire": "122",
+      "Antiriot": "770",
+      "parts": [
+        {
+          "position": "Body",
+          "aircraftWeight": "280",
+          "maxHp": "9036",
+          "Armor": "470",
+          "Hit": null,
+          "Dodge": null,
+          "Antiriot": "4472"
+        },
+        {
+          "position": "L-Arm",
+          "aircraftWeight": "85",
+          "maxHp": "4809",
+          "Armor": "313",
+          "Hit": "1736",
+          "Dodge": null,
+          "Antiriot": null
+        },
+        {
+          "position": "R-Arm",
+          "aircraftWeight": "85",
+          "maxHp": "4809",
+          "Armor": "313",
+          "Hit": "1736",
+          "Dodge": null,
+          "Antiriot": null
+        },
+        {
+          "position": "Legs",
+          "aircraftWeight": "155",
+          "maxHp": "7173",
+          "Armor": "313",
+          "Hit": null,
+          "Dodge": "5233",
+          "Antiriot": null
+        }
+      ],
+      "manjiFirepower": "1196",
+      "modules": [
+        {
+          "ID": "30498",
+          "name": "Anomalous Mod",
+          "SpecificEffects": "For every <color=#F74848>1</color> buff or debuff on this unit, DMG <color=#F74848>+3%</color>, up to <color=#F74848>24%</color>.\nIf the number of buffs and debuffs possessed is greater than or equal to <color=#F74848>6</color>, Assault Weapon Bullets <color=#F74848>+1</color>.",
+          "SkillIcon": "Icon_entry_10099",
+          "icon": "Icon_entry_10099",
+          "id": "3049",
+          "level": 8
+        },
+        {
+          "ID": "40014",
+          "name": "Accuracy Mod",
+          "SpecificEffects": "Hit Rate <color=#F74848>+10%</color>.",
+          "SkillIcon": "Icon_entry_40011",
+          "icon": "Icon_entry_40011",
+          "id": "4001",
+          "level": 4
+        },
+        {
+          "ID": "20584",
+          "name": "Shadow Strike Link",
+          "SpecificEffects": "When Raiders attack, DMG increases by <color=#F74848>15%</color>. Increases Crit Rate based on hits. For each <color=#F74848>1</color> hit, Crit Rate increases by <color=#F74848>5%</color>, up to <color=#F74848>30%</color>.",
+          "SkillIcon": "Icon_skill_passive_1141",
+          "icon": "Icon_skill_passive_1141",
+          "id": "2058",
+          "level": 4
+        },
+        {
+          "ID": "20586",
+          "name": "Tiger Soul - Unbound",
+          "SpecificEffects": "When piloting a complete [Shadow Tiger] set, ST ignores unit obstruction when moving. When [Toraoh] pilots a complete [Shadow Tiger] set, Movement is not reduced when Legs are destroyed. ST movement type changes to Levitating, enabling ST to pass over low obstacles.",
+          "SkillIcon": "Icon_skill_passive_5123",
+          "icon": "Icon_skill_passive_5123",
+          "id": "20581",
+          "level": 2
+        }
+      ],
+      "transmog": {
+        "pilot": "Toraoh",
+        "items": [
+          {
+            "position": "Backpack",
+            "equipped": "Any backpack",
+            "icon": "backpacks/icons/Icon_backpack_60350401"
+          }
+        ]
+      },
+      "version": "2.6"
+    },
+    {
       "ID": "13020103",
       "name": "Shadowrabbit",
       "type": "Light",
@@ -5812,108 +5914,6 @@
       "dispatchGroup": "GeekX",
       "dispatchVersion": "2.1",
       "version": "1.8"
-    },
-    {
-      "ID": "13030103",
-      "name": "Shadowtiger",
-      "type": "Light",
-      "quality": "SSR",
-      "icon": "Icon_mecha_wap1303",
-      "lihuiIcon": "icon_lihui_wap1303",
-      "manufacturerBg": "Doll",
-      "introduce": "DMS-001 \u5f71\u864e\n\u7531\u897f\u585e\u7f57\u535a\u58eb\u8bbe\u8ba1\uff0c\u591a\u5c14\u5de5\u4e1a\u5236\u9020\u7684\u8f7b\u578b\u673a\u5175\u3002\u8be5\u673a\u62e5\u6709\u9ad8\u7eaf\u5ea6\u5c9a\u8d28\u6846\u67b6\u4e0e\u65b0\u5f0f\u590d\u5408\u88c5\u7532\uff0c\u517c\u5177\u4f18\u79c0\u7684\u653b\u9632\u6027\u80fd\u3002\u6b64\u5916\uff0c\u7cbe\u7ec6\u8c03\u6574\u8fc7\u7684\u4f20\u611f\u8f85\u52a9\u7cfb\u7edf\u4e5f\u4f7f\u5f97\u5b83\u5728\u4e2d\u8fd1\u8ddd\u79bb\u4f5c\u6218\u4e2d\u62e5\u6709\u65e0\u4e0e\u4f26\u6bd4\u7684\u7a81\u7834\u80fd\u529b\u3002",
-      "output": "1655",
-      "Armor": "48",
-      "fire": "122",
-      "Antiriot": "770",
-      "parts": [
-        {
-          "position": "Body",
-          "aircraftWeight": "280",
-          "maxHp": "9036",
-          "Armor": "470",
-          "Hit": null,
-          "Dodge": null,
-          "Antiriot": "4472"
-        },
-        {
-          "position": "L-Arm",
-          "aircraftWeight": "85",
-          "maxHp": "4809",
-          "Armor": "313",
-          "Hit": "1736",
-          "Dodge": null,
-          "Antiriot": null
-        },
-        {
-          "position": "R-Arm",
-          "aircraftWeight": "85",
-          "maxHp": "4809",
-          "Armor": "313",
-          "Hit": "1736",
-          "Dodge": null,
-          "Antiriot": null
-        },
-        {
-          "position": "Legs",
-          "aircraftWeight": "155",
-          "maxHp": "7173",
-          "Armor": "313",
-          "Hit": null,
-          "Dodge": "5233",
-          "Antiriot": null
-        }
-      ],
-      "manjiFirepower": "1196",
-      "modules": [
-        {
-          "ID": "30498",
-          "name": "Abnomality Mod",
-          "SpecificEffects": "For each <color=#F74848>1</color> buff or debuff carried, DMG dealt increases by <color=#F74848>3%</color>, up to <color=#F74848>24%</color>.\nIf this unit carries <color=#F74848>6</color> or more total buffs and debuffs, assault weapon bullet count increases by <color=#F74848>+1</color>.",
-          "SkillIcon": "Icon_entry_10099",
-          "icon": "Icon_entry_10099",
-          "id": "3049",
-          "level": 8
-        },
-        {
-          "ID": "40014",
-          "name": "Accuracy Mod",
-          "SpecificEffects": "Hit Rate <color=#F74848>+10%</color>.",
-          "SkillIcon": "Icon_entry_40011",
-          "icon": "Icon_entry_40011",
-          "id": "4001",
-          "level": 4
-        },
-        {
-          "ID": "20584",
-          "name": "Shadow Strike Mod",
-          "SpecificEffects": "When attacking with assault weapon, DMG dealt increases by <color=#F74848>15%</color>. Critical Hit chance increases by <color=#F74848>5%</color> per <color=#F74848>1</color> bullet count, up to <color=#F74848>30%</color>.",
-          "SkillIcon": "Icon_skill_passive_1141",
-          "icon": "Icon_skill_passive_1141",
-          "id": "2058",
-          "level": 4
-        },
-        {
-          "ID": "20586",
-          "name": "Tiger Soul - Unbound",
-          "SpecificEffects": "When [Toraoh] pilots the complete [Shadowtiger], ignores unit obstruction when moving, movement is not reduced when legs are destroyed, and movement type changes to Levitating, allowing this unit to pass over low obstacle.",
-          "SkillIcon": "Icon_skill_passive_5123",
-          "icon": "Icon_skill_passive_5123",
-          "id": "20581",
-          "level": 2
-        }
-      ],
-      "transmog": {
-        "pilot": "Toraoh",
-        "items": [
-          {
-            "position": "Backpack",
-            "equipped": "Any backpack",
-            "icon": "backpacks/icons/Icon_backpack_60350401"
-          }
-        ]
-      },
-      "version": "2.6"
     },
     {
       "ID": "20550103",

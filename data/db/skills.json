@@ -1091,15 +1091,15 @@
   },
   "301350": {
     "kind": "talent",
-    "name": "Iron-blooded Commander",
-    "effect": "Can use command skill <skill mainSkill=301350>[Marshall Edict]</skill>. When initiating combat with a Sniper Rifle, triggers <color=#F74848>2</color> <buf ID=900148>[Ricochet]</buf>, dealing <color=#F74848>25%</color> original DMG each.",
+    "name": "Ironblood Marshal",
+    "effect": "Can use the code skill <skill mainSkill=301350>[Mandate]</skill>. When initiating combat with a Sniper Rifle and hitting an enemy, triggers <color=#F74848>2</color> instances of <buf ID=900148>[Bounce]</buf>, each dealing <color=#F74848>25%</color> of the first hit's DMG.",
     "icon": "Icon_skill_talent_5157",
     "buffs": "3013501/3013502/3013503/3013505"
   },
   "301351": {
     "kind": "talent",
-    "name": "Iron-blooded Commander",
-    "effect": "Can use command skill <skill mainSkill=301350>[Marshall Edict]</skill>. When initiating combat with a Sniper Rifle, triggers <color=#F74848>3</color> <buf ID=900148>[Ricochet]</buf>, dealing <color=#F74848>30%</color> original DMG each.",
+    "name": "Ironblood Marshal",
+    "effect": "Can use the code skill <skill mainSkill=301350>[Mandate]</skill>. When initiating combat with a Sniper Rifle and hitting an enemy, triggers <color=#F74848>3</color> instances of <buf ID=900148>[Bounce]</buf>, each dealing <color=#F74848>30%</color> of the first hit's DMG.",
     "icon": "Icon_skill_talent_5157",
     "buffs": "3013501/3013502/3013503/3013505/3013511"
   },
@@ -1185,8 +1185,8 @@
   },
   "301341": {
     "kind": "neural",
-    "name": "Conqueror Will 1",
-    "effect": "When initiating combat, if <buf ID=900148>[Ricochet]</buf> is triggered <color=#F74848>2</color> times or more, triggers <buf ID=900004>[Re-ATK]</buf>, allowing movement of <color=#F74848>2</color> tiles before attacking. This effect can trigger <color=#F74848>1</color> time per turn.",
+    "name": "Absolute Conqueror 1",
+    "effect": "When actively attacking, if <buf ID=900148>[Bounce]</buf> triggers <color=#F74848>2</color> or more times, triggers <buf ID=900004>[Re-ATK]</buf> after attacking. Can move <color=#F74848>2</color> tiles before attacking. Can trigger <color=#F74848>1</color> time per turn.",
     "icon": "Icon_skill_passive_5277",
     "buffs": "3013411"
   },
@@ -1205,22 +1205,22 @@
   },
   "301344": {
     "kind": "neural",
-    "name": "Conqueror Will 2",
-    "effect": "<buf ID=900148>[Ricochet]</buf> prioritizes hitting the same part as the first attack.",
+    "name": "Absolute Conqueror 2",
+    "effect": "When triggering <buf ID=900148>[Bounce]</buf>, prioritizes the same part hit by the first strike.",
     "icon": "Icon_skill_passive_5277",
     "buffs": "3013441"
   },
   "301345": {
     "kind": "neural",
-    "name": "Conqueror Will 3",
-    "effect": "When attacking with a Sniper Rifle, DMG dealt and Hit Rate are increased by <color=#F74848>10%</color>.",
+    "name": "Absolute Conqueror 3",
+    "effect": "When attacking with a Sniper Rifle, DMG and Hit Rate <color=#F74848>+10%</color>.",
     "icon": "Icon_skill_passive_5277",
     "buffs": "3013451"
   },
   "301346": {
     "kind": "neural",
-    "name": "Conqueror Will 4",
-    "effect": "While <buf ID=3013504>[Personal Aide]</buf> is present, Sniper Rifle range increases by <color=#F74848>+1</color> and <buf ID=900148>[Ricochet]</buf> count increases by <color=#F74848>+1</color>.",
+    "name": "Absolute Conqueror 4",
+    "effect": "While <buf ID=3013504>[Honor Guard]</buf> is alive, Sniper Rifle Range <color=#F74848>+1</color> and <buf ID=900148>[Bounce]</buf> Count <color=#F74848>+1</color>.",
     "icon": "Icon_skill_passive_5277",
     "buffs": "3013461"
   },
@@ -1233,37 +1233,37 @@
   },
   "301302": {
     "kind": "skill",
-    "name": "Pincer Tactics",
-    "effect": "After initiating combat, <buf ID=3013504>[Personal Aide]</buf> launches a <buf ID=900002>[Link Attack]</buf> on the same target, dealing <color=#F74848>0.3x</color>. This effect can trigger <color=#F74848>2</color> times per turn. This <buf ID=900002>[Link Attack]</buf> does not require allies to possess a specific skill and does not consume any Link times.",
+    "name": "Coordinated Tactics",
+    "effect": "After initiating combat, causes the <buf ID=3013504>[Honor Guard]</buf> to launch a <buf ID=900002>[Link Attack]</buf> against the target, dealing <color=#F74848>0.3x</color> DMG. Can trigger up to <color=#F74848>2</color> times per turn. This Link Attack does not require Link ability and does not cost Link instances.",
     "icon": "Icon_skill_passive_5142",
     "buffs": "3013021"
   },
   "301303": {
     "kind": "skill",
-    "name": "Disrupting Shot",
-    "describe": "Uses a Sniper Rifle to attack a target, dealing <color=#F74848>1.2x</color> DMG. Upon <buf ID=900148>[Ricochet]</buf> hitting an enemy, deals <color=#F74848>75%</color> Splash DMG to parts other than the part hit.",
+    "name": "Turmoil",
+    "describe": "Uses a Sniper Rifle to attack a target, dealing <color=#F74848>1.2x</color> DMG. When triggering <buf ID=900148>[Bounce]</buf>, deals Splash DMG equal to <color=#F74848>75%</color> of this damage to other parts outside the part hit.",
     "icon": "Icon_skill_main_1115",
     "ap": "3",
     "type": "EquipmentSkill"
   },
   "301304": {
     "kind": "skill",
-    "name": "Charisma",
-    "effect": "<buf ID=3013504>[Personal Aide]</buf> gains command skill <skill mainSkill=301304>[Servitude]</skill>",
+    "name": "Crosslight Command",
+    "effect": "<buf ID=3013504>[Honor Guard]</buf> gains the Code <skill mainSkill=301304>[Devotional Stance]</skill>.",
     "icon": "Icon_skill_passive_5278",
     "buffs": "3013041"
   },
   "301305": {
     "kind": "skill",
-    "name": "Wise Leader",
-    "effect": "Reduces <buf ID=3013504>[Personal Aide]</buf> chance to be critically hit by <color=#F74848>15%</color>. When traversing within <color=#F74848>3</color> adjacent tiles of <buf ID=3013504>[Personal Aide]</buf>, movement cost is reduced by <color=#F74848>50%</color>.",
+    "name": "Fated Convergence",
+    "effect": "<buf ID=3013504>[Honor Guard]</buf>Crit RES UP <color=#F74848>15%</color>. When moving within <color=#F74848>3</color> adjacent tiles of <buf ID=3013504>[Honor Guard]</buf>, Movement Cost -<color=#F74848>50%</color>.",
     "icon": "Icon_skill_passive_4105",
     "buffs": "3013051"
   },
   "301306": {
     "kind": "skill",
-    "name": "Blood Oath",
-    "describe": "Selects an empty tile within <color=#F74848>3</color> adjacent tiles, teleports <buf ID=3013504>[Personal Aide]</buf> to that tile and grants <buf ID=3013061>[Loyalty]</buf> to them. Can continue to act with remaining movement.",
+    "name": "Blood Pact",
+    "describe": "Can select any empty tile within <color=#F74848>3</color> adjacent tiles, then teleports <buf ID=3013504>[Honor Guard]</buf> to that tile, and applies <buf ID=3013061>[Loyalty]</buf>. Can then continue to act using remaining Movement.",
     "icon": "Icon_skill_order_5153",
     "ap": "2",
     "cd": "2",
@@ -1271,15 +1271,15 @@
   },
   "301307": {
     "kind": "skill",
-    "name": "Strategic General",
-    "effect": "Critical Hit chance increases by <color=#F74848>15%</color>. During <buf ID=900148>[Ricochet]</buf>, Critical Hit chance additionally increases by <color=#F74848>15%</color>.",
+    "name": "Integrity and Ingenuity",
+    "effect": "Crit Rate <color=#F74848>+15%</color>, increased by an additional <color=#F74848>15%</color> during <buf ID=900148>[Bounce]</buf>.",
     "icon": "Icon_skill_passive_4104",
     "buffs": "3013071/3013072"
   },
   "301308": {
     "kind": "skill",
-    "name": "Extermination Order",
-    "describe": "Uses a Sniper Rifle to attack a target, dealing <color=#F74848>1.4x</color> DMG. Enters <buf ID=900014>[Aiming]</buf> Mode before attacking. <buf ID=900148>[Ricochet]</buf> count increases by <color=#F74848>+2</color>. If <buf ID=3013504>[Personal Aide]</buf> is within <color=#F74848>3</color> adjacent tiles of [Audrey], this attack and <buf ID=900148>[Ricochet]</buf> ignores target's <buf ID=900160>[DMG Reduction]</buf> effect.",
+    "name": "Exterminate",
+    "describe": "Uses a Sniper Rifle to attack a target, dealing <color=#F74848>1.4x</color> DMG. Enters <buf ID=900014>[Aiming]</buf> Mode before attacking and gains <color=#F74848>+2</color> <buf ID=900148>[Bounce]</buf> Count. When an <buf ID=3013504>[Honor Guard]</buf> is within <color=#F74848>3</color> tiles of the user, this attack and <buf ID=900148>[Bounce]</buf> ignore the target's <buf ID=900160>[Regular DMG Reduction Effects]</buf>.",
     "icon": "Icon_skill_main_1168",
     "ap": "4",
     "type": "EquipmentSkill"
@@ -3840,65 +3840,65 @@
   },
   "202050": {
     "kind": "talent",
-    "name": "Saturated Fire",
-    "effect": "When both hands are equipped with Machine Gun, [Basic Attack] and <buf ID=900002>[Link Attack]</buf> are upgraded to <buf ID=900150>[Twin-Gun Basic Attack]</buf> and <buf ID=900069>[Twin-Gun Link Attack]</buf>. When using Machine Gun to performs [Basic Attack] or <buf ID=900002>[Link Attack]</buf>, for each <color=#F74848>1</color> bullet hit, gains <color=#F74848>1</color> stack of <buf ID=2020505>[Overcharged Bullet]</buf> after the action. Activating <buf ID=900153>[Weapon Skill]</buf> consumes corresponding number of stacks. Enters <buf ID=2020468>[Overheating]</buf> when reaches <color=#F74848>200</color> stacks.",
+    "name": "Saturation Fire",
+    "effect": "When equipped with two Machine Guns, [Normal Attack] and <buf ID=900002>[Link Attack]</buf> upgrade to <buf ID=900150>[Dual Gun Normal Attack]</buf> and <buf ID=900069>[Twin-Gun Link Attack]</buf>. When using a Machine Gun to initiate a [Normal Attack] and <buf ID=900002>[Link Attack]</buf>, for each for each <color=#F74848>1</color> bullet hit, gains <color=#F74848>1</color> stack of <buf ID=2020505>[Ammo Reserve]</buf> after attacking. <buf ID=900153>[Weapon Skill]</buf> consumes stacks. Upon reaching <color=#F74848>200</color> stacks, enters <buf ID=2020468>[Meltdown Point]</buf>.",
     "icon": "Icon_skill_talent_5159",
     "buffs": "2020012/2020501/2020502/2020503/2020504/2020506/2020507/2020508/2020509/2020510/2020513/2020514/2020515/2020500"
   },
   "202051": {
     "kind": "talent",
-    "name": "Saturated Fire",
-    "effect": "When both hands are equipped with Machine Gun, [Basic Attack] and <buf ID=900002>[Link Attack]</buf> are upgraded to <buf ID=900150>[Twin-Gun Basic Attack]</buf> and <buf ID=900069>[Twin-Gun Link Attack]</buf>. When using Machine Gun to performs [Basic Attack] or <buf ID=900002>[Link Attack]</buf>, for each <color=#F74848>1</color> bullet hit, gains <color=#F74848>1</color> stack of <buf ID=2020505>[Overcharged Bullet]</buf> after the action. Activating <buf ID=900153>[Weapon Skill]</buf> consumes corresponding number of stacks. Enters <buf ID=2020468>[Overheating]</buf> when reaches <color=#F74848>200</color> stacks.\nMachine Gun range increases by <color=#F74848>+1</color>. When using Machine Gun to activate <buf ID=900153>[Weapon Skill]</buf> with <color=#F74848>120</color> or more stacks of <buf ID=2020505>[Overcharged Bullet]</buf>, reduces <color=#F74848>1</color> PP from the target. This effect can trigger <color=#F74848>1</color> times per turn.",
+    "name": "Saturation Fire",
+    "effect": "When equipped with two Machine Guns, [Normal Attack] and <buf ID=900002>[Link Attack]</buf> upgrade to <buf ID=900150>[Dual Gun Normal Attack]</buf> and <buf ID=900069>[Twin-Gun Link Attack]</buf>. When using a Machine Gun to initiate a [Normal Attack] and <buf ID=900002>[Link Attack]</buf>, for each <color=#F74848>1</color> bullet hit, gains <color=#F74848>1</color> stack of <buf ID=2020505>[Ammo Reserve]</buf> after attacking. <buf ID=900153>[Weapon Skill]</buf> consumes stacks. Upon reaching <color=#F74848>200</color> stacks, enters <buf ID=2020468>[Meltdown Point]</buf>.\nMachine Gun Range <color=#F74848>+1</color>. When using a Machine Gun to activate <buf ID=900153>[Weapon Skill]</buf>, if possessing <color=#F74848>120</color> or more stacks of <buf ID=2020505>[Ammo Reserve]</buf>, reduces the target's PP by <color=#F74848>1</color> before battle, up to <color=#F74848>1</color> activation per turn.",
     "icon": "Icon_skill_talent_5159",
     "buffs": "2020012/2020501/2020502/2020503/2020504/2020506/2020507/2020508/2020509/2020510/2020513/2020514/2020515/2020500/2020511/2020520"
   },
   "202041": {
     "kind": "neural",
-    "name": "Zone Contract 1",
-    "effect": "All allies <buf ID=900002>[Link Attack]</buf> DMG increases by <color=#F74848>15%</color>, and assault and ranged weapons gains <color=#F74848>+1</color> range when performing <buf ID=900002>[Link Attack]</buf>.",
+    "name": "Zone Coordination 1",
+    "effect": "When present, all allied units' <buf ID=900002>[Link Attack]</buf> DMG <color=#F74848>+15%</color>, and the <buf ID=900002>[Link Attack]</buf> Range of Assault and Ranged Weapons <color=#F74848>+1</color>.",
     "icon": "Icon_skill_passive_5282",
     "buffs": "2020411/2020413"
   },
   "202044": {
     "kind": "neural",
-    "name": "Zone Contract 2",
-    "effect": "At the start of action, if possesses <color=#F74848>80</color> or more stacks of <buf ID=2020505>[Overcharged Bullet]</buf>, Machine Gun range increases by <color=#F74848>+1</color>, lasting till the start of next action.",
+    "name": "Zone Coordination 2",
+    "effect": "At the start of action, if possessing <color=#F74848>80</color> or more stacks of <buf ID=2020505>[Ammo Reserve]</buf>, Machine Gun Range <color=#F74848>+1</color>, lasting until the next action starts.",
     "icon": "Icon_skill_passive_5282",
     "buffs": "2020441"
   },
   "202045": {
     "kind": "neural",
-    "name": "Zone Contract 3",
-    "effect": "<buf ID=900002>[Link Attack]</buf> count of <buf ID=2000011>[CEC 1]</buf> increases by <color=#F74848>+1</color>. For each <color=#F74848>4</color> <buf ID=900002>[Link Attack]</buf> triggered, gains <color=#F74848>1</color> AP.",
+    "name": "Zone Coordination 3",
+    "effect": "<buf ID=2000011>[CEC 1]</buf> triggers per turn <color=#F74848>+1</color>. After triggering <buf ID=900002>[Link Attack]</buf> <color=#F74848>4</color> times, gains <color=#F74848>1</color> AP.",
     "icon": "Icon_skill_passive_5282",
     "buffs": "2020451/2020452/2020453"
   },
   "202046": {
     "kind": "neural",
-    "name": "Zone Contract 4",
-    "effect": "When attacking with Machine Guns, for each <color=#F74848>40</color> stacks of <buf ID=2020505>[Overcharged Bullet]</buf>, Final DMG dealt increases by <color=#F74848>10%</color>, up to <color=#F74848>30%</color>.",
+    "name": "Zone Coordination 4",
+    "effect": "When attacking with a Machine Gun, for every <color=#F74848>40</color> stacks of <buf ID=2020505>[Ammo Reserve]</buf>, Final DMG is increased by <color=#F74848>10%</color>, up to a maximum of <color=#F74848>30%</color>",
     "icon": "Icon_skill_passive_5282",
     "buffs": "2020461/2020462/2020463"
   },
   "202002": {
     "kind": "skill",
-    "name": "Twin-Gun Reflex",
-    "describe": "Uses two Machine Guns to attack a target, dealing <color=#F74848>2x0.55</color> DMG. Each <color=#F74848>1</color> bullet hit grants <color=#F74848>2</color> stacks of <buf ID=2020505>[Overcharged Bullet]</buf>. <buf ID=2020505>[Overcharged Bullet]</buf> stacks are retained after combat.",
+    "name": "Instinctive Burst",
+    "describe": "Simultaneously uses two Machine Guns to attack a target, dealing <color=#F74848>0.55x</color> DMG <color=#F74848>2</color> times. Gains <color=#F74848>2</color> stacks of <buf ID=2020505>[Ammo Reserve]</buf> for each <color=#F74848>1</color> bullet hit. <buf ID=2020505>[Ammo Reserve]</buf> is not lost after the attack.",
     "icon": "Icon_skill_main_1121",
     "ap": "2",
     "type": "EquipmentSkill"
   },
   "202003": {
     "kind": "skill",
-    "name": "Overcharged Firepower",
-    "effect": "Each stack of <buf ID=2020505>[Overcharged Bullet]</buf> increases DMG dealt by <color=#F74848>0.25%</color>, up to <color=#F74848>25%</color>. At the start of action, consumes <color=#F74848>10</color> stacks of <buf ID=2020505>[Overcharged Bullet]</buf>.",
+    "name": "Firepower Fulcrum",
+    "effect": "Each stack of <buf ID=2020505>[Ammo Reserve]</buf> increases DMG by <color=#F74848>0.25%</color>, up to a maximum of <color=#F74848>25%</color>. Loses <color=#F74848>10</color> stacks of <buf ID=2020505>[Ammo Reserve]</buf> at start of action.",
     "icon": "Icon_skill_passive_1135",
     "buffs": "2020031/2020032"
   },
   "202004": {
     "kind": "skill",
-    "name": "Sudden Strike",
-    "describe": "Instantly gains <color=#F74848>20</color> stacks of <buf ID=2020505>[Overcharged Bullet]</buf>, also locks the number <buf ID=2020505>[Overcharged Bullet]</buf> stacks, cannot gains or consumes stacks. <buf ID=900002>[Link Attack]</buf> count increases by <color=#F74848>+8</color>. This effect lasts till the start of next turn. Can continue action with full movement.",
+    "name": "Surprise!",
+    "describe": "Immediately gains <color=#F74848>20</color> stacks of <buf ID=2020505>[Ammo Reserve]</buf>, then locks the current stack count of <buf ID=2020505>[Ammo Reserve]</buf>, preventing it from being affected by any increase or decrease effects. <buf ID=900002>[Link Attack]</buf> activation count <color=#F74848>+8</color>. Lasts until the start of the next action. Can continue action with full Movement.",
     "icon": "Icon_skill_order_5137",
     "ap": "0",
     "cd": "3",
@@ -3906,30 +3906,30 @@
   },
   "202005": {
     "kind": "skill",
-    "name": "Fighting Spirit",
-    "effect": "When actively attacking, if possesses <color=#F74848>80</color> or more stacks of <buf ID=2020505>[Overcharged Bullet]</buf>, randomly gains <color=#F74848>1</color> of <buf ID=7100404>[Crit Rate UP II]</buf>, <buf ID=7100104>[Hit Rate UP II]</buf> or <buf ID=7100503>[Crit DMG UP II]</buf> before combat, lasting for <color=#F74848>2</color> turns.",
+    "name": "Fighting Heart",
+    "effect": "When actively attacking, if possessing <color=#F74848>80</color> or more stacks of <buf ID=2020505>[Ammo Reserve]</buf>, gains <color=#F74848>1</color> random effect from <buf ID=7100404>[Crit Rate UP II]</buf>, <buf ID=7100104>[Hit Rate UP II]</buf>, or <buf ID=7100503>[Crit DMG UP II]</buf> before combat. Lasts for <color=#F74848>2</color> turns.",
     "icon": "Icon_skill_passive_4132",
     "buffs": "2020051"
   },
   "202006": {
     "kind": "skill",
-    "name": "Intercepting Strike",
-    "describe": "Jumps and attacks <color=#F74848>1</color> target within <color=#F74848>2</color> adjacent tiles with two Machine Guns, dealing <color=#F74848>2x0.7</color> DMG. Then lands on an empty tile <color=#F74848>2</color> away on the opposite side of target. The target cannot launch [Retaliation] or <buf ID=900061>[Link Retaliation]</buf>. If possesses <color=#F74848>80</color> or more stacks of <buf ID=2020505>[Overcharged Bullet]</buf>, this attack's Critical Hit chance and Critical Hit DMG are increased by <color=#F74848>20%</color>.",
+    "name": "Deep Breakthrough",
+    "describe": "Can select <color=#F74848>1</color> target within range. Positions within <color=#F74848>2</color> tiles around the target can be occupied. Simultaneously uses two Machine Guns to attack a single target, dealing <color=#F74848>0.7x</color> DMG <color=#F74848>2</color> times. Then, occupies an empty tile within <color=#F74848>2</color> tiles around the target. The target of this attack and its allies cannot perform retaliation or <buf ID=900061>[Link Retaliation]</buf>. When possessing <color=#F74848>80</color> or more stacks of <buf ID=2020505>[Ammo Reserve]</buf>, Crit Rate and Crit DMG are increased by <color=#F74848>20%</color>.",
     "icon": "Icon_skill_main_1170",
     "ap": "4",
     "type": "EquipmentSkill"
   },
   "202007": {
     "kind": "skill",
-    "name": "Determination",
-    "effect": "When activating <buf ID=900153>[Weapon Skill]</buf> with Machine Gun, if possesses <color=#F74848>120</color> or more stacks of <buf ID=2020505>[Overcharged Bullet]</buf>, consumes <color=#F74848>1</color> PP and recovers <color=#F74848>3</color> AP after combat. This effect can trigger <color=#F74848>1</color> time per turn. Gains <color=#F74848>2</color> PP at the start of battle.",
+    "name": "Determined Mind",
+    "effect": "When using a <buf ID=900153>[Weapon Skill]</buf> with a Machine Gun, if there are <color=#F74848>120</color> or more stacks of <buf ID=2020505>[Ammo Reserve]</buf>, consumes <color=#F74848>1</color> PP and restores <color=#F74848>3</color> AP after combat. Can trigger up to <color=#F74848>1</color> time per turn. Allows a maximum of <color=#F74848>2</color> PP per sortie.",
     "icon": "Icon_skill_pp_1103",
     "buffs": "2020071"
   },
   "202008": {
     "kind": "skill",
-    "name": "Vanguard Signal",
-    "describe": "Uses two Machine Guns to attack a target, dealing <color=#F74848>2x0.7</color> DMG and forces all allies within range to launch <buf ID=900002>[Link Attack]</buf> against the target. This <buf ID=900002>[Link Attack]</buf> does not require allies to possess a specific skill and does not consume any Link times. If possesses <color=#F74848>80</color> or more stacks of <buf ID=2020505>[Overcharged Bullet]</buf>, gains <buf ID=2020082>[Focus Fire]</buf> after combat, lasting till the start of next action.",
+    "name": "Charge Signal",
+    "describe": "Simultaneously uses two Machine Guns to attack a target, dealing <color=#F74848>0.7x</color> DMG <color=#F74848>2</color> times. Enables allies to launch <buf ID=900002>[Link Attacks]</buf> against this target. These [Link Attacks] do not require allies to possess a specific skill and do not consume any Link chances. If possessing <color=#F74848>80</color> or more stacks of <buf ID=2020505>[Ammo Reserve]</buf>, applies <buf ID=2020082>[Focused Breakthrough]</buf> to self after combat, which is removed at the start of the next action.",
     "icon": "Icon_skill_main_1169",
     "ap": "4",
     "type": "EquipmentSkill"
@@ -4371,86 +4371,86 @@
   },
   "500950": {
     "kind": "talent",
-    "name": "Good Medicine Tastes Bitter",
-    "effect": "Can equip Manipulator in backpack slot, Manipulator weight reduces by <color=#F74848>-300</color>. When using Knuckle or Pilebunker to attack an enemy while carrying a Manipulator, deals <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>0.3x</color> Manipulator Repair AMT to the enemy part with lowest HP.",
+    "name": "Bitter Cure",
+    "effect": "Can additionally equip a Manipulator, reducing Manipulator Weight by <color=#F74848>300</color>. When actively attacking with a Pile Bunker or Knuckles, if possessing a Manipulator, deals <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>0.3x</color> Manipulator Repair AMT to the part with the lowest HP percentage of the target hit.",
     "icon": "Icon_skill_talent_3107",
     "buffs": "5009501/5009504"
   },
   "500951": {
     "kind": "talent",
-    "name": "Good Medicine Tastes Bitter",
-    "effect": "Can equip Manipulator in backpack slot, Manipulator weight reduces by <color=#F74848>-300</color>. When using Knuckle or Pilebunker to attack an enemy while carrying a Manipulator, deals <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>0.35x</color> Manipulator Repair AMT to the enemy part with lowest HP.\n<buf ID=5009418>[Resonance Pulse]</buf> DMG multiplier increases to <color=#F74848>0.35x</color>. Single target repair skills range <color=#F74848>+1</color>.",
+    "name": "Bitter Cure",
+    "effect": "Can additionally equip a Manipulator, reducing Manipulator Weight by <color=#F74848>300</color>. When actively attacking with a Pile Bunker or Knuckles, if possessing a Manipulator, deals <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>0.35x</color> Manipulator Repair AMT to the part with the lowest HP percentage of the target hit.\nDamage effect triggered by <buf ID=5009418>[Resonant Pulse]</buf> is increased to <color=#F74848>0.35x</color>. Range of single-target repair skills <color=#F74848>+1</color>.",
     "icon": "Icon_skill_talent_3107",
     "buffs": "5009501/5009511/5009513/5009504"
   },
   "500931": {
     "kind": "neural",
-    "name": "Emergency Repair 1",
-    "effect": "At the end of the action, randomly select a single adjacent (<color=#F74848>1</color> tile) ally to perform <buf ID=900018>[Passive Repair]</buf>. The repair amount is <color=#F74848>0.6x</color> the Manipulator's Repair AMT and cannot repair damaged parts.",
+    "name": "Salvage Repair 1",
+    "effect": "At end of action, performs <buf ID=900018>[Passive Repair]</buf> on a random ally within <color=#F74848>1</color> adjacent tile. Repair amount is equal to <color=#F74848>0.6x</color> Manipulator Repair AMT. Cannot repair destroyed parts.",
     "icon": "Icon_skill_passive_3002",
     "buffs": "5009311/5009312"
   },
   "500934": {
     "kind": "neural",
-    "name": "Emergency Repair 2",
-    "effect": "<buf ID=5000311>[Emergency Repair 1]</buf> selects targets within the adjacent (<color=#F74848>2</color> tiles) area.",
+    "name": "Salvage Repair 2",
+    "effect": "<buf ID=5000311>[Salvage Repair 1]</buf> selects targets within <color=#F74848>2</color> adjacent tiles.",
     "icon": "Icon_skill_passive_3002",
     "buffs": "5009341/5009342"
   },
   "500935": {
     "kind": "neural",
-    "name": "Emergency Repair 3",
-    "effect": "<buf ID=5000311>[Emergency Repair 1]</buf>'s Repair AMT is now <color=#F74848>1x</color> that of the Manipulator.",
+    "name": "Salvage Repair 3",
+    "effect": "<buf ID=5000311>[Salvage Repair 1]</buf>'s Repair AMT is now <color=#F74848>1x</color> Manipulator Repair AMT.",
     "icon": "Icon_skill_passive_3002",
     "buffs": "5009351/5009352"
   },
   "500936": {
     "kind": "neural",
-    "name": "Emergency Repair 4",
-    "effect": "The number of targets that <buf ID=5000311>[Emergency Repair 1]</buf> can repair increases by <color=#F74848>1</color>.",
+    "name": "Salvage Repair 4",
+    "effect": "<buf ID=5000311>[Salvage Repair 1]</buf> repair targets <color=#F74848>+1</color>.",
     "icon": "Icon_skill_passive_3002",
     "buffs": "5009361/5009362"
   },
   "500941": {
     "kind": "neural",
-    "name": "False Doctor 1",
-    "effect": "When <buf ID=900017>[Fixed DMG]</buf> is triggered by Manipulator, applies <buf ID=5009418>[Resonance Pulse]</buf> to the target.",
+    "name": "Deceiver 1",
+    "effect": "When dealing <buf ID=900017>[Fixed DMG]</buf> effect through Manipulator, additionally applies <buf ID=5009418>[Resonant Pulse]</buf> to the target.",
     "icon": "Icon_skill_passive_5276",
     "buffs": "5009411"
   },
   "500944": {
     "kind": "neural",
-    "name": "False Doctor 2",
-    "effect": "Repair skills can target enemies, dealing <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>50%</color> Repair AMT.",
+    "name": "Deceiver 2",
+    "effect": "Repair skills can be used on enemy units. When targeting enemy units, deals <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>50%</color> of the original skill's Repair AMT.",
     "icon": "Icon_skill_passive_5276",
     "buffs": "5009441/5009442"
   },
   "500945": {
     "kind": "neural",
-    "name": "False Doctor 3",
-    "effect": "When actively attacking, for each <color=#F74848>1%</color> bonus Repair AMT, increases DMG dealt by <color=#F74848>1%</color>, up to <color=#F74848>40%</color>. When actively using repair skills, for each <color=#F74848>2%</color> bonus DMG, increases Repair AMT by <color=#F74848>1%</color>, up to <color=#F74848>20%</color>.",
+    "name": "Deceiver 3",
+    "effect": "When actively attacking, increases damage based on Repair AMT effect: Every <color=#F74848>1%</color> Repair AMT UP grants <color=#F74848>1%</color> DMG UP, up to <color=#F74848>40%</color>. When actively repairing, increases Repair AMT based on DMG UP effect: Every <color=#F74848>2%</color> DMG UP grants <color=#F74848>1%</color> Repair AMT UP, up to <color=#F74848>20%</color>.",
     "icon": "Icon_skill_passive_5276",
     "buffs": "5009451/5009452"
   },
   "500946": {
     "kind": "neural",
-    "name": "False Doctor 4",
-    "effect": "After actively attacking, triggers <buf ID=900004>[Re-ATK]</buf>, can move <color=#F74848>3</color> more tiles before action, and can only use repair skills with this action. After actively repairing, triggers <buf ID=900004>[Re-ATK]</buf>, can move <color=#F74848>3</color> more tiles before action, and can only use attack skills with this action. This <buf ID=900004>[Re-ATK]</buf> effect can trigger <color=#F74848>1</color> time per turn.",
+    "name": "Deceiver 4",
+    "effect": "After performing an active attack, can trigger <buf ID=900004>[Re-ATK]</buf>. Can move <color=#F74848>3</color> tiles before attacking. The next action can only use repair skills. After actively repairing, can trigger <buf ID=900004>[Re-ATK]</buf>. Moves <color=#F74848>3</color> tiles before attacking. The next action can only use attack skills. The <buf ID=900004>[Re-ATK]</buf> effect of this skill can trigger only <color=#F74848>1</color> time per turn.",
     "icon": "Icon_skill_passive_5276",
     "buffs": "5009461"
   },
   "500903": {
     "kind": "skill",
-    "name": "Targeted Service",
-    "describe": "Restores all part HP of a single target equals to <color=#F74848>2.0x</color> Manipulator Repair AMT. Can restore <color=#F74848>1</color> destroyed part.",
+    "name": "Solo Service",
+    "describe": "Restores HP equal to <color=#F74848>2.0x</color> Manipulator Repair AMT to all parts of a single ST. Can repair <color=#F74848>1</color> destroyed part.",
     "icon": "Icon_skill_order_3104",
     "ap": "2",
     "type": "Order"
   },
   "500904": {
     "kind": "skill",
-    "name": "Double-Sided Restoration",
-    "describe": "Restores all part HP of a single target equals to <color=#F74848>2.3</color> Manipulator Repair AMT. Can restore <color=#F74848>1</color>destroyed part and deals <buf ID=900017>[Fixed DMG]</buf> to all enemies within <color=#F74848>2</color> adjacent tiles of the target equal to <color=#F74848>0.3x</color> Manipulator Repair AMT.",
+    "name": "Bi-Directional Fix",
+    "describe": "Restores HP equal to <color=#F74848>2.3x</color> Manipulator Repair AMT to all parts of a single ST. Can repair <color=#F74848>1</color> destroyed part. Deals <buf ID=900017>Fixed DMG</buf> equal to <color=#F74848>0.3x</color> Manipulator Repair AMT to all enemy STs within a <color=#F74848>2</color>-tile range of the target.",
     "icon": "Icon_skill_order_3117",
     "ap": "3",
     "cd": "1",
@@ -4458,29 +4458,29 @@
   },
   "500905": {
     "kind": "skill",
-    "name": "Emergency Dose",
-    "effect": "When using Manipulator, if the target is an ally with <color=#F74848>60%</color> or less HP, increases Repair AMT by <color=#F74848>15%</color>, if the target is an enemy with <color=#F74848>60%</color> or less HP, increases <buf ID=900017>[Fixed DMG]</buf> dealt by <color=#F74848>10%</color>.",
+    "name": "Critical Dose",
+    "effect": "When Repair or the <buf ID=900017>[Fixed DMG]</buf> effect is triggered through the Manipulator, if the target is an ally with HP percentage below <color=#F74848>60%</color>, Repair Effect is increased by <color=#F74848>15%</color>. If the target is an enemy with HP percentage below <color=#F74848>60%</color>, the <buf ID=900017>[Fixed DMG]</buf> effect is increased by <color=#F74848>10%</color>.",
     "icon": "Icon_skill_passive_5275",
     "buffs": "5009051/5009052"
   },
   "500906": {
     "kind": "skill",
-    "name": "Readiness",
-    "effect": "Each turn, the AP Cost of the 1st skill decreases by <color=#F74848>1</color>, with a minimum cost of <color=#F74848>1</color> AP.",
+    "name": "Prepared",
+    "effect": "Each turn, the AP cost of the first skill used is reduced by <color=#F74848>1</color>, with a minimum cost of <color=#F74848>1</color> AP.",
     "icon": "Icon_skill_passive_5120",
     "buffs": "5009061"
   },
   "500907": {
     "kind": "skill",
-    "name": "Poison Cast",
-    "effect": "When talent <buf ID=5009501>[Good Medicine Tastes Bitter]</buf> or <buf ID=5009410>[Resonance Pulse]</buf> triggers, applies <color=#F74848>1</color> random debuff to the target, lasting for <color=#F74848>2</color> turns.",
+    "name": "Toxic Throw",
+    "effect": "When triggering the effect of <buf ID=5009501>[Bitter Cure]</buf> or <buf ID=5009410>[Resonant Pulse]</buf>, inflicts <color=#F74848>1</color> random debuff on the target, lasting for <color=#F74848>2</color> turns.",
     "icon": "Icon_skill_passive_5170",
     "buffs": "5009071"
   },
   "500908": {
     "kind": "skill",
     "name": "Ghost Patrol",
-    "describe": "Uses a Knuckle or a Pilebunker to attack in a designated direction, dealing <color=#F74848>1.35x</color> DMG to the target hit. This skill prioritizes the part with highest HP. If there are adjacent enemies in that direction, can continue to attack adjacent units (attacking up to <color=#F74848>4</color> enemy units), then stops on the opposite side of the farthest target. The talent <buf ID=900017>[Fixed DMG]</buf> triggered by this attack is increased by <color=#F74848>50%</color>.",
+    "describe": "Uses a Pile Bunker or Knuckles to attack in a specified direction, dealing <color=#F74848>1.35x</color> AoE DMG to the target. Prioritizes attacking the highest-HP part. If there are adjacent enemy units in the same direction, continues attacking adjacent enemy units, targeting up to <color=#F74848>4</color> enemy units. Stops on the opposite side of the farthest target. Increases the <buf ID=900017>[Fixed DMG]</buf> effect triggered by this attack talent by <color=#F74848>50%</color>.",
     "icon": "Icon_skill_order_1144",
     "ap": "4",
     "type": "SpecialAssault"
@@ -6476,92 +6476,92 @@
   "201950": {
     "kind": "talent",
     "name": "Demon Prince",
-    "effect": "While this unit carries <color=#F74848>3</color> or less dispellable debuffs, immunes to all those debuffs effect. For each <color=#F74848>1</color> debuff received, gains <color=#F74848>1</color> stack of <buf ID=2019506>[Tiger Might]</buf>, up to <color=#F74848>5</color> stacks, lasting for <color=#F74848>2</color> turns.",
+    "effect": "If this unit is afflicted with <color=#F74848>3</color> or fewer dispellable debuffs, dispellable debuff effects become ineffective. Gains <color=#F74848>1</color> stack of <buf ID=2019506>[Tiger's Might]</buf> for each debuff. Stacks up to <color=#F74848>5</color> times. Lasts for <color=#F74848>2</color> turns.",
     "icon": "Icon_skill_talent_9501",
     "buffs": "2019501/2019502/2019503/2019504"
   },
   "201951": {
     "kind": "talent",
     "name": "Demon Prince",
-    "effect": "While this unit carries <color=#F74848>3</color> or less dispellable debuffs, immunes to all those debuffs effect. For each <color=#F74848>1</color> debuff received, gains <color=#F74848>1</color> stack of <buf ID=2019506>[Tiger Might]</buf>, up to <color=#F74848>5</color> stacks, lasting for <color=#F74848>2</color> turns.\nWhen actively attacking, if there are <color=#F74848>6</color> or more critical hits scored, gains <color=#F74848>1</color>AP. This effect can trigger <color=#F74848>2</color> times per turn.",
+    "effect": "If this unit is afflicted with <color=#F74848>3</color> or fewer dispellable debuffs, dispellable debuff effects become ineffective. Gains <color=#F74848>1</color> stack of <buf ID=2019506>[Tiger's Might]</buf> for each debuff. Stacks up to <color=#F74848>5</color> times. Lasts for <color=#F74848>2</color> turns.\nWhen actively attacking and landing <color=#F74848>6</color> or more critical hits, regens <color=#F74848>1</color> AP after combat. Can trigger up to <color=#F74848>2</color> times per turn.",
     "icon": "Icon_skill_talent_9501",
     "buffs": "2019501/2019502/2019503/2019504/2019511/2019514"
   },
   "201931": {
     "kind": "neural",
-    "name": "Youthful Spirit 1",
-    "effect": "Talent debuff ineffectiveness threshold increases to <color=#F74848>5</color>.",
+    "name": "Youthful Pride 1",
+    "effect": "Talent's ability to dispel invalid debuff effects is increased to conditions of less than or equal to <color=#F74848>5</color>.",
     "icon": "Icon_skill_passive_5273",
     "buffs": "2019311"
   },
   "201934": {
     "kind": "neural",
-    "name": "Youthful Spirit 2",
-    "effect": "At the end of action, for each <color=#F74848>1</color> debuff carried, restores <color=#F74848>3%</color> of max HP to all undestroyed parts, up to <color=#F74848>15%</color>.",
+    "name": "Youthful Pride 2",
+    "effect": "At end of action, for each <color=#F74848>1</color> debuff, restores <color=#F74848>3%</color> HP to undestroyed parts, up to <color=#F74848>15%</color>.",
     "icon": "Icon_skill_passive_5273",
     "buffs": "2019341"
   },
   "201935": {
     "kind": "neural",
-    "name": "Youthful Spirit 3",
-    "effect": "For each <color=#F74848>1</color> debuff carried, increases DMG dealt by <color=#F74848>8%</color>, up to <color=#F74848>40%</color>.",
+    "name": "Youthful Pride 3",
+    "effect": "For every <color=#F74848>1</color> debuff, DMG <color=#F74848>+8%</color>, up to <color=#F74848>40%</color>.",
     "icon": "Icon_skill_passive_5273",
     "buffs": "2019351"
   },
   "201936": {
     "kind": "neural",
-    "name": "Youthful Spirit 4",
-    "effect": "When launching AoE attack with Shotguns, if this unit is carrying <color=#F74848>3</color> or more debuffs, the skill effective range increases by <color=#F74848>+1</color>.",
+    "name": "Youthful Pride 4",
+    "effect": "When initiating a ranged attack with a Shotgun, if possessing <color=#F74848>3</color> or more debuffs before the attack, attack range is increased by <color=#F74848>1</color>.",
     "icon": "Icon_skill_passive_5273",
     "buffs": "2019361"
   },
   "201941": {
     "kind": "neural",
-    "name": "Tiger Heart 1",
-    "effect": "When actively attacking, if carrying <color=#F74848>5</color> or less debuffs, immediately gains <color=#F74848>1</color> debuff, lasting for <color=#F74848>2</color> turns.",
+    "name": "Brave Tiger Heart 1",
+    "effect": "When actively attacking, if the dispellable debuffs are less than <color=#F74848>5</color>, immediately gains <color=#F74848>1</color> random debuff. Lasts for <color=#F74848>2</color> turns.",
     "icon": "Icon_skill_passive_5274",
     "buffs": "2019411"
   },
   "201944": {
     "kind": "neural",
-    "name": "Tiger Heart 2",
-    "effect": "After actively attacking, if carrying <color=#F74848>10</color> or more buff or debuff, triggers <buf ID=900005>[Re-Act]</buf>. After [Tiger Heart 2] <buf ID=900005>[Re-Act]</buf> effect triggered, dispels <color=#F74848>5</color> dispellable debuffs from this unit and gains <buf ID=2019443>[Tiger King Resilience]</buf> This effect can trigger at maximum <color=#F74848>1</color> time per turn.",
+    "name": "Brave Tiger Heart 2",
+    "effect": "After actively attacking, if the total number of buffs and debuffs on self is greater than or equal to <color=#F74848>10</color>, can trigger <buf ID=900005>[Re-Act]</buf>. Can only trigger <color=#F74848>1</color> time per turn. After triggering the <buf ID=900005>[Re-Act]</buf> effect of [Brave Tiger Heart 2], removes <color=#F74848>5</color> dispellable debuffs from self and grants <buf ID=2019443>[Toraoh's Grit]</buf>. Can only trigger <color=#F74848>1</color> time per turn.",
     "icon": "Icon_skill_passive_5274",
     "buffs": "2019441"
   },
   "201945": {
     "kind": "neural",
-    "name": "Tiger Heart 3",
-    "effect": "Hit Rate and Critical Hit chance increase by <color=#F74848>12%</color>. When carrying <color=#F74848>5</color> or more stacks of <buf ID=2019506>[Tiger Might]</buf>, Shotgun range increases by <color=#F74848>+1</color>.",
+    "name": "Brave Tiger Heart 3",
+    "effect": "Hit Rate and Crit Rate <color=#F74848>+12%</color>. When possessing <color=#F74848>5</color> stacks of <buf ID=2019506>[Tiger's Might]</buf>, Shotgun Range <color=#F74848>+1</color>.",
     "icon": "Icon_skill_passive_5274",
     "buffs": "2019451/2019452"
   },
   "201946": {
     "kind": "neural",
-    "name": "Tiger Heart 4",
-    "effect": "For each <color=#F74848>1</color> stack <buf ID=2019506>[Tiger Might]</buf> carried, increases Final DMG by <color=#F74848>4%</color>.",
+    "name": "Brave Tiger Heart 4",
+    "effect": "For each <color=#F74848>1</color> stack of <buf ID=2019506>[Tiger's Might]</buf>, Final DMG <color=#F74848>+4%</color>.",
     "icon": "Icon_skill_passive_5274",
     "buffs": "2019461"
   },
   "201902": {
     "kind": "skill",
-    "name": "Combat Instinct",
-    "effect": "When actively attacking, increases DMG dealt to parts at <color=#F74848>50%</color> max HP or below by <color=#F74848>20%</color>.",
+    "name": "Battle Instinct",
+    "effect": "When actively attacking, deals an additional <color=#F74848>20%</color> DMG to parts with HP below <color=#F74848>50%</color>.",
     "icon": "Icon_skill_passive_9501",
     "buffs": "7000481"
   },
   "201903": {
     "kind": "skill",
-    "name": "Tiger Roar",
-    "describe": "Uses two Shotguns to attack all enemies within a <range type=1>3x2 square</range> area in front, dealing <color=#F74848>2x0.35</color> AoE DMG. Before attacking, gains <color=#F74848>2</color> random debuffs, lasting for <color=#F74848>2</color> turns.",
+    "name": "Tiger Barrage",
+    "describe": "Simultaneously uses two Shotguns to attack all targets within a <range type=1>3x2-tile area ahead</range>, dealing <color=#F74848>0.35x</color> AoE DMG <color=#F74848>2</color> times. Gains <color=#F74848>2</color> random debuffs before attacking, lasting for <color=#F74848>2</color> turns.",
     "icon": "Icon_skill_order_9501",
     "ap": "3",
     "type": "SpecialAssault"
   },
   "201904": {
     "kind": "skill",
-    "name": "I Am The Strongest!",
-    "describe": "Gains <color=#F74848>3</color> random debuffs, lasting <color=#F74848>2</color> for 2 turns, as well as <color=#F74848>2</color> AP. Can continue to act with full movement.",
+    "name": "I Am the Strongest!",
+    "describe": "Immediately gains <color=#F74848>3</color> debuffs, lasting for <color=#F74848>2</color> turns, and regens <color=#F74848>2</color> AP. Can continue action with full Movement.",
     "icon": "Icon_skill_order_9502",
     "ap": "0",
     "cd": "3",
@@ -6569,16 +6569,16 @@
   },
   "201905": {
     "kind": "skill",
-    "name": "Indomitable Resolve",
-    "effect": "When any part is destroyed, consumes <color=#F74848>1</color> PP after combat to restore the part to full HP. Gains <color=#F74848>2</color> PP at the start of battle.",
+    "name": "Unbroken Will",
+    "effect": "When any part is destroyed, consumes <color=#F74848>1</color> PP after combat to rewind that part to its Max HP. Can have up to <color=#F74848>2</color> PP per sortie.",
     "icon": "Icon_skill_passive_9502",
     "resource": "PP",
     "buffs": "2019051/2019052/2019053/2019054/2019055/2019057/2019058"
   },
   "201906": {
     "kind": "skill",
-    "name": "Shadow Tiger Ultimate - Evil Tiger Beam",
-    "describe": "Uses two Shotguns to attack all enemies within a <range type=1>3x3 square</range> area in front, dealing <color=#F74848>2x0.5</color> AoE DMG. If a target is destroyed, retains the excess ammo from overdamage, up to <color=#F74848>30</color> ammo. After combat, performs <color=#F74848>1</color> <buf ID=900031>[Extra Strike]</buf> on the highest HP target within range, dealing <color=#F74848>0.25x</color> DMG. Each retained ammo increases <buf ID=900031>[Extra Strike]</buf> bullet count by <color=#F74848>+1</color>. Before attacking, gains <color=#F74848>2</color> random debuffs, lasting for <color=#F74848>2</color> turns. This skill can only be used <color=#F74848>1</color> time per turn.",
+    "name": "Shadow Tiger Killer Attack - Tiger Beam Attack",
+    "describe": "Simultaneously uses two Shotguns to attack all targets within a <range type=1>3x3-tile area ahead</range>, dealing <color=#F74848>0.5x</color> AoE DMG <color=#F74848>2</color> times. Retains up to <color=#F74848>30</color> excess Bullets after destroying a target. After battle, launches <color=#F74848>1</color> <buf ID=900031>[Extra Strike]</buf> against the highest-HP target within attack range, dealing <color=#F74848>0.25x</color> DMG. Each retained Bullet increases the Bullet count of this <buf ID=900031>[Extra Strike]</buf> by <color=#F74848>1</color>. Before attacking, applies <color=#F74848>2</color> random debuffs to self, lasting for <color=#F74848>2</color> turns. Can be used up to <color=#F74848>1</color> time per turn.",
     "icon": "Icon_skill_order_9503",
     "ap": "4",
     "cd": "0",
@@ -6586,15 +6586,15 @@
   },
   "201907": {
     "kind": "skill",
-    "name": "Competitive Will",
-    "effect": "When actively attacking, ignores <color=#F74848>30%</color> target's armor. When performing AoE skills, additionally ignores <color=#F74848>15%</color> target's Dodge Rate.",
+    "name": "Competitive Spirit",
+    "effect": "When initiating combat, ignores <color=#F74848>30%</color> of the target's Armor. When actively using range skills to attack, ignores <color=#F74848>15%</color> of the target's Dodge.",
     "icon": "Icon_skill_passive_9503",
     "buffs": "2019071"
   },
   "201908": {
     "kind": "skill",
-    "name": "Shadow Tiger Ultimate - Evil Tiger Beam MAX",
-    "describe": "Uses two Shotguns to attack a target, dealing <color=#F74848>2x0.75</color> DMG. Critical Hit chance increases by <color=#F74848>20%</color> for this attack. Can retain ammo per critical hit, up to <color=#F74848>15</color> ammo. After combat, performs <buf ID=900031>[Extra Strike]</buf> on all enemies within <color=#F74848>2</color> adjacent tiles, dealing <color=#F74848>2x0.15</color> AoE DMG. Each retained ammo increases this <buf ID=900031>[Extra Strike]</buf> multiplier by <color=#F74848>+0.02</color>. Before attacking, gains <color=#F74848>2</color> random debuffs, lasting for <color=#F74848>2</color> turns.",
+    "name": "Shadow Tiger Killer Attack - Tiger Beam Attack Max",
+    "describe": "Simultaneously uses two Shotguns to attack a single target, dealing <color=#F74848>0.75x</color> DMG <color=#F74848>2</color> times. This attack has <color=#F74848>20%</color> increased Crit Rate. Retains Bullets equal to the number of critical hits landed during this attack, up to <color=#F74848>15</color> Bullets. After combat, uses two Shotguns to launch an <buf ID=900031>[Extra Strike]</buf> on all enemies within a <color=#F74848>2</color>-tile radius around the target, dealing <color=#F74848>0.15x</color> DMG <color=#F74848>2</color> times. Each retained Bullet increases the DMG multiplier of this <buf ID=900031>[Extra Strike]</buf> by <color=#F74848>+0.02</color>. Before attacking, applies <color=#F74848>2</color> random debuffs to self, lasting for <color=#F74848>2</color> turns.",
     "icon": "Icon_skill_main_9502",
     "ap": "5",
     "type": "EquipmentSkill"
@@ -6776,91 +6776,91 @@
   },
   "101850": {
     "kind": "talent",
-    "name": "World Savior",
-    "effect": "For each <color=#F74848>1</color> ally within <color=#F74848>3</color> adjacent tiles, DMG dealt increases by <color=#F74848>5%</color> and DMG taken reduces by <color=#F74848>5%</color>, up to <color=#F74848>20%</color>. If an enemy boss is present, pilot's suitability increases by <color=#F74848>8%</color>.",
+    "name": "Savior",
+    "effect": "For each other ally within <color=#F74848>3</color> adjacent tiles, DMG <color=#F74848>+5%</color> and DMG Taken <color=#F74848>-5%</color>, down to <color=#F74848>-20%</color>. When an enemy boss is present on the battlefield, pilot Suitability <color=#F74848>+8%</color>.",
     "icon": "Icon_skill_talent_9601",
     "buffs": "1018501/1018502/1018503/1018504"
   },
   "101851": {
     "kind": "talent",
-    "name": "World Savior",
-    "effect": "For each <color=#F74848>1</color> ally within <color=#F74848>3</color> adjacent tiles, DMG dealt increases by <color=#F74848>5%</color> and DMG taken reduces by <color=#F74848>5%</color>, up to <color=#F74848>20%</color>. If an enemy boss is present, pilot's suitability increases by <color=#F74848>8%</color>.\nWhen actively attacking, own Firepower increases by <color=#F74848>2%</color> of current HP.",
+    "name": "Savior",
+    "effect": "For each other ally within <color=#F74848>3</color> adjacent tiles, DMG <color=#F74848>+5%</color> and DMG Taken <color=#F74848>-5%</color>, down to <color=#F74848>-20%</color>. When an enemy boss is present on the battlefield, pilot Suitability <color=#F74848>+8%</color>.\nWhen attacking, increases FP by <color=#F74848>2%</color> of current HP.",
     "icon": "Icon_skill_talent_9601",
     "buffs": "1018501/1018502/1018503/1018504/1018511"
   },
   "101831": {
     "kind": "neural",
-    "name": "Warrior 1",
-    "effect": "When actively attacking and breaking a part, reduces <color=#F74848>1</color> PP from the target. After successful reduction, recovers <color=#F74848>1</color> AP. This effect can trigger <color=#F74848>3</color> times per turn.",
+    "name": "Hero 1",
+    "effect": "When actively attacking and destroying a part, immediately deducts <color=#F74848>1</color> PP from the target. If successfully deducted, restores <color=#F74848>1</color> AP. Can only trigger <color=#F74848>3</color> times per turn.",
     "icon": "Icon_skill_passive_5272",
     "buffs": "1018311"
   },
   "101834": {
     "kind": "neural",
-    "name": "Warrior 2",
-    "effect": "When attacking non-boss enemies, Hit Rate increases by <color=#F74848>10%</color> and DMG dealt increases by <color=#F74848>15%</color>.",
+    "name": "Hero 2",
+    "effect": "When attacking non-boss targets, Hit Rate <color=#F74848>+10%</color>, DMG <color=#F74848>+15%</color>.",
     "icon": "Icon_skill_passive_5272",
     "buffs": "1018341"
   },
   "101835": {
     "kind": "neural",
-    "name": "Warrior 3",
-    "effect": "Shield HP increases by <color=#F74848>100%</color> and Shield DMG taken reduces by <color=#F74848>10%</color>.",
+    "name": "Hero 3",
+    "effect": "Shield HP <color=#F74848>+100%</color>. DMG Reduction Rate <color=#F74848>+10%</color>.",
     "icon": "Icon_skill_passive_5272"
   },
   "101836": {
     "kind": "neural",
-    "name": "Warrior 4",
-    "effect": "When actively attacking, if the target is destroyed, all AP consumed by the skill are recovered, up to a maximum of <color=#F74848>3</color> AP. This effect can trigger <color=#F74848>1</color> time per turn.",
+    "name": "Hero 4",
+    "effect": "When actively attacking, if the target is destroyed, all AP consumed by the skill used is returned after combat, up to <color=#F74848>3</color>. Can only trigger <color=#F74848>1</color> time per turn.",
     "icon": "Icon_skill_passive_5272",
     "buffs": "1018361"
   },
   "101841": {
     "kind": "neural",
-    "name": "Hero of Soukaizan 1",
-    "effect": "When initiating combat with a melee weapon, if the target part HP is down to <color=#F74848>30%</color> or less, triggers a <buf ID=900001>[Flurry Strike]</buf> hitting the same part, dealing <color=#F74848>0.3x</color> DMG.",
+    "name": "Hero of Sokai Mountain 1",
+    "effect": "When initiating combat with a Melee Weapon, if the target has a part with HP below <color=#F74848>30%</color>, triggers <buf ID=900001>[Flurry Strike]</buf> on that part, dealing <color=#F74848>0.3x</color> DMG.",
     "icon": "Icon_skill_passive_1172",
     "buffs": "1018411/1018412/1018413/1018414"
   },
   "101844": {
     "kind": "neural",
-    "name": "Hero of Soukaizan 2",
-    "effect": "When an enemy boss is present, AP recovery <color=#F74848>+1</color>.",
+    "name": "Hero of Sokai Mountain 2",
+    "effect": "When an enemy boss is present on the battlefield, AP recovery <color=#F74848>+1</color>.",
     "icon": "Icon_skill_passive_1172",
     "buffs": "1018441"
   },
   "101845": {
     "kind": "neural",
-    "name": "Hero of Soukaizan 3",
-    "effect": "<buf ID=900001>[Flurry Strike]</buf> triggered by <buf ID=1018411>[Hero of Soukaizan 1]</buf> will always be a critical hit and cannot be dodged.",
+    "name": "Hero of Sokai Mountain 3",
+    "effect": "<buf ID=1018411>[Hero of Sokai Mountain 1]</buf>'s <buf ID=900001>[Flurry Strike]</buf> is guaranteed to critically hit and cannot be dodged.",
     "icon": "Icon_skill_passive_1172",
     "buffs": "1018451/1018452/1018453/1018454"
   },
   "101846": {
     "kind": "neural",
-    "name": "Hero of Soukaizan 4",
-    "effect": "Final DMG dealt increases by <color=#F74848>10%</color>. After each <color=#F74848>1</color> ally action, gains <color=#F74848>1</color> stack of <buf ID=1018463>[Hope]</buf>, up to a maximum of <color=#F74848>3</color> stacks.",
+    "name": "Hero of Sokai Mountain 4",
+    "effect": "Final DMG <color=#F74848>+10%</color>. Gains <color=#F74848>1</color> stack of <buf ID=1018463>[Hope]</buf> each time another teammate finishes their action. Stacks up to <color=#F74848>3</color> times.",
     "icon": "Icon_skill_passive_1172",
     "buffs": "1018461"
   },
   "101802": {
     "kind": "skill",
-    "name": "Enlightenment",
-    "effect": "When actively attacking in combat, if own HP percentage is greater or equal to the target, increases armor by <color=#F74848>80%</color>.",
+    "name": "Awareness",
+    "effect": "When initiating combat, if HP percentage is greater than or equal to the target's, Armor <color=#F74848>+80%</color>.",
     "icon": "Icon_skill_passive_9601",
     "buffs": "1018021"
   },
   "101803": {
     "kind": "skill",
-    "name": "Light Dragon - Shield Sheath",
-    "effect": "When attacked in combat, if unable to retaliate, Shield will not suffer DMG exceeding <color=#F74848>60%</color> of its HP in a single hit.",
+    "name": "Radiant Dragon - Sheath Shield",
+    "effect": "When attacked in battle, if retaliation is disabled, shield blocks single instances of damage exceeding <color=#F74848>60%</color> of Max HP.",
     "icon": "Icon_skill_passive_9602",
     "buffs": "1018031"
   },
   "101804": {
     "kind": "skill",
-    "name": "Good Chance! Wataru!",
-    "describe": "Gains <color=#F74848>2</color> AP and <buf ID=1018041>[Good Chance!]</buf>. Can continue to act with remaining movement.",
+    "name": "Here's Your Chance, Wataru!",
+    "describe": "Gains <color=#F74848>2</color> AP and <buf ID=1018041>[Great Chance!]</buf>. Can continue action with full Movement.",
     "icon": "Icon_skill_order_9601",
     "ap": "0",
     "cd": "3",
@@ -6868,15 +6868,15 @@
   },
   "101805": {
     "kind": "skill",
-    "name": "Justice Will Prevail",
-    "effect": "When the number of enemies are greater than the number of allies, all allies DMG taken reduces by <color=#F74848>5%</color>. Inversely, when the number of enemies are smaller than the number of allies, all allies DMG dealt increases by <color=#F74848>5%</color>.",
+    "name": "Justice Shall Prevail",
+    "effect": "When the number of enemies on the battlefield is greater than or equal to allies, all allies' DMG Taken <color=#F74848>-5%</color>. Otherwise, DMG <color=#F74848>+5%</color>.",
     "icon": "Icon_skill_passive_9603",
     "buffs": "1018051/1018053"
   },
   "101806": {
     "kind": "skill",
-    "name": "Light Dragon - Thunder Fist",
-    "describe": "Uses an Alter-Blade to draw upon the power of Dragon God, attacking all enemies within <range type=2>3x4 square area</range> in front, dealing <color=#F74848>0.9x</color> AoE DMG, prioritizing parts without full HP. If any part is destroyed, immediately launches the same attack <color=#F74848>1</color> more time with <color=#F74848>50%</color> reduced multiplier. Can repeat up to <color=#F74848>2</color> times. After attacking, clear fog of war effect on hit tile for <color=#F74848>1</color> turn.\nCan only be used with both hands intact.",
+    "name": "Radiant Dragon - Dragon Lightning Strike",
+    "describe": "Channels Ryujin's power through an Alter-Blade to attack all targets within a <range type=2>3x4-tile</range> area in front, dealing <color=#F74848>0.9x</color> AoE DMG. Prioritizes attacking parts with missing HP. If any part is destroyed, immediately triggers <color=#F74848>1</color> additional attack of the same type, with the attack multiplier reduced by <color=#F74848>50%</color>. Can repeat up to <color=#F74848>2</color> times. After combat, dispels α Fog on tiles struck for <color=#F74848>1</color> turn.\nRequires both Arms to be intact to use.",
     "icon": "Icon_skill_order_9602",
     "ap": "4",
     "type": "SpecialAssault"
@@ -6884,15 +6884,15 @@
   "101807": {
     "kind": "skill",
     "name": "Courage",
-    "effect": "Starting from <color=#F74848>2nd</color> turn, at the start of action, if AP is less than or equal to <color=#F74848>4</color>, consumes <color=#F74848>1</color> PP to recovers <color=#F74848>3</color> AP. Gains <color=#F74848>2</color> PP at the start of battle.",
+    "effect": "From the <color=#F74848>second</color> turn onward, at the start of each action, if AP is less than or equal to <color=#F74848>4</color>, consumes <color=#F74848>1</color> PP to immediately regen <color=#F74848>3</color> AP. Can possess up to <color=#F74848>2</color> PP per sortie.",
     "icon": "Icon_skill_passive_9604",
     "resource": "PP",
     "buffs": "1018071"
   },
   "101808": {
     "kind": "skill",
-    "name": "Light Dragon Ultimate - Dragon Phoenix Sword",
-    "describe": "Consumes all AP to deal <color=#F74848>1.8x</color> to a target with Alter-Blade. For each <color=#F74848>1</color> AP consumed, increases this skill multiplier by <color=#F74848>0.25x</color>, up to a maximum of <color=#F74848>1.25x</color>. This skill prioritizes hitting body. DMG dealt against bosses increases by <color=#F74848>50%</color>.\nThis skill can only be used with an Alter-Blade and a Small Shield equipped.",
+    "name": "Radiant Dragon Killer Attack - Phoenix Dragon Sword",
+    "describe": "Consumes all AP to deal <color=#F74848>1.8x</color> DMG to the target using an Alter-Blade. For each additional <color=#F74848>1</color> AP consumed, skill damage multiplier <color=#F74848>+0.25</color>, up to a maximum of <color=#F74848>1.25</color>x. Always attacks the Body, and deals <color=#F74848>50%</color> increased DMG to bosses.\nRequires both an Alter-Blade and Small Shield to be equipped.",
     "icon": "Icon_skill_main_9602",
     "ap": "4",
     "type": "EquipmentSkill"
@@ -9061,14 +9061,14 @@
   "53092": {
     "kind": "weapon",
     "name": "Crimson Flame Circuit",
-    "effect": "When actively attacking with a Flamethrower, for every <color=#F74848>1</color> buff carried, DMG <color=#F74848>+7.5%</color>, up to <color=#F74848>30%</color>.",
+    "effect": "When actively attacking with a Flamethrower, DMG <color=#F74848>+7.5%</color> for each buff possessed, up to <color=#F74848>+30%</color>.",
     "icon": "Icon_skill_passive_1134",
     "buffs": "530921"
   },
   "53093": {
     "kind": "weapon",
     "name": "ND Amplifier",
-    "effect": "Enhanced [KALAVINKA]: Upon deployment, gains <color=#F74848>2</color> stacks of <buf ID=2016503>[Dual Gun Efficiency]</buf>. When in combat with a target within <buf ID=900011>[Ideal Range]</buf> using two Assault Weapons, Final DMG <color=#F74848>+15%</color>. After actively attacking, if carrying <color=#F74848>5</color> or more buffs, immediately restores <color=#F74848>1</color> AP. Can trigger <color=#F74848>1</color> time per turn.",
+    "effect": "Enhanced <skill ID=201650>[KALAVINKA]</skill> Effect: After sortie, gains <color=#F74848>2</color> stacks of <buf ID=2016503>[Dual Gun Efficiency]</buf>. When using two Assault Weapons and engaging targets within <buf ID=900011>[Ideal Range]</buf>, Final DMG <color=#F74848>+15%</color>. After actively attacking, if this unit possesses <color=#F74848>5</color> or more buffs, immediately retores <color=#F74848>1</color> AP. Can only trigger <color=#F74848>1</color> time per turn.",
     "icon": "Icon_skill_passive_5281",
     "buffs": "530931/530932/530933/530934"
   },
@@ -9528,15 +9528,15 @@
   },
   "53095": {
     "kind": "weapon",
-    "name": "Advance and Assault",
-    "effect": "If the pilot is a Machinist, <buf ID=900002>[Link Attack]</buf> trigger chance and range <color=#F74848>+1</color>.",
+    "name": "Aggressive Advance",
+    "effect": "If the bearer is a [Machinist], <buf ID=900002>[Link Attack]</buf> trigger chances and Range <color=#F74848>+1</color>.",
     "icon": "Icon_skill_passive_1145",
     "buffs": "530951/530952/530953"
   },
   "53096": {
     "kind": "weapon",
-    "name": "Now You See It",
-    "effect": "Enhanced [Dummy Trick]: When using a single-target active repair skill, grants the target <buf ID=530962>[Code DMG Reduction]</buf>, removed after triggering once. When triggering <buf ID=900002>[Link Attack]</buf>, gains <color=#F74848>1</color> stack of <buf ID=530965>[No Time to Lose]</buf>, up to <color=#F74848>3</color> stacks. While <buf ID=900151>[Dummy Trick]</buf> is available to trigger, allied ST bodies are immune to <buf ID=900109>[Execution]</buf>.",
+    "name": "Ethereal Presence",
+    "effect": "Enhanced <skill ID=500750>[Dummy Trick]</skill> Effect: When actively repairing an ally unit, applies <buf ID=530962>[Code DMG Reduction]</buf> to it, which is removed after <color=#F74848>1</color> activation.\nWhen triggering <buf ID=900002>[Link Attack]</buf>, gains <color=#F74848>1</color> stack of <buf ID=530965>[No Time To Waste]</buf>, stacking up to <color=#F74848>3</color> times.\nWhile <skill ID=500750>[Dummy Trick]</skill> is in a ready-to-trigger state, allied ST Bodies are immune to <buf ID=900109>[Execution]</buf>.",
     "icon": "Icon_skill_passive_5283",
     "buffs": "530961/530964/530969"
   },
@@ -9692,15 +9692,15 @@
   },
   "53089": {
     "kind": "weapon",
-    "name": "Chained Stars",
-    "effect": "When attacking with a Polearm, for every <color=#F74848>1</color> target within the AoE range, DMG <color=#F74848>+7.5%</color>, up to <color=#F74848>30%</color>.",
+    "name": "Stars Aligned",
+    "effect": "When attacking with a Polearm, DMG increases by <color=#F74848>7.5%</color> for every <color=#F74848>1</color> target within attack range, up to <color=#F74848>30%</color>.",
     "icon": "Icon_skill_passive_1132",
     "buffs": "530891"
   },
   "53090": {
     "kind": "weapon",
-    "name": "Will of Tomorrow",
-    "effect": "Enhanced [EVA-02 Pilot]: After actively attacking, if no damage was taken, the next active attack's DMG bonus increases to <color=#F74848>30%</color>, and is granted immediately upon deployment. When actively attacking, for every <color=#F74848>1</color> target destroyed, <buf ID=1014820>[Sync Ratio]</buf> additionally <color=#F74848>+1%</color>. Once <buf ID=1014820>[Sync Ratio]</buf> reaches <color=#F74848>80%</color>, Polearm skill multiplier <color=#F74848>+0.1</color> and Code Skill AoE range <color=#F74848>+1</color>, Machine Gun skill multiplier <color=#F74848>+0.05</color>.",
+    "name": "Tomorrow's Will",
+    "effect": "Enhanced <skill ID=101450>[EVA-02 Pilot]</skill> Effect: After an active attack, if no damage is taken, the DMG UP effect for the next active attack increases to <color=#F74848>30%</color>, and it is granted after sortie. When actively attacking, for each destroyed target, <buf ID=1014820>[Sync Ratio]</buf> is additionally increased by <color=#F74848>1%</color>. When Sync Ratio reaches <color=#F74848>80%</color>, Polearm Skill multiplier <color=#F74848>+0.1</color>, Code Skill range <color=#F74848>+1</color>, and Machine Gun Skill multiplier <color=#F74848>+0.05</color>.",
     "icon": "Icon_skill_passive_5280",
     "buffs": "530901/530902/530905/530908/530907/530909"
   },
@@ -9912,15 +9912,15 @@
   },
   "53098": {
     "kind": "weapon",
-    "name": "Flash of Inspiration",
-    "effect": "When actively attacking with a Sniper Rifle, if a critical hit is triggered, restores <color=#F74848>1</color> AP after combat. Can trigger <color=#F74848>1</color> time per turn.",
+    "name": "Epiphany",
+    "effect": "When landing a critical hit with a Sniper Rifle active attack, restores <color=#F74848>1</color> AP after combat. Can trigger <color=#F74848>1</color> time per turn.",
     "icon": "Icon_skill_passive_5186",
     "buffs": "530981"
   },
   "53099": {
     "kind": "weapon",
-    "name": "Iterative Theory",
-    "effect": "Enhanced [Experimental Observation]: <buf ID=900112>[Positional Advantage I]</buf> stack cap increases by <color=#F74848>4</color>. While in <buf ID=900111>[Directional Rack]</buf> and attacking with a Sniper Rifle, gains <color=#F74848>1</color> additional stack of <buf ID=900112>[Positional Advantage I]</buf> per critical hit. Every <color=#F74848>4</color> stacks of <buf ID=900112>[Positional Advantage I]</buf> grants Sniper Rifle DMG multiplier <color=#F74848>+0.05</color>. Upon exiting <buf ID=900111>[Directional Rack]</buf>, only <color=#F74848>8</color> stacks of <buf ID=900112>[Positional Advantage I]</buf> are removed.",
+    "name": "Theoretical Iteration",
+    "effect": "Enhanced [Experimental Observation] Effect: Maximum stacks of <buf ID=900112>[Positional Advantage]</buf> increased by <color=#F74848>4</color>. While in <buf ID=900111>[Directional Rack]</buf> Mode, using Sniper Rifle to attack grants <color=#F74848>1</color> additional stack of <buf ID=900112>[Positional Advantage]</buf> for each <color=#F74848>1</color> Crit. Every <color=#F74848>4</color> stacks of <buf ID=900112>[Positional Advantage]</buf> increase Sniper Rifle attack multiplier by <color=#F74848>+0.05</color>. Upon exiting <buf ID=900111>[Directional Rack]</buf> Mode, only <color=#F74848>8</color> stacks of <buf ID=900112>[Positional Advantage]</buf> are removed.",
     "icon": "Icon_skill_passive_5284",
     "buffs": "530991/530992/530993/530982/530983/530984/530985/530986/530987/530988/530989"
   },
@@ -10158,7 +10158,7 @@
   },
   "301301": {
     "kind": "skill",
-    "name": "Landslide Shot",
+    "name": "Ruinous Pursuit",
     "describe": "Uses a Sniper Rifle to attack a target, dealing <color=#F74848>1x</color> DMG. Enters <buf ID=900014>[Aiming]</buf> Mode before attacking.",
     "icon": "Icon_skill_main_1137",
     "ap": "2",
@@ -10259,8 +10259,8 @@
   },
   "202001": {
     "kind": "skill",
-    "name": "Precision Fire",
-    "describe": "Uses a Machine Gun to attack a target, dealing <color=#F74848>1.3x</color> DMG. When possessing <color=#F74848>80</color> or more stacks of <buf ID=2020505>[Overcharged Bullet]</buf>, Hit Rate and Critical Hit chance increase by <color=#F74848>20%</color>.",
+    "name": "Precision FCS",
+    "describe": "Uses a Machine Gun to attack a target, dealing <color=#F74848>1.3x</color> DMG. When possessing <color=#F74848>80</color> or more <buf ID=2020505>[Ammo Reserve]</buf>, Hit Rate and Crit Rate <color=#F74848>+20%</color>.",
     "icon": "Icon_skill_main_1125",
     "ap": "3",
     "cd": "0",
@@ -10284,8 +10284,8 @@
   },
   "500901": {
     "kind": "skill",
-    "name": "Tainted Implant",
-    "describe": "Uses a Knuckle or Pilebunker to attack a target, dealing <color=#F74848>1.1x</color> DMG. Can enter <buf ID=900014>[Aiming]</buf> Mode before attacking.",
+    "name": "Corrupted Implant",
+    "describe": "Uses a Pile Bunker or Knuckles to attack a target, dealing <color=#F74848>1.1x</color> DMG. Enters <buf ID=900014>[Aiming]</buf> Mode before attacking.",
     "icon": "Icon_skill_main_1145",
     "ap": "2",
     "cd": "0",
@@ -10318,8 +10318,8 @@
   },
   "201901": {
     "kind": "skill",
-    "name": "Fierce Assault",
-    "describe": "Uses a Shotgun to attack a target, dealing <color=#F74848>1.4x</color> DMG. Before attacking, gains <color=#F74848>1</color> random debuff, lasting for <color=#F74848>2</color> turns.",
+    "name": "Assail",
+    "describe": "Uses a Shotgun to attack a target, dealing <color=#F74848>1.4x</color> DMG. Before combat, gains <color=#F74848>1</color> random debuff, lasting for <color=#F74848>2</color> turns.",
     "icon": "Icon_skill_main_9501",
     "ap": "3",
     "cd": "0",
@@ -10354,8 +10354,8 @@
   },
   "101801": {
     "kind": "skill",
-    "name": "Light Dragon - Phoenix Blade",
-    "describe": "Uses an Alter-Blade to attack a target, dealing <color=#F74848>1.6x</color> DMG. This attack always hits the part with highest HP.",
+    "name": "Radiant Dragon - Phoenix Dragon Sword",
+    "describe": "Uses an Alter-Blade to deal <color=#F74848>1.6x</color> DMG to a target. This attack targets the part with the highest HP.",
     "icon": "Icon_skill_main_9601",
     "ap": "3",
     "cd": "0",

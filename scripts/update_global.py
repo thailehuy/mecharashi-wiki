@@ -37,7 +37,7 @@ Steps
                   extract_story_images.py); the animated recruitment banners of new mechs, and of mechs built from
                   the CN client that Global now has (build_gacha_fx.py --new-only); pilot voice lines from its sound banks into the
                   voices repo (extract_voices.py), then the Voice Lines tab's data (build_voice.py)
-    compile       data/db/ -> the page bundles and builder index maps (compile.py)
+    compile       data/db/ -> the page bundles and builder index maps (compile.py), then the Effects page (build_effects.py)
 
 Review `git diff` (and the assets and voices repos') before committing. The CN client has its own pipeline, scripts/update_cn.py.
 """
@@ -116,6 +116,7 @@ def main():
         run(script('build_voice.py'))
     if 'compile' in todo:
         run(script('compile.py'))
+        run(script('build_effects.py'))
 
     print(f'\nGlobal update done in {time.time() - t0:.0f}s. Review the changes here (git diff) and in the assets '
           'repo before committing.')

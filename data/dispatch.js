@@ -72,7 +72,7 @@ window.DispatchData = {
     },
     {
       "cnPatch": "3.0",
-      "Arsenal": "Bawang",
+      "Arsenal": "BAWANG",
       "InnovativE": "Illusion",
       "GeekX": "Nightglow",
       "Sparkplug": "Hector"
@@ -81,7 +81,7 @@ window.DispatchData = {
       "cnPatch": "3.2",
       "Arsenal": "Benxiao",
       "InnovativE": "Martyr",
-      "GeekX": "Regalia",
+      "GeekX": "Imperium",
       "Sparkplug": "Erinys"
     },
     {
