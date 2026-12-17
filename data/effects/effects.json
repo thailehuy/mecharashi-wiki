@@ -1039,6 +1039,56 @@
    ]
   },
   {
+   "name": "Ammo Reserve",
+   "effect": "For every <color=#F74848>40</color> stacks, Machine Gun <buf ID=900011>[Ideal Range]</buf> <color=#F74848>+1</color>, stacking up to <color=#F74848>3</color> times.\nWhen using a Machine Gun to activate <buf ID=900153>[Weapon Skill]</buf>, for every <color=#F74848>40</color> stacks, Machine Gun Bullets <color=#F74848>+1</color>, DMG and Crit Rate <color=#F74848>+10%</color>, stacking up to <color=#F74848>3</color> times; after combat, loses <color=#F74848>20</color> stacks for each <color=#F74848>1</color> AP consumed.\nUpon reaching <color=#F74848>200</color> stacks, enters <buf ID=2020468>[Meltdown Point]</buf>.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Zheng Lexuan",
+     "s": [
+      {
+       "k": "Talent",
+       "n": "Saturation Fire"
+      },
+      {
+       "k": "Neural Link",
+       "n": "Firepower Fulcrum"
+      },
+      {
+       "k": "Neural Link",
+       "n": "Fighting Heart"
+      },
+      {
+       "k": "Neural Link",
+       "n": "Determined Mind"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Zone Coordination 2"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Zone Coordination 4"
+      }
+     ]
+    },
+    {
+     "t": "weapon",
+     "u": "Rapid Gatling",
+     "s": [
+      {
+       "k": "Weapon passive",
+       "n": "Bullet Frenzy"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "2020505"
+   ]
+  },
+  {
    "name": "Anger",
    "effect": "Hit Rate +15%, Final DMG +15%. Can stack.",
    "boss": true,
@@ -2454,6 +2504,36 @@
    ]
   },
   {
+   "name": "Bitter Cure",
+   "effect": "When actively attacking with a Pile Bunker or Knuckles, if possessing a Manipulator, deals <buf ID=900017>[Fixed DMG]</buf> to the part with the lowest HP percentage of the target hit.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Martini",
+     "s": [
+      {
+       "k": "Neural Link",
+       "n": "Toxic Throw"
+      }
+     ]
+    },
+    {
+     "t": "weapon",
+     "u": "False Smile",
+     "s": [
+      {
+       "k": "Weapon passive",
+       "n": "Bitter Cure"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "5009501"
+   ]
+  },
+  {
    "name": "Blackout",
    "effect": "Hit Rate -30%. Stacks up to 10 times.",
    "boss": true,
@@ -2807,6 +2887,42 @@
    ],
    "ids": [
     "boss-body-of-steel"
+   ]
+  },
+  {
+   "name": "Bounce",
+   "effect": "Selects the nearest different enemy unit within <color=#F74848>3</color> tiles to attack again, prioritizing the target first hit. If the attack misses, [Bounce] cannot continue.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Audrey",
+     "s": [
+      {
+       "k": "Talent",
+       "n": "Ironblood Marshal"
+      },
+      {
+       "k": "Neural Link",
+       "n": "Integrity and Ingenuity"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Absolute Conqueror 1"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Absolute Conqueror 2"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Absolute Conqueror 4"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "900148"
    ]
   },
   {
@@ -3875,15 +3991,6 @@
    ]
   },
   {
-   "name": "Concealed Edge",
-   "effect": "Critical Hit chance and Critical Hit DMG are reduced by <color=#F74848>20%</color>.",
-   "kind": "other",
-   "carriers": [],
-   "ids": [
-    "900152"
-   ]
-  },
-  {
    "name": "Configuration Shift",
    "effect": "Shifts the ST form based on the situation. Can use <skill ID=8002502>[Mech Form Shift]</skill> or <skill ID=8002501>[Cruise Form Shift]</skill> at the end of an action.",
    "kind": "other",
@@ -3923,15 +4030,6 @@
    ],
    "ids": [
     "900181"
-   ]
-  },
-  {
-   "name": "Convergence",
-   "effect": "Cannot gain another turn through any <buf ID=900151>[Reset]</buf> type effect. This effect is removed at the start of next action.",
-   "kind": "other",
-   "carriers": [],
-   "ids": [
-    "9001544"
    ]
   },
   {
@@ -5466,6 +5564,24 @@
    ],
    "ids": [
     "boss-crossfire-boost"
+   ]
+  },
+  {
+   "name": "Crosslight - Hunt",
+   "effect": "Crit Rate <color=#F74848>+20%</color>, Crit DMG <color=#F74848>+10%</color>, and <buf ID=900148>[Bounce]</buf> Count <color=#F74848>+2</color>. Removed at end of action.",
+   "kind": "buff",
+   "carriers": [],
+   "ids": [
+    "3013045"
+   ]
+  },
+  {
+   "name": "Crosslight - Veiled Razor",
+   "effect": "Crit Rate and Crit DMG <color=#F74848>-20%</color>.",
+   "kind": "debuff",
+   "carriers": [],
+   "ids": [
+    "3013046"
    ]
   },
   {
@@ -7156,6 +7272,26 @@
    ]
   },
   {
+   "name": "Dual Gun Normal Attack",
+   "effect": "Uses two Machine Guns to launch a normal attack on the target.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Zheng Lexuan",
+     "s": [
+      {
+       "k": "Talent",
+       "n": "Saturation Fire"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "900150"
+   ]
+  },
+  {
    "name": "Dual Gun Retaliation",
    "effect": "After the enemy attacks this unit, uses two Machine Guns to retaliate.",
    "kind": "other",
@@ -7537,34 +7673,6 @@
    ],
    "ids": [
     "531539"
-   ]
-  },
-  {
-   "name": "Emergency Repair 1",
-   "effect": "When action ends, repairs <color=#F74848>1</color> target within <color=#F74848>1</color> adjacent tile for <color=#F74848>0.6x</color> the Manipulator's Repair AMT.",
-   "kind": "buff",
-   "carriers": [
-    {
-     "t": "pilot",
-     "u": "Martini",
-     "s": [
-      {
-       "k": "Neural Drive γ1",
-       "n": "Salvage Repair 2"
-      },
-      {
-       "k": "Neural Drive γ1",
-       "n": "Salvage Repair 3"
-      },
-      {
-       "k": "Neural Drive γ1",
-       "n": "Salvage Repair 4"
-      }
-     ]
-    }
-   ],
-   "ids": [
-    "5000311"
    ]
   },
   {
@@ -8760,7 +8868,7 @@
      "s": [
       {
        "k": "Weapon passive",
-       "n": "Good Medicine Tastes Bitter"
+       "n": "Bitter Cure"
       }
      ]
     },
@@ -10255,18 +10363,8 @@
    "fam": "focus"
   },
   {
-   "name": "Focus Fire",
-   "effect": "[Link Attack] DMG increases by <color=#F74848>50%</color>. This effect is removed at the start of next action.",
-   "kind": "buff",
-   "carriers": [],
-   "ids": [
-    "2020082"
-   ]
-  },
-  {
    "name": "Focused Breakthrough",
-   "effect": "Prioritized by enemy units other than Aiden. When actively attacked by enemy units other than Aiden, Aiden gains 5 stacks of [Advantage].",
-   "boss": true,
+   "effect": "When engaging in <buf ID=900002>[Link Attack]</buf>, DMG <color=#F74848>+50%</color>. This effect is removed at start of the next action.",
    "kind": "buff",
    "carriers": [
     {
@@ -10295,7 +10393,7 @@
     }
    ],
    "ids": [
-    "boss-focused-breakthrough"
+    "2020082"
    ]
   },
   {
@@ -10343,6 +10441,15 @@
    ],
    "ids": [
     "boss-footwork"
+   ]
+  },
+  {
+   "name": "Force Suppression",
+   "effect": "Cannot gain Re-Act effect through <buf ID=900149>[Reboot]</buf> effects. Removed when action starts.",
+   "kind": "other",
+   "carriers": [],
+   "ids": [
+    "3013047"
    ]
   },
   {
@@ -10791,32 +10898,12 @@
    ]
   },
   {
-   "name": "Good Chance!",
-   "effect": "The next active attack DMG increases by <color=#F74848>5%</color> for every <color=#F74848>1</color> AP consumed, up to <color=#F74848>40%</color>. This effect is removed after attacking.",
+   "name": "Great Chance!",
+   "effect": "During the next active attack, for every <color=#F74848>1</color> AP consumed, DMG <color=#F74848>+5%</color>, up to <color=#F74848>+40%</color>. This effect is removed after activation.",
    "kind": "buff",
    "carriers": [],
    "ids": [
     "1018041"
-   ]
-  },
-  {
-   "name": "Good Medicine Tastes Bitter",
-   "effect": "When actively attacking with a Pilebunker or Knuckle while carrying a Manipulator, deals <buf ID=900017>[Fixed DMG]</buf> to the part of the target hit with the lowest HP percentage.",
-   "kind": "other",
-   "carriers": [
-    {
-     "t": "pilot",
-     "u": "Martini",
-     "s": [
-      {
-       "k": "Neural Link",
-       "n": "Toxic Throw"
-      }
-     ]
-    }
-   ],
-   "ids": [
-    "5009501"
    ]
   },
   {
@@ -12067,8 +12154,8 @@
    "fam": "hellstorm burst"
   },
   {
-   "name": "Hero of Soukaizan 1",
-   "effect": "When initiating combat with a melee weapon, if the target part HP is down to <color=#F74848>30%</color> or less, triggers a <buf ID=900001>[Flurry Strike]</buf> hitting the same part, dealing <color=#F74848>0.3x</color> DMG.",
+   "name": "Hero of Sokai Mountain 1",
+   "effect": "When initiating combat with a Melee Weapon, if the target has a part with HP below <color=#F74848>30%</color>, triggers <buf ID=900001>[Flurry Strike]</buf> on that part, dealing <color=#F74848>0.3x</color> DMG.",
    "kind": "other",
    "carriers": [
     {
@@ -12553,6 +12640,38 @@
     "900104"
    ],
    "fam": "hologram"
+  },
+  {
+   "name": "Honor Guard",
+   "effect": "When within <color=#F74848>3</color> tiles of [Audrey], [Audrey] gains DMG and Crit Rate <color=#F74848>+15%</color>. If [Audrey]'s attack triggers <buf ID=900148>[Bounce]</buf> without any enemy target, it will target this unit instead, and that <buf ID=900148>[Bounce]</buf> is guaranteed to hit but deals no damage.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Audrey",
+     "s": [
+      {
+       "k": "Neural Link",
+       "n": "Coordinated Tactics"
+      },
+      {
+       "k": "Neural Link",
+       "n": "Crosslight Command"
+      },
+      {
+       "k": "Neural Link",
+       "n": "Fated Convergence"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Absolute Conqueror 4"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "3013504"
+   ]
   },
   {
    "name": "Hook",
@@ -14425,15 +14544,6 @@
    ],
    "ids": [
     "2006501"
-   ]
-  },
-  {
-   "name": "Leader Crest",
-   "effect": "Critical Hit chance increases by <color=#F74848>20%</color>, Critical Hit DMG increases by <color=#F74848>10%</color> and <buf ID=900148>[Ricochet]<buf> hit count increases by <color=#F74848>2</color>. This effect is removed at the end of turn.",
-   "kind": "other",
-   "carriers": [],
-   "ids": [
-    "900149"
    ]
   },
   {
@@ -16448,6 +16558,26 @@
    ]
   },
   {
+   "name": "Meltdown Point",
+   "effect": "Unable to use any active skills or Codes except for normal attacks. During this period, [Ammo Reserve] is unaffected by any incremental or decremental changes. Lasts for <color=#F74848>1</color> turn. Upon exiting this state, removes all [Ammo Reserve] stacks.",
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Zheng Lexuan",
+     "s": [
+      {
+       "k": "Talent",
+       "n": "Saturation Fire"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "2020468"
+   ]
+  },
+  {
    "name": "Mental Pressure Aura",
    "effect": "When the enemy is within the Aura area, DMG Dealt is decreased, and DMG Taken is increased.",
    "kind": "other",
@@ -17167,8 +17297,8 @@
    ]
   },
   {
-   "name": "No Time to Lose",
-   "effect": "When actively repairing with <color=#F74848>3</color> stacks, reduces the CD of <color=#F74848>1</color> repair skill by <color=#F74848>1</color> and gains <color=#F74848>1</color> AP, then removes all stacks. Can trigger <color=#F74848>1</color> time per turn.",
+   "name": "No Time To Waste",
+   "effect": "After applying active repairs, if possessing <color=#F74848>3</color> or more stacks, reduces the cooldown of one active repair skill by <color=#F74848>1</color> turn and regens <color=#F74848>1</color> AP. After this, immediately removes <color=#F74848>3</color> stacks. Can only trigger <color=#F74848>1</color> time per turn.",
    "kind": "buff",
    "carriers": [
     {
@@ -17403,56 +17533,6 @@
    ]
   },
   {
-   "name": "Overcharged Bullet",
-   "effect": "For each <color=#F74848>40</color> stacks, increases Machine Gun <buf ID=900011>[Ideal Range]</buf> by <color=#F74848>+1</color>, stacking up to <color=#F74848>3</color> times. When activating <buf ID=900153>[Weapon Skill]</buf> with Machine Gun, for each <color=#F74848>40</color> stacks, increases Machine Gun bullet count by <color=#F74848>+1</color>, DMG dealt and Critical Hit chance by <color=#F74848>10%</color>, stacking up to <color=#F74848>3</color> times. <color=#F74848>20</color> stacks are removed for each <color=#F74848>1</color> AP consumed after combat. Upon reaching <color=#F74848>200</color> stacks, enters <buf ID=2020468>[Overheating]</buf> state.",
-   "kind": "other",
-   "carriers": [
-    {
-     "t": "pilot",
-     "u": "Zheng Lexuan",
-     "s": [
-      {
-       "k": "Talent",
-       "n": "Saturation Fire"
-      },
-      {
-       "k": "Neural Link",
-       "n": "Firepower Fulcrum"
-      },
-      {
-       "k": "Neural Link",
-       "n": "Fighting Heart"
-      },
-      {
-       "k": "Neural Link",
-       "n": "Determined Mind"
-      },
-      {
-       "k": "Neural Drive γ2",
-       "n": "Zone Coordination 2"
-      },
-      {
-       "k": "Neural Drive γ2",
-       "n": "Zone Coordination 4"
-      }
-     ]
-    },
-    {
-     "t": "weapon",
-     "u": "Rapid Gatling",
-     "s": [
-      {
-       "k": "Weapon passive",
-       "n": "Bullet Frenzy"
-      }
-     ]
-    }
-   ],
-   "ids": [
-    "2020505"
-   ]
-  },
-  {
    "name": "Overcharged Defense",
    "effect": "All parts gain Temporary HP equal to 5% of Max HP.",
    "boss": true,
@@ -17503,26 +17583,6 @@
    ],
    "ids": [
     "boss-overcharged-defense"
-   ]
-  },
-  {
-   "name": "Overheating",
-   "effect": "Cannot use any active combat and command skills other than [Normal Attack]. [Overcharged Bullet] will not be gained nor consumed for <color=#F74848>1</color> turn. After exiting [Overheating] state, all [Overcharged Bullet] stacks will be removed.",
-   "kind": "debuff",
-   "carriers": [
-    {
-     "t": "pilot",
-     "u": "Zheng Lexuan",
-     "s": [
-      {
-       "k": "Talent",
-       "n": "Saturation Fire"
-      }
-     ]
-    }
-   ],
-   "ids": [
-    "2020468"
    ]
   },
   {
@@ -18255,38 +18315,6 @@
    ],
    "ids": [
     "900064"
-   ]
-  },
-  {
-   "name": "Personal Aide",
-   "effect": "When positioned within <color=#F74848>3</color> adjacent tiles of [Audrey], [Audrey]'s DMG dealt and Critical Hit chance increase by <color=#F74848>15%</color>. If [Audrey]'s attack triggers a <buf ID=900148>[Ricochet]</buf> and there are no valid enemy target, this unit will become the target for <buf ID=900148>[Ricochet]</buf> but will not receive DMG.",
-   "kind": "other",
-   "carriers": [
-    {
-     "t": "pilot",
-     "u": "Audrey",
-     "s": [
-      {
-       "k": "Neural Link",
-       "n": "Coordinated Tactics"
-      },
-      {
-       "k": "Neural Link",
-       "n": "Crosslight Command"
-      },
-      {
-       "k": "Neural Link",
-       "n": "Fated Convergence"
-      },
-      {
-       "k": "Neural Drive γ2",
-       "n": "Absolute Conqueror 4"
-      }
-     ]
-    }
-   ],
-   "ids": [
-    "3013504"
    ]
   },
   {
@@ -22616,6 +22644,15 @@
    ]
   },
   {
+   "name": "Reboot",
+   "effect": "Enables units that have completed their action to act again.",
+   "kind": "other",
+   "carriers": [],
+   "ids": [
+    "900149"
+   ]
+  },
+  {
    "name": "Reckless Retaliation",
    "effect": "Triggers [Selfless Guard] to endure attacks, then immediately launches a retaliation.",
    "kind": "other",
@@ -23034,15 +23071,6 @@
    ]
   },
   {
-   "name": "Reset",
-   "effect": "Allows units that have already finished their turn to act again.",
-   "kind": "other",
-   "carriers": [],
-   "ids": [
-    "900151"
-   ]
-  },
-  {
    "name": "Resonance Node",
    "effect": "Designated unit to assist [Sylar]. When this unit is within [Sylar]'s Rail Gun skill range, [Sylar]'s attack ignores the target's standard <buf ID=900160>[DMG Reduction]</buf> effect, and DMG Dealt and Hit Rate are increased by <color=#F74848>10%</color>.",
    "kind": "other",
@@ -23072,48 +23100,6 @@
    ],
    "ids": [
     "4014509"
-   ]
-  },
-  {
-   "name": "Resonance Pulse",
-   "effect": "After being actively attacked or repaired by Martini, the part with lowest HP receives <color=#F74848>0.3x</color> Martini's Manipulator Repair AMT as [Fixed DMG]. This effect is removed after triggering.",
-   "kind": "debuff",
-   "carriers": [
-    {
-     "t": "pilot",
-     "u": "Martini",
-     "s": [
-      {
-       "k": "Talent",
-       "n": "Bitter Cure"
-      },
-      {
-       "k": "Neural Drive γ2",
-       "n": "Deceiver 1"
-      },
-      {
-       "k": "Neural Link",
-       "n": "Toxic Throw"
-      }
-     ]
-    },
-    {
-     "t": "weapon",
-     "u": "False Smile",
-     "s": [
-      {
-       "k": "Weapon passive",
-       "n": "Good Medicine Tastes Bitter"
-      }
-     ]
-    }
-   ],
-   "ids": [
-    "5009418",
-    "5009410"
-   ],
-   "variants": [
-    "After being actively attacked or repaired by Martini, the part with lowest HP receives <color=#F74848>0.3x</color> Martini's Manipulator Repair AMT as [Fixed DMG]. This effect is removed after triggering."
    ]
   },
   {
@@ -23167,6 +23153,48 @@
    ],
    "ids": [
     "boss-resonance-shield"
+   ]
+  },
+  {
+   "name": "Resonant Pulse",
+   "effect": "When hit by an active attack or during an enemy active repair, the part with the lowest HP percentage takes <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>0.3x</color> [Martini]'s Manipulator Repair AMT. Removed after triggering.",
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Martini",
+     "s": [
+      {
+       "k": "Talent",
+       "n": "Bitter Cure"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Deceiver 1"
+      },
+      {
+       "k": "Neural Link",
+       "n": "Toxic Throw"
+      }
+     ]
+    },
+    {
+     "t": "weapon",
+     "u": "False Smile",
+     "s": [
+      {
+       "k": "Weapon passive",
+       "n": "Bitter Cure"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "5009418",
+    "5009410"
+   ],
+   "variants": [
+    "When hit by an active attack or during an enemy active repair, the part with the lowest HP percentage takes <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>0.3x</color> [Martini]'s Manipulator Repair AMT. Removed after triggering."
    ]
   },
   {
@@ -23289,42 +23317,6 @@
    ],
    "ids": [
     "boss-retract"
-   ]
-  },
-  {
-   "name": "Ricochet",
-   "effect": "Selects the nearest target within <color=#F74848>3</color> adjacent tiles of the last target to attack, prioritizing hitting the same target as the first attack. This effect is halted if an attack misses. [Ricochet] is guaranteed to hit if the target is <buf ID=3013504>[Personal Aide]</buf>.",
-   "kind": "other",
-   "carriers": [
-    {
-     "t": "pilot",
-     "u": "Audrey",
-     "s": [
-      {
-       "k": "Talent",
-       "n": "Ironblood Marshal"
-      },
-      {
-       "k": "Neural Link",
-       "n": "Integrity and Ingenuity"
-      },
-      {
-       "k": "Neural Drive γ2",
-       "n": "Absolute Conqueror 1"
-      },
-      {
-       "k": "Neural Drive γ2",
-       "n": "Absolute Conqueror 2"
-      },
-      {
-       "k": "Neural Drive γ2",
-       "n": "Absolute Conqueror 4"
-      }
-     ]
-    }
-   ],
-   "ids": [
-    "900148"
    ]
   },
   {
@@ -23460,6 +23452,34 @@
    ],
    "ids": [
     "boss-rupture"
+   ]
+  },
+  {
+   "name": "Salvage Repair 1",
+   "effect": "When action ends, repairs <color=#F74848>1</color> target within <color=#F74848>1</color> adjacent tile for <color=#F74848>0.6x</color> the Manipulator's Repair AMT.",
+   "kind": "buff",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Martini",
+     "s": [
+      {
+       "k": "Neural Drive γ1",
+       "n": "Salvage Repair 2"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Salvage Repair 3"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Salvage Repair 4"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "5000311"
    ]
   },
   {
@@ -23995,7 +24015,7 @@
   },
   {
    "name": "Shatter Mark",
-   "effect": "DMG Taken from [Audrey] and <buf ID=3013504>[Personal Aide]</buf> increases by <color=#F74848>2.5%</color>, stacking up to <color=#F74848>10</color> times.",
+   "effect": "DMG Taken from [Audrey] and <buf ID=3013504>[Honor Guard]</buf> increases by <color=#F74848>2.5%</color>, stacking up to <color=#F74848>10</color> times.",
    "kind": "other",
    "carriers": [
     {
@@ -27034,28 +27054,8 @@
    ]
   },
   {
-   "name": "Tiger King Resilience",
-   "effect": "Next attack AP cost is reduced by <color=#F74848>-2</color>, to a minimum of <color=#F74848>1</color> AP. DMG taken from [Retaliation] reduces by 30%. This effect is removed after actively attacking.",
-   "kind": "buff",
-   "carriers": [
-    {
-     "t": "pilot",
-     "u": "Toraoh",
-     "s": [
-      {
-       "k": "Neural Drive γ2",
-       "n": "Brave Tiger Heart 2"
-      }
-     ]
-    }
-   ],
-   "ids": [
-    "2019443"
-   ]
-  },
-  {
-   "name": "Tiger Might",
-   "effect": "Critical Hit chance and Dodge Rate increase by <color=#F74848>3%</color> per stack.",
+   "name": "Tiger's Might",
+   "effect": "Crit Rate and Dodge Rate <color=#F74848>+3%</color> per stack.",
    "kind": "buff",
    "carriers": [
     {
@@ -27218,6 +27218,26 @@
    ]
   },
   {
+   "name": "Toraoh's Grit",
+   "effect": "Next active attack's AP Cost <color=#F74848>-2</color>, down to a minimum of <color=#F74848>1</color> AP, and DMG Taken from [Retaliation] <color=#F74848>-30%</color>. Removed after an active attack.",
+   "kind": "buff",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Toraoh",
+     "s": [
+      {
+       "k": "Neural Drive γ2",
+       "n": "Brave Tiger Heart 2"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "2019443"
+   ]
+  },
+  {
    "name": "Tracing Mark",
    "effect": "Prevents this unit from entering <buf ID=900033>[Stealth]</buf> and reduces Dodge Rate by <color=#F74848>15%</color>, lasting for <color=#F74848>1</color> turn.",
    "kind": "other",
@@ -27362,26 +27382,6 @@
    ],
    "ids": [
     "900078"
-   ]
-  },
-  {
-   "name": "Twin-Gun Basic Attack",
-   "effect": "Use two machine guns to launch a normal attack on the target.",
-   "kind": "other",
-   "carriers": [
-    {
-     "t": "pilot",
-     "u": "Zheng Lexuan",
-     "s": [
-      {
-       "k": "Talent",
-       "n": "Saturation Fire"
-      }
-     ]
-    }
-   ],
-   "ids": [
-    "900150"
    ]
   },
   {

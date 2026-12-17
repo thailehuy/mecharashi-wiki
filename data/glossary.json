@@ -1073,28 +1073,28 @@
    "effect": "Dodge Rate <color=#F74848>+10%</color>. Stacks up to <color=#F74848>3</color> times. After being attacked, <color=#F74848>1</color> stack is removed."
   },
   "1018041": {
-   "name": "Good Chance!",
-   "effect": "The next active attack DMG increases by <color=#F74848>5%</color> for every <color=#F74848>1</color> AP consumed, up to <color=#F74848>40%</color>. This effect is removed after attacking."
+   "name": "Great Chance!",
+   "effect": "During the next active attack, for every <color=#F74848>1</color> AP consumed, DMG <color=#F74848>+5%</color>, up to <color=#F74848>+40%</color>. This effect is removed after activation."
   },
   "1018463": {
    "name": "Hope",
    "effect": "Final DMG increases by <color=#F74848>5%</color>, stacking up to <color=#F74848>3</color> times. This effect is removed at the end of the team turn."
   },
   "2019506": {
-   "name": "Tiger Might",
-   "effect": "Critical Hit chance and Dodge Rate increase by <color=#F74848>3%</color> per stack."
+   "name": "Tiger's Might",
+   "effect": "Crit Rate and Dodge Rate <color=#F74848>+3%</color> per stack."
   },
   "2019443": {
-   "name": "Tiger King Resilience",
-   "effect": "Next attack AP cost is reduced by <color=#F74848>-2</color>, to a minimum of <color=#F74848>1</color> AP. DMG taken from [Retaliation] reduces by 30%. This effect is removed after actively attacking."
+   "name": "Toraoh's Grit",
+   "effect": "Next active attack's AP Cost <color=#F74848>-2</color>, down to a minimum of <color=#F74848>1</color> AP, and DMG Taken from [Retaliation] <color=#F74848>-30%</color>. Removed after an active attack."
   },
   "5009418": {
-   "name": "Resonance Pulse",
-   "effect": "After being actively attacked or repaired by Martini, the part with lowest HP receives <color=#F74848>0.3x</color> Martini's Manipulator Repair AMT as [Fixed DMG]. This effect is removed after triggering."
+   "name": "Resonant Pulse",
+   "effect": "When hit by an active attack or during an enemy active repair, the part with the lowest HP percentage takes <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>0.3x</color> [Martini]'s Manipulator Repair AMT. Removed after triggering."
   },
   "900150": {
-   "name": "Twin-Gun Basic Attack",
-   "effect": "Use two machine guns to launch a normal attack on the target."
+   "name": "Dual Gun Normal Attack",
+   "effect": "Uses two Machine Guns to launch a normal attack on the target."
   },
   "900069": {
    "name": "Twin-Gun Link Attack",
@@ -1105,44 +1105,32 @@
    "effect": "Active combat skills other than [Normal Attack]."
   },
   "2020468": {
-   "name": "Overheating",
-   "effect": "Cannot use any active combat and command skills other than [Normal Attack]. [Overcharged Bullet] will not be gained nor consumed for <color=#F74848>1</color> turn. After exiting [Overheating] state, all [Overcharged Bullet] stacks will be removed."
+   "name": "Meltdown Point",
+   "effect": "Unable to use any active skills or Codes except for normal attacks. During this period, [Ammo Reserve] is unaffected by any incremental or decremental changes. Lasts for <color=#F74848>1</color> turn. Upon exiting this state, removes all [Ammo Reserve] stacks."
   },
   "2020505": {
-   "name": "Overcharged Bullet",
-   "effect": "For each <color=#F74848>40</color> stacks, increases Machine Gun <buf ID=900011>[Ideal Range]</buf> by <color=#F74848>+1</color>, stacking up to <color=#F74848>3</color> times. When activating <buf ID=900153>[Weapon Skill]</buf> with Machine Gun, for each <color=#F74848>40</color> stacks, increases Machine Gun bullet count by <color=#F74848>+1</color>, DMG dealt and Critical Hit chance by <color=#F74848>10%</color>, stacking up to <color=#F74848>3</color> times. <color=#F74848>20</color> stacks are removed for each <color=#F74848>1</color> AP consumed after combat. Upon reaching <color=#F74848>200</color> stacks, enters <buf ID=2020468>[Overheating]</buf> state."
+   "name": "Ammo Reserve",
+   "effect": "For every <color=#F74848>40</color> stacks, Machine Gun <buf ID=900011>[Ideal Range]</buf> <color=#F74848>+1</color>, stacking up to <color=#F74848>3</color> times.\nWhen using a Machine Gun to activate <buf ID=900153>[Weapon Skill]</buf>, for every <color=#F74848>40</color> stacks, Machine Gun Bullets <color=#F74848>+1</color>, DMG and Crit Rate <color=#F74848>+10%</color>, stacking up to <color=#F74848>3</color> times; after combat, loses <color=#F74848>20</color> stacks for each <color=#F74848>1</color> AP consumed.\nUpon reaching <color=#F74848>200</color> stacks, enters <buf ID=2020468>[Meltdown Point]</buf>."
   },
   "2020082": {
-   "name": "Focus Fire",
-   "effect": "[Link Attack] DMG increases by <color=#F74848>50%</color>. This effect is removed at the start of next action."
+   "name": "Focused Breakthrough",
+   "effect": "When engaging in <buf ID=900002>[Link Attack]</buf>, DMG <color=#F74848>+50%</color>. This effect is removed at start of the next action."
   },
   "206242": {
    "name": "Sentry Mod",
    "effect": "Before performing <buf ID=900002>[Link Attack]</buf>, DMG dealt increases by <color=#F74848>5%</color> and Critical Hit chance increases by <color=#F74848>2%</color>, stacking up to <color=#F74848>5</color> times, lasting for <color=#F74848>2</color> turns."
   },
   "3013504": {
-   "name": "Personal Aide",
-   "effect": "When positioned within <color=#F74848>3</color> adjacent tiles of [Audrey], [Audrey]'s DMG dealt and Critical Hit chance increase by <color=#F74848>15%</color>. If [Audrey]'s attack triggers a <buf ID=900148>[Ricochet]</buf> and there are no valid enemy target, this unit will become the target for <buf ID=900148>[Ricochet]</buf> but will not receive DMG."
+   "name": "Honor Guard",
+   "effect": "When within <color=#F74848>3</color> tiles of [Audrey], [Audrey] gains DMG and Crit Rate <color=#F74848>+15%</color>. If [Audrey]'s attack triggers <buf ID=900148>[Bounce]</buf> without any enemy target, it will target this unit instead, and that <buf ID=900148>[Bounce]</buf> is guaranteed to hit but deals no damage."
   },
   "900148": {
-   "name": "Ricochet",
-   "effect": "Selects the nearest target within <color=#F74848>3</color> adjacent tiles of the last target to attack, prioritizing hitting the same target as the first attack. This effect is halted if an attack misses. [Ricochet] is guaranteed to hit if the target is <buf ID=3013504>[Personal Aide]</buf>."
+   "name": "Bounce",
+   "effect": "Selects the nearest different enemy unit within <color=#F74848>3</color> tiles to attack again, prioritizing the target first hit. If the attack misses, [Bounce] cannot continue."
   },
   "900149": {
-   "name": "Leader Crest",
-   "effect": "Critical Hit chance increases by <color=#F74848>20%</color>, Critical Hit DMG increases by <color=#F74848>10%</color> and <buf ID=900148>[Ricochet]<buf> hit count increases by <color=#F74848>2</color>. This effect is removed at the end of turn."
-  },
-  "9001544": {
-   "name": "Convergence",
-   "effect": "Cannot gain another turn through any <buf ID=900151>[Reset]</buf> type effect. This effect is removed at the start of next action."
-  },
-  "900151": {
-   "name": "Reset",
-   "effect": "Allows units that have already finished their turn to act again."
-  },
-  "900152": {
-   "name": "Concealed Edge",
-   "effect": "Critical Hit chance and Critical Hit DMG are reduced by <color=#F74848>20%</color>."
+   "name": "Reboot",
+   "effect": "Enables units that have completed their action to act again."
   },
   "3013061": {
    "name": "Loyalty",
@@ -1185,8 +1173,8 @@
    "effect": "Reduces DMG taken from the next code attack by <color=#F74848>30%</color>. Removed after taking effect."
   },
   "530965": {
-   "name": "No Time to Lose",
-   "effect": "When actively repairing with <color=#F74848>3</color> stacks, reduces the CD of <color=#F74848>1</color> repair skill by <color=#F74848>1</color> and gains <color=#F74848>1</color> AP, then removes all stacks. Can trigger <color=#F74848>1</color> time per turn."
+   "name": "No Time To Waste",
+   "effect": "After applying active repairs, if possessing <color=#F74848>3</color> or more stacks, reduces the cooldown of one active repair skill by <color=#F74848>1</color> turn and regens <color=#F74848>1</color> AP. After this, immediately removes <color=#F74848>3</color> stacks. Can only trigger <color=#F74848>1</color> time per turn."
   },
   "531032": {
    "name": "Fire Control Delay",
@@ -1488,7 +1476,7 @@
   },
   "900172": {
    "name": "Shatter Mark",
-   "effect": "DMG Taken from [Audrey] and <buf ID=3013504>[Personal Aide]</buf> increases by <color=#F74848>2.5%</color>, stacking up to <color=#F74848>10</color> times."
+   "effect": "DMG Taken from [Audrey] and <buf ID=3013504>[Honor Guard]</buf> increases by <color=#F74848>2.5%</color>, stacking up to <color=#F74848>10</color> times."
   },
   "7101004": {
    "name": "Hit Rate Down II",
@@ -1595,12 +1583,12 @@
    "effect": "After actively attacking with a Polearm, if the part hit is below <color=#F74848>15%</color> HP, triggers the <buf ID=900109>[Execution]</buf> effect, directly destroying that part after combat."
   },
   "1018411": {
-   "name": "Hero of Soukaizan 1",
-   "effect": "When initiating combat with a melee weapon, if the target part HP is down to <color=#F74848>30%</color> or less, triggers a <buf ID=900001>[Flurry Strike]</buf> hitting the same part, dealing <color=#F74848>0.3x</color> DMG."
+   "name": "Hero of Sokai Mountain 1",
+   "effect": "When initiating combat with a Melee Weapon, if the target has a part with HP below <color=#F74848>30%</color>, triggers <buf ID=900001>[Flurry Strike]</buf> on that part, dealing <color=#F74848>0.3x</color> DMG."
   },
   "5009410": {
-   "name": "Resonance Pulse",
-   "effect": "After being actively attacked or repaired by Martini, the part with lowest HP receives <color=#F74848>0.3x</color> Martini's Manipulator Repair AMT as [Fixed DMG]. This effect is removed after triggering."
+   "name": "Resonant Pulse",
+   "effect": "When hit by an active attack or during an enemy active repair, the part with the lowest HP percentage takes <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>0.3x</color> [Martini]'s Manipulator Repair AMT. Removed after triggering."
   },
   "7100902": {
    "name": "Movement UP",
@@ -1615,12 +1603,12 @@
    "effect": "When in combat with a target at <buf ID=900011>[Ideal Range]</buf>, Final DMG <color=#F74848>+15%</color>."
   },
   "5000311": {
-   "name": "Emergency Repair 1",
+   "name": "Salvage Repair 1",
    "effect": "When action ends, repairs <color=#F74848>1</color> target within <color=#F74848>1</color> adjacent tile for <color=#F74848>0.6x</color> the Manipulator's Repair AMT."
   },
   "5009501": {
-   "name": "Good Medicine Tastes Bitter",
-   "effect": "When actively attacking with a Pilebunker or Knuckle while carrying a Manipulator, deals <buf ID=900017>[Fixed DMG]</buf> to the part of the target hit with the lowest HP percentage."
+   "name": "Bitter Cure",
+   "effect": "When actively attacking with a Pile Bunker or Knuckles, if possessing a Manipulator, deals <buf ID=900017>[Fixed DMG]</buf> to the part with the lowest HP percentage of the target hit."
   },
   "4010041": {
    "name": "All-Out Assault Tactics",
@@ -1685,6 +1673,18 @@
   "531539": {
    "name": "Ember Afterglow",
    "effect": "At the start of its action, takes <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>0.2x</color> [Adele]'s weapon ATK on all parts. Stacks up to <color=#F74848>5</color> times; removed after triggering."
+  },
+  "3013045": {
+   "name": "Crosslight - Hunt",
+   "effect": "Crit Rate <color=#F74848>+20%</color>, Crit DMG <color=#F74848>+10%</color>, and <buf ID=900148>[Bounce]</buf> Count <color=#F74848>+2</color>. Removed at end of action."
+  },
+  "3013046": {
+   "name": "Crosslight - Veiled Razor",
+   "effect": "Crit Rate and Crit DMG <color=#F74848>-20%</color>."
+  },
+  "3013047": {
+   "name": "Force Suppression",
+   "effect": "Cannot gain Re-Act effect through <buf ID=900149>[Reboot]</buf> effects. Removed when action starts."
   }
  },
  "skill": {
@@ -1815,18 +1815,18 @@
    "effect": "Uses a Polearm to deal <color=#F74848>0.6x</color> AoE DMG to all targets (including flying targets) within <color=#F74848>4</color> tiles along the path in the target's direction. This skill is considered a [Retaliation] skill."
   },
   "301350": {
-   "name": "Marshall Edict",
+   "name": "Mandate",
    "Ap": "0",
    "CD": "0",
    "icon": "Icon_skill_order_5151",
-   "effect": "Designates <color=#F74848>1</color> ally within <color=#F74848>4</color> adjacent tiles as <buf ID=3013504>[Personal Aide]</buf>, then continues to act with remaining movement. This skill can only be used once per battle."
+   "effect": "Designates <color=#F74848>1</color> other ST in <range type=0>4 adjacent tiles</range> from the same team as the <buf ID=3013504>[Honor Guard]</buf>, and then continues to act using remaining Movement. Can be used only <color=#F74848>1</color> time per battle."
   },
   "301304": {
-   "name": "Servitude",
+   "name": "Devotional Stance",
    "Ap": "2",
    "CD": "4",
    "icon": "Icon_skill_order_5152",
-   "effect": "Applies <buf ID=900151>[Reset]</buf> to [Audrey] who has finished her action, allowing [Audrey] to act again and gain <color=#F74848>2</color> AP. Grants <buf ID=900149>[Leader Crest]</buf> and <buf ID=9001544>[Convergence]</buf> to [Audrey] as well as <buf ID=900152>[Concealed Edge]</buf> to self, lasting for 1 turn."
+   "effect": "Applies the <buf ID=900149>[Reboot]</buf> effect to [Audrey] after she has already completed her action, allowing her to take a second action and granting her <color=#F74848>2</color> AP. Then applies <buf ID=3013045>[Crosslight - Hunt]</buf> and <buf ID=3013047>[Force Suppression]</buf> to her, and simultaneously applies <buf ID=3013046>[Crosslight - Veiled Razor]</buf> to self. Lasts for <color=#F74848>1</color> turn."
   },
   "500894": {
    "name": "Heroic Guggle!",

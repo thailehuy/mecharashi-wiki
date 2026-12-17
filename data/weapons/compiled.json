@@ -758,7 +758,7 @@
         {
           "ID": "90020",
           "name": "Bullet Frenzy",
-          "SpecificEffects": "Enhanced <skill mainSkill=202050>[Saturated Fire]</skill>: When <buf ID=2020505>[Overcharged Bullet]</buf> is at least <color=#F74848>80</color> stacks, Machine Gun attack Multiplier <color=#F74848>+0.05</color>, DMG and Hit Rate <color=#F74848>+10%</color>. When using <buf ID=900153>[Weapon Skill]</buf>, this effect doubles. When sortied, gains <color=#F74848>20</color> stacks of <buf ID=2020505>[Overcharged Bullet]</buf>.",
+          "SpecificEffects": "Enhanced <skill mainSkill=202050>[Saturation Fire]</skill>: When <buf ID=2020505>[Ammo Reserve]</buf> is at least <color=#F74848>80</color> stacks, Machine Gun attack Multiplier <color=#F74848>+0.05</color>, DMG and Hit Rate <color=#F74848>+10%</color>. When using <buf ID=900153>[Weapon Skill]</buf>, this effect doubles. When sortied, gains <color=#F74848>20</color> stacks of <buf ID=2020505>[Ammo Reserve]</buf>.",
           "SkillIcon": "Icon_skill_talent_5159",
           "icon": "Icon_skill_talent_5159"
         },
@@ -934,7 +934,7 @@
         {
           "ID": "90011",
           "name": "Tiger Soul Radiance",
-          "SpecificEffects": "Enhanced <skill mainSkill=201950>[Demon Prince]</skill>: Max <buf ID=2019506>[Tiger Might]</buf> stacks <color=#F74848>+3</color>. For every stack of <buf ID=2019506>[Tiger Might]</buf>, DMG Taken <color=#F74848>-3%</color>. If possessing at least <color=#F74848>5</color> stacks of <buf ID=2019506>[Tiger Might]</buf>, AP Regen <color=#F74848>+1</color>.",
+          "SpecificEffects": "Enhanced <skill mainSkill=201950>[Demon Prince]</skill>: Max <buf ID=2019506>[Tiger's Might]</buf> stacks <color=#F74848>+3</color>. For every stack of <buf ID=2019506>[Tiger's Might]</buf>, DMG Taken <color=#F74848>-3%</color>. If possessing at least <color=#F74848>5</color> stacks of <buf ID=2019506>[Tiger's Might]</buf>, AP Regen <color=#F74848>+1</color>.",
           "SkillIcon": "Icon_skill_talent_9501",
           "icon": "Icon_skill_talent_9501"
         },
@@ -2129,7 +2129,7 @@
         {
           "ID": "90008",
           "name": "Heroic Radiance",
-          "SpecificEffects": "Enhanced <skill mainSkill=101850>[World Savior]</skill>: Talent range expands to the entire map. For every <color=#F74848>1</color> buff carried, DMG <color=#F74848>+5%</color>, up to <color=#F74848>30%</color>. When actively attacking, if HP is full, target cannot be guarded or trigger Large Shield [Target Shift].",
+          "SpecificEffects": "Enhanced <skill mainSkill=101850>[Savior]</skill>: Talent range expands to the entire map. For every <color=#F74848>1</color> buff carried, DMG <color=#F74848>+5%</color>, up to <color=#F74848>30%</color>. When actively attacking, if HP is full, target cannot be guarded or trigger Large Shield [Target Shift].",
           "SkillIcon": "Icon_skill_talent_9601",
           "icon": "Icon_skill_talent_9601"
         },
@@ -2710,8 +2710,8 @@
         },
         {
           "ID": "90002",
-          "name": "Good Medicine Tastes Bitter",
-          "SpecificEffects": "Enhanced [Good Medicine Tastes Bitter]: Upon deployment, gains <color=#F74848>5</color> stacks of [False Intentions]. After actively attacking using [Good Medicine Tastes Bitter] or <buf ID=5009418>[Resonance Pulse]</buf> and dealing <buf ID=900017>[Fixed DMG]</buf>, gains <color=#F74848>1</color> stack of [False Intentions], up to <color=#F74848>20</color> stacks.",
+          "name": "Bitter Cure",
+          "SpecificEffects": "Enhanced <skill mainSkill=500950>[Bitter Cure]</skill>: Upon deployment, gains <color=#F74848>5</color> stacks of [False Intentions]. After actively attacking using <buf ID=5009501>[Bitter Cure]</buf> or <buf ID=5009418>[Resonant Pulse]</buf> and dealing <buf ID=900017>[Fixed DMG]</buf>, gains <color=#F74848>1</color> stack of [False Intentions], up to <color=#F74848>20</color> stacks.",
           "SkillIcon": "Icon_skill_talent_3107",
           "icon": "Icon_skill_talent_3107"
         },
@@ -3884,7 +3884,7 @@
         {
           "ID": "90017",
           "name": "Boundless Conquest",
-          "SpecificEffects": "Enhanced <skill mainSkill=301350>[Iron-blooded Commander]</skill>: [Ricochet] <color=#F74848>+1</color>. Proportion of [Ricochet] DMG <color=#F74848>+5%</color>. For every enemy targeted by [Ricochet], additionally inflicts <color=#F74848>1</color> stack of <buf ID=900172>[Shatter Mark]</buf>. Can stack up to <color=#F74848>10</color> times.",
+          "SpecificEffects": "Enhanced [Ironblood Marshal]: [Bounce] <color=#F74848>+1</color>. Proportion of [Bounce] DMG <color=#F74848>+5%</color>. For every enemy targeted by [Bounce], additionally inflicts <color=#F74848>1</color> stack of <buf ID=900172>[Shatter Mark]</buf>. Can stack up to <color=#F74848>10</color> times.",
           "SkillIcon": "Icon_skill_talent_5157",
           "icon": "Icon_skill_talent_5157"
         },
