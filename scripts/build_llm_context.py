@@ -131,7 +131,7 @@ def pilots(out):
         s = p.get('stats', {})
         out.append(f'## Pilot: {p["PilotName"]}')
         out.append(f'Rarity {p["quality"]} | Class {p["Profession"]} | Occupation {p["Occupation"]} | '
-                   f'ST license {p.get("AllowedMechaDriveList_DriveAllowedList", "?")} | '
+                   f'ST license {p.get("AllowedMechaDriveList_DriveAllowedList") or "?"} | '
                    f'Gender {p.get("Gender", "?")} | Real name {p.get("RealName", "?")} | '
                    f'Added in v{p.get("version", "?")} | ID {p["ID"]} | {url("pilots", p["PilotName"])}')
         if sig.get(p['PilotName']):
@@ -165,7 +165,7 @@ def pilots(out):
             for part in parts:
                 eff = '; '.join(f'at {e["MinimumSum"]}: {e["PassiveSkill"]["name"]} — {text(e["PassiveSkill"].get("SpecificEffects"))}'
                                 for e in part.get('ListActivationEffects', []) if e.get('PassiveSkill'))
-                out.append(f'- {part["name"]} (slots {part.get("ListAssembled", "?")}): {eff}')
+                out.append(f'- {part["name"]} (slots {part.get("ListAssembled") or "?"}): {eff}')
         if p.get('summonSkills'):
             out.append('Summon skills:')
             out += [skill_line(x) for x in p['summonSkills']]

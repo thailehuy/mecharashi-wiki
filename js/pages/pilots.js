@@ -101,7 +101,7 @@ var PILOT_RELEASE_ORDER = [
   'Dean', 'Asuka', 'Shinji', 'Rei', 'Cassha', 'Arthur', 'Ophelia', 'Anderson', 'Fregata',
   'Rosa: Judgment', 'Paloma', 'Matilda', 'Rosemary', 'Adele', 'Wyatt', 'Ada', 'Sapientia',
   'Veronica', 'Vincenza', 'Colin', 'Zoey', 'Wataru Ikusabe', 'Toraoh', 'Martini', 'Zheng Lexuan', 'Audrey',
-  'Hailis', 'Maat', 'Hardaway', 'Tang', 'Gisele', 'Bertha', 'Kaidan the Invincible', 'Ann', 'Blackout', 'Niall', 'Lustre', 'Alena', 'Sylar', 'Cosette', 'Sonya', 'Morgana', 'Blightblade Ophelia', 'Echo',
+  'Hailis', 'Maat', 'Hardaway', 'Tang', 'Gisele', 'Bertha', 'Kaidan the Invincible', 'Ann', 'Blackout', 'Niall', 'Lustre', 'Alena', 'Sylar', 'Cosette', 'Sonya', 'Morgana', 'Blightblade Ophelia', 'Echo', 'Kassandra',
 ];
 
 function pilotReleaseOrder(pilotName) {
@@ -818,7 +818,7 @@ Pages.pilots = {
       else if (type === 'Beta')  { iconKey = 'beta';  }
       else { gammaCount++; iconKey = 'gamma' + gammaCount; }
 
-      var slots = (part.ListAssembled || '').split('/').map(function (s) {
+      var slots = (part.ListAssembled || '').split('/').filter(Boolean).map(function (s) {
         var cls = SLOT_COLOR[s.trim()] || '';
         return '<span class="nd-slot ' + cls + '" title="' + s.trim() + '"></span>';
       }).join('');

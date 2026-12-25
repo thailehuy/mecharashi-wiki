@@ -377,6 +377,98 @@
       "version": "1.0"
     },
     {
+      "ID": "10990103",
+      "name": "Argus",
+      "type": "Light",
+      "quality": "SSR",
+      "icon": "Icon_mecha_wap1099",
+      "lihuiIcon": "icon_lihui_wap1099",
+      "manufacturerBg": "SEED",
+      "output": "1765",
+      "Armor": "48",
+      "fire": "123",
+      "Antiriot": "770",
+      "parts": [
+        {
+          "position": "Body",
+          "aircraftWeight": "275",
+          "maxHp": "9786",
+          "Armor": "470",
+          "Hit": null,
+          "Dodge": null,
+          "Antiriot": "4472"
+        },
+        {
+          "position": "L-Arm",
+          "aircraftWeight": "95",
+          "maxHp": "4837",
+          "Armor": "313",
+          "Hit": "1974",
+          "Dodge": null,
+          "Antiriot": null
+        },
+        {
+          "position": "R-Arm",
+          "aircraftWeight": "95",
+          "maxHp": "4837",
+          "Armor": "313",
+          "Hit": "1974",
+          "Dodge": null,
+          "Antiriot": null
+        },
+        {
+          "position": "Legs",
+          "aircraftWeight": "155",
+          "maxHp": "7979",
+          "Armor": "313",
+          "Hit": null,
+          "Dodge": "5233",
+          "Antiriot": null
+        }
+      ],
+      "manjiFirepower": "1215",
+      "modules": [
+        {
+          "ID": "40024",
+          "name": "Crit Rate Mod",
+          "SpecificEffects": "Crit Rate <color=#F74848>+10%</color>.",
+          "SkillIcon": "Icon_entry_40021",
+          "icon": "Icon_entry_40021",
+          "id": "4002",
+          "level": 4
+        },
+        {
+          "ID": "99014",
+          "name": "Hundred-Eye Spectral System",
+          "SpecificEffects": "DMG Dealt increases by <color=#F74848>15%</color>. After combat from an active attack, the enemy takes <color=#F74848>20%</color> more DMG the next time it is actively attacked. Removed after being actively attacked.",
+          "SkillIcon": "Icon_argus_spectral",
+          "icon": "Icon_argus_spectral",
+          "id": "9901",
+          "level": 4
+        },
+        {
+          "ID": "99028",
+          "name": "Rout Module",
+          "SpecificEffects": "When attacking a target carrying debuffs, DMG Dealt increases by <color=#F74848>24%</color>.\nEnemies take <color=#F74848>15%</color> more <buf ID=900176>[Non-Percentage-Based Fixed DMG]</buf>. Similar effects cannot stack.",
+          "SkillIcon": "Icon_argus_rout",
+          "icon": "Icon_argus_rout",
+          "id": "9902",
+          "level": 8
+        },
+        {
+          "ID": "40344",
+          "name": "Gale Tuning Unit",
+          "SpecificEffects": "Arashi Tide DMG reduction correction <color=#F74848>+10%</color>.",
+          "SkillIcon": "Icon_skill_passive_2007",
+          "icon": "Icon_skill_passive_2007",
+          "id": "4034",
+          "level": 4
+        }
+      ],
+      "statsEstimated": true,
+      "version": "4.1"
+    },
+    {
       "ID": "10700103",
       "name": "Asteria",
       "type": "Light",

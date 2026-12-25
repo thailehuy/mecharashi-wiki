@@ -140,7 +140,7 @@ def build_pilots(t):
                 'ListChipPartition': [{
                     'name': part['name'],
                     'TypeComputing': part['type'],
-                    'ListAssembled': n['slots'],
+                    'ListAssembled': n.get('slots', ''),
                     'ListActivationEffects': [
                         {'MinimumSum': e['min'], 'PassiveSkill': skill_out(skills, e['skill'])}
                         for e in part['effects']
@@ -151,7 +151,7 @@ def build_pilots(t):
             'AllowedMechaDriveList_DriveAllowedList': p.get('license', ''),
             'AlternateSkins': p.get('skins', ''),
             'Introduction': p.get('introduction', ''),
-            'stats': {out: p.get('stats', {}).get(db) for db, out in STAT_KEYS},
+            'stats': {out: p['stats'][db] for db, out in STAT_KEYS if db in p.get('stats', {})},
             'version': p.get('version', '1.0'),
         }
         skin_versions = {k: v['version'] for k, v in t['skin_versions']['pilots'].get(pid, {}).items()}
@@ -211,7 +211,7 @@ def build_mechs(t):
         entry['modules'] = [mech_module_out(t['modules'], x['family'], x['level']) for x in m.get('modules', [])]
         entry.update(rename(m, [('skins', 'AlternateSkins'), ('hidden_modules', 'hiddenModules'),
                                 ('dispatch_group', 'dispatchGroup'), ('dispatch_version', 'dispatchVersion'),
-                                ('transmog', 'transmog')]))
+                                ('transmog', 'transmog'), ('stats_estimated', 'statsEstimated')]))
         skin_versions = {k: v['version'] for k, v in t['skin_versions']['mechs'].get(mid, {}).items()}
         if skin_versions:
             entry['SkinVersions'] = skin_versions

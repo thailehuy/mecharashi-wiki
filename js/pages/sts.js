@@ -52,6 +52,7 @@ var MECH_RELEASE_ORDER = [
   'Medusa MKII', 'Blue Anonymous Bird',
   'Nivequus', 'Eclipse',
   'Jormungandr', 'Mockingbird',
+  'Argus',
 ];
 
 function mechReleaseOrder(mechName) {
@@ -458,6 +459,9 @@ Pages.sts = {
     var cnWarning = parseFloat(m.version) > GLOBAL_VERSION
       ? '<div class="cn-warning">This ST data is translated from CN text, there might be inaccuracy and mismatch. The actual translation will be updated when this unit is released in Global.</div>'
       : '';
+    if (m.statsEstimated) {
+      cnWarning += '<div class="cn-warning">Stats are estimated from other ' + $('<span>').text(m.type).html() + ' STs. They will be updated when the actual values are known.</div>';
+    }
 
     return (
       cnWarning +

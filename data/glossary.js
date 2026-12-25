@@ -1685,6 +1685,42 @@ window.GlossaryData = {
     "3013047": {
       "name": "Force Suppression",
       "effect": "Cannot gain Re-Act effect through <buf ID=900149>[Reboot]</buf> effects. Removed when action starts."
+    },
+    "1010318601": {
+      "name": "Unilateral Agreement",
+      "effect": "Each time a debuff is successfully inflicted on an enemy, that enemy gains <color=#F74848>1</color> stack of <buf ID=1010318602>[Clause]</buf>. If an enemy carrying <color=#F74848>10</color> or more stacks of <buf ID=1010318602>[Clause]</buf> is actively attacked and hit, <buf ID=1010318603>[Risk Liquidation]</buf> is triggered after combat and <color=#F74848>10</color> stacks of <buf ID=1010318602>[Clause]</buf> are removed. <buf ID=1010318602>[Clause]</buf> stacks up to <color=#F74848>20</color> times."
+    },
+    "1010318602": {
+      "name": "Clause",
+      "effect": "Triggers <buf ID=1010318603>[Risk Liquidation]</buf> at <color=#F74848>10</color> stacks. Stacks up to <color=#F74848>20</color> times."
+    },
+    "1010318603": {
+      "name": "Risk Liquidation",
+      "effect": "All parts hit by the active attack take a combined total of <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>4x</color> Weapon ATK. Parts destroyed this way count as destroyed by the attacker. If every part hit by the active attack is already destroyed, deals the <buf ID=900017>[Fixed DMG]</buf> to the remaining intact parts instead."
+    },
+    "1010318604": {
+      "name": "Winning Chip",
+      "effect": "Sniper Rifle normal attacks and Sniper Rifle active attack skills activated in the Bionic Computer can use <buf ID=900014>[Aiming]</buf>. Each stack increases Sniper Rifle DMG and Crit Rate by <color=#F74848>5%</color>. Stacks up to <color=#F74848>7</color> times."
+    },
+    "1010318605": {
+      "name": "Dividend Transfer",
+      "effect": "After actively attacking, can trigger <buf ID=900004>[Re-ATK]</buf>, and can move <color=#F74848>2</color> tiles before attacking. Removes <color=#F74848>1</color> stack after triggering. Stacks up to <color=#F74848>2</color> times. Can trigger <color=#F74848>1</color> time per turn."
+    },
+    "1010318606": {
+      "name": "Harassment Round",
+      "effect": "After actively attacking with a Sniper Rifle, inflicts <buf ID=7101505>[Crash]</buf> on the target, lasting for <color=#F74848>1</color> turn. Removed after triggering."
+    },
+    "1010318607": {
+      "name": "Trap Contract",
+      "effect": "<buf ID=900176>[Non-Percentage-Based Fixed DMG]</buf> taken increases by <color=#F74848>15%</color>, lasting for <color=#F74848>1</color> turn."
+    },
+    "900176": {
+      "name": "Non-Percentage-Based Fixed DMG",
+      "effect": "Fixed DMG that is not based on HP Percentage."
+    },
+    "7101209": {
+      "name": "DMG Down V",
+      "effect": "DMG Dealt -30%."
     }
   },
   "skill": {

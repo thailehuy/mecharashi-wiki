@@ -1715,6 +1715,27 @@
       }
     }
   },
+  "9901": {
+    "name": "Hundred-Eye Spectral System",
+    "icon": "Icon_argus_spectral",
+    "category": "SuitS",
+    "max_level": 4,
+    "current_level": 4,
+    "levels": {
+      "1": {
+        "effect": "DMG Dealt increases by <color=#F74848>3%</color>. After combat from an active attack, the enemy takes <color=#F74848>4%</color> more DMG the next time it is actively attacked. Removed after being actively attacked."
+      },
+      "2": {
+        "effect": "DMG Dealt increases by <color=#F74848>6%</color>. After combat from an active attack, the enemy takes <color=#F74848>8%</color> more DMG the next time it is actively attacked. Removed after being actively attacked."
+      },
+      "3": {
+        "effect": "DMG Dealt increases by <color=#F74848>10%</color>. After combat from an active attack, the enemy takes <color=#F74848>14%</color> more DMG the next time it is actively attacked. Removed after being actively attacked."
+      },
+      "4": {
+        "effect": "DMG Dealt increases by <color=#F74848>15%</color>. After combat from an active attack, the enemy takes <color=#F74848>20%</color> more DMG the next time it is actively attacked. Removed after being actively attacked."
+      }
+    }
+  },
   "2080": {
     "name": "Frostedge Amplifier",
     "icon": "Icon_skill_passive_1101",
@@ -3635,6 +3656,39 @@
       },
       "8": {
         "effect": "When own HP is <color=#F74848>80%</color> or higher, DMG Dealt increases by <color=#F74848>24%</color>.\nTactical Weapon Crit and ATK increase by <color=#F74848>10%</color>."
+      }
+    }
+  },
+  "9902": {
+    "name": "Rout Module",
+    "icon": "Icon_argus_rout",
+    "category": "GeneralSuit",
+    "max_level": 8,
+    "current_level": 8,
+    "levels": {
+      "1": {
+        "effect": "When attacking a target carrying debuffs, DMG Dealt increases by <color=#F74848>4%</color>."
+      },
+      "2": {
+        "effect": "When attacking a target carrying debuffs, DMG Dealt increases by <color=#F74848>6%</color>."
+      },
+      "3": {
+        "effect": "When attacking a target carrying debuffs, DMG Dealt increases by <color=#F74848>8%</color>."
+      },
+      "4": {
+        "effect": "When attacking a target carrying debuffs, DMG Dealt increases by <color=#F74848>10%</color>."
+      },
+      "5": {
+        "effect": "When attacking a target carrying debuffs, DMG Dealt increases by <color=#F74848>14%</color>."
+      },
+      "6": {
+        "effect": "When attacking a target carrying debuffs, DMG Dealt increases by <color=#F74848>16%</color>."
+      },
+      "7": {
+        "effect": "When attacking a target carrying debuffs, DMG Dealt increases by <color=#F74848>18%</color>."
+      },
+      "8": {
+        "effect": "When attacking a target carrying debuffs, DMG Dealt increases by <color=#F74848>24%</color>.\nEnemies take <color=#F74848>15%</color> more <buf ID=900176>[Non-Percentage-Based Fixed DMG]</buf>. Similar effects cannot stack."
       }
     }
   },

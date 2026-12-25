@@ -17624,6 +17624,505 @@
       }
     },
     {
+      "ID": "10103186",
+      "PilotName": "Kassandra",
+      "PortraitHeroIcon": "Pilot_10103186A_half",
+      "AvatarHeroIcon": "Pilot_10103186A_Raw",
+      "FactionIcon": "",
+      "RealName": "Kassandra Viktorova",
+      "Gender": "Female",
+      "Profession": "Gunner",
+      "Occupation": "Sniper",
+      "quality": "SSR",
+      "HasLinks": false,
+      "HasLinkUpgrade": false,
+      "Talent0_2Ability": {
+        "ID": "1010318650",
+        "name": "Armament Rhapsody",
+        "SpecificEffects": "While on the battlefield, activates <buf ID=1010318601>[Unilateral Agreement]</buf>. Before attacking with a Sniper Rifle, inflicts <color=#F74848>2</color> random debuffs on the target, lasting for <color=#F74848>2</color> turns. When an enemy on the battlefield triggers <buf ID=1010318603>[Risk Liquidation]</buf>, gains <color=#F74848>1</color> stack of <buf ID=1010318604>[Winning Chip]</buf>.",
+        "SkillIcon": "Icon_kassandra_talent",
+        "icon": "Icon_kassandra_talent"
+      },
+      "Talent3_5Ability": {
+        "ID": "1010318651",
+        "name": "Armament Rhapsody",
+        "SpecificEffects": "While on the battlefield, activates <buf ID=1010318601>[Unilateral Agreement]</buf>. Before attacking with a Sniper Rifle, inflicts <color=#F74848>2</color> random debuffs on the target, lasting for <color=#F74848>2</color> turns. When an enemy on the battlefield triggers <buf ID=1010318603>[Risk Liquidation]</buf>, gains <color=#F74848>1</color> stack of <buf ID=1010318604>[Winning Chip]</buf>.\nSniper Rifle Range <color=#F74848>+1</color>. Initial and max stacks of <buf ID=1010318604>[Winning Chip]</buf> <color=#F74848>+2</color>.",
+        "SkillIcon": "Icon_kassandra_talent",
+        "icon": "Icon_kassandra_talent"
+      },
+      "NeuralDriveTemplate": {
+        "ID": "10103186",
+        "ListChipPartition": [
+          {
+            "name": "\u03b1",
+            "TypeComputing": "Alpha",
+            "ListAssembled": "",
+            "ListActivationEffects": [
+              {
+                "MinimumSum": "1",
+                "PassiveSkill": {
+                  "ID": "300011",
+                  "name": "Sniper Warfare 2",
+                  "SpecificEffects": "[Sniper Warfare 1] can trigger after destroying a part.",
+                  "SkillIcon": "Icon_skill_passive_5008",
+                  "icon": "Icon_skill_passive_5008"
+                }
+              },
+              {
+                "MinimumSum": "4",
+                "PassiveSkill": {
+                  "ID": "300012",
+                  "name": "Power Innovation 1",
+                  "SpecificEffects": "AP Regen <color=#F74848>+1</color>.",
+                  "SkillIcon": "Icon_skill_passive_5006",
+                  "icon": "Icon_skill_passive_5006"
+                }
+              },
+              {
+                "MinimumSum": "7",
+                "PassiveSkill": {
+                  "ID": "300013",
+                  "name": "AP Optimization 1",
+                  "SpecificEffects": "Initial AP <color=#F74848>+1</color>.",
+                  "SkillIcon": "Icon_skill_passive_5004",
+                  "icon": "Icon_skill_passive_5004"
+                }
+              }
+            ]
+          },
+          {
+            "name": "\u03b2",
+            "TypeComputing": "Beta",
+            "ListAssembled": "",
+            "ListActivationEffects": [
+              {
+                "MinimumSum": "1",
+                "PassiveSkill": {
+                  "ID": "300021",
+                  "name": "Sniper Warfare 3",
+                  "SpecificEffects": "Upon triggering [Sniper Warfare 1]'s <buf ID=900004>[Re-ATK]</buf>, can move <color=#F74848>2</color> tiles before attacking.",
+                  "SkillIcon": "Icon_skill_passive_5008",
+                  "icon": "Icon_skill_passive_5008"
+                }
+              },
+              {
+                "MinimumSum": "4",
+                "PassiveSkill": {
+                  "ID": "300022",
+                  "name": "Power Innovation 2",
+                  "SpecificEffects": "When destroying a part, restores <color=#F74848>1</color> AP after combat. Can only trigger <color=#F74848>1</color> time per turn.",
+                  "SkillIcon": "Icon_skill_passive_5006",
+                  "icon": "Icon_skill_passive_5006"
+                }
+              },
+              {
+                "MinimumSum": "7",
+                "PassiveSkill": {
+                  "ID": "300023",
+                  "name": "AP Optimization 2",
+                  "SpecificEffects": "AP Cap <color=#F74848>+1</color>.",
+                  "SkillIcon": "Icon_skill_passive_5004",
+                  "icon": "Icon_skill_passive_5004"
+                }
+              }
+            ]
+          },
+          {
+            "name": "\u03b31",
+            "TypeComputing": "Gamma",
+            "ListAssembled": "",
+            "ListActivationEffects": [
+              {
+                "MinimumSum": "1",
+                "PassiveSkill": {
+                  "ID": "301231",
+                  "name": "Hunter's Mark 1",
+                  "SpecificEffects": "When actively attacking with a Ranged Weapon and destroying a part, gains different <buf ID=900141>[Hunter's Boon]</buf> effects based on the part type. Can only trigger <color=#F74848>2</color> times per turn.",
+                  "SkillIcon": "Icon_skill_passive_5022",
+                  "icon": "Icon_skill_passive_5022"
+                }
+              },
+              {
+                "MinimumSum": "4",
+                "PassiveSkill": {
+                  "ID": "300032",
+                  "name": "AP Optimization 3",
+                  "SpecificEffects": "AP Cap <color=#F74848>+1</color>.",
+                  "SkillIcon": "Icon_skill_passive_5004",
+                  "icon": "Icon_skill_passive_5004"
+                }
+              },
+              {
+                "MinimumSum": "7",
+                "PassiveSkill": {
+                  "ID": "300033",
+                  "name": "Sniper Warfare 4",
+                  "SpecificEffects": "<buf ID=900004>[Re-ATK]</buf> trigger chances per turn <color=#F74848>+1</color>.",
+                  "SkillIcon": "Icon_skill_passive_5008",
+                  "icon": "Icon_skill_passive_5008"
+                }
+              },
+              {
+                "MinimumSum": "10",
+                "PassiveSkill": {
+                  "ID": "301234",
+                  "name": "Hunter's Mark 2",
+                  "SpecificEffects": "When actively attacking with a Ranged Weapon, if the target is destroyed, can move an extra <color=#F74848>3</color> tiles.",
+                  "SkillIcon": "Icon_skill_passive_5022",
+                  "icon": "Icon_skill_passive_5022"
+                }
+              },
+              {
+                "MinimumSum": "13",
+                "PassiveSkill": {
+                  "ID": "301235",
+                  "name": "Hunter's Mark 3",
+                  "SpecificEffects": "<buf ID=900142>[Hunter's Mark 1]</buf> can now trigger an unlimited number of times per turn.",
+                  "SkillIcon": "Icon_skill_passive_5022",
+                  "icon": "Icon_skill_passive_5022"
+                }
+              },
+              {
+                "MinimumSum": "16",
+                "PassiveSkill": {
+                  "ID": "301236",
+                  "name": "Hunter's Mark 4",
+                  "SpecificEffects": "At start of action, randomly gains <color=#F74848>1</color> unacquired <buf ID=900141>[Hunter's Boon]</buf> effect.",
+                  "SkillIcon": "Icon_skill_passive_5022",
+                  "icon": "Icon_skill_passive_5022"
+                }
+              }
+            ]
+          },
+          {
+            "name": "\u03b32",
+            "TypeComputing": "Gamma",
+            "ListAssembled": "",
+            "ListActivationEffects": [
+              {
+                "MinimumSum": "1",
+                "PassiveSkill": {
+                  "ID": "1010318641",
+                  "name": "Black Crow 1",
+                  "SpecificEffects": "When an enemy on the battlefield triggers <buf ID=1010318603>[Risk Liquidation]</buf>, gains <buf ID=1010318605>[Dividend Transfer]</buf>, stacking up to <color=#F74848>2</color> times. Can trigger <color=#F74848>1</color> time per turn.",
+                  "SkillIcon": "Icon_kassandra_talent",
+                  "icon": "Icon_kassandra_talent"
+                }
+              },
+              {
+                "MinimumSum": "4",
+                "PassiveSkill": {
+                  "ID": "300042",
+                  "name": "AP Optimization 4",
+                  "SpecificEffects": "AP Cap <color=#F74848>+1</color>.",
+                  "SkillIcon": "Icon_skill_passive_5004",
+                  "icon": "Icon_skill_passive_5004"
+                }
+              },
+              {
+                "MinimumSum": "7",
+                "PassiveSkill": {
+                  "ID": "300043",
+                  "name": "Power Innovation 3",
+                  "SpecificEffects": "When destroying a target, additionally restores <color=#F74848>1</color> AP after combat. Can trigger up to <color=#F74848>2</color> times per turn.",
+                  "SkillIcon": "Icon_skill_passive_5006",
+                  "icon": "Icon_skill_passive_5006"
+                }
+              },
+              {
+                "MinimumSum": "10",
+                "PassiveSkill": {
+                  "ID": "1010318644",
+                  "name": "Black Crow 2",
+                  "SpecificEffects": "When an enemy on the battlefield triggers <buf ID=1010318603>[Risk Liquidation]</buf>, restores <color=#F74848>1</color> AP. Can trigger up to <color=#F74848>2</color> times per turn.",
+                  "SkillIcon": "Icon_kassandra_talent",
+                  "icon": "Icon_kassandra_talent"
+                }
+              },
+              {
+                "MinimumSum": "13",
+                "PassiveSkill": {
+                  "ID": "1010318645",
+                  "name": "Black Crow 3",
+                  "SpecificEffects": "When carrying <color=#F74848>3</color> or more stacks of <buf ID=1010318604>[Winning Chip]</buf>, Movement <color=#F74848>+1</color>.",
+                  "SkillIcon": "Icon_kassandra_talent",
+                  "icon": "Icon_kassandra_talent"
+                }
+              },
+              {
+                "MinimumSum": "16",
+                "PassiveSkill": {
+                  "ID": "1010318646",
+                  "name": "Black Crow 4",
+                  "SpecificEffects": "When attacking with a Sniper Rifle, for each <color=#F74848>1</color> debuff the target carries, Crit Rate and Final DMG increase by <color=#F74848>2.5%</color>, up to <color=#F74848>20%</color>.",
+                  "SkillIcon": "Icon_kassandra_talent",
+                  "icon": "Icon_kassandra_talent"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "biomimetic_computer_data": [
+        {
+          "ID": "1010318600",
+          "UnitType": "6",
+          "icon": "Icon_pilotclass_003_l",
+          "skill3": "300001",
+          "skill": {
+            "ID": "300001",
+            "name": "Sniper Warfare 1",
+            "SpecificEffects": "After destroying the target, triggers <buf ID=900004>[Re-ATK]</buf>. Can trigger up to <color=#F74848>2</color> times per turn. Unable to move before attacking.",
+            "SkillIcon": "Icon_skill_passive_5008",
+            "icon": "Icon_skill_passive_5008"
+          }
+        },
+        {
+          "ID": "1010318601",
+          "UnitType": "5",
+          "icon": "Icon_zoneskill_0003"
+        },
+        {
+          "ID": "1010318602",
+          "UnitType": "5",
+          "icon": "Icon_zoneskill_0001"
+        },
+        {
+          "ID": "1010318603",
+          "UnitType": "5",
+          "icon": "Icon_zoneskill_0003"
+        },
+        {
+          "ID": "1010318604",
+          "UnitType": "5",
+          "icon": "Icon_zoneskill_0002"
+        },
+        {
+          "ID": "1010318605",
+          "UnitType": "5",
+          "icon": "Icon_zoneskill_0003"
+        },
+        {
+          "ID": "1010318606",
+          "UnitType": "5",
+          "icon": "Icon_zoneskill_0003"
+        },
+        {
+          "ID": "1010318607",
+          "UnitType": "5",
+          "icon": "Icon_zoneskill_0003"
+        },
+        {
+          "ID": "1010318608",
+          "UnitType": "1",
+          "icon": "Icon_zoneskill_0001"
+        },
+        {
+          "ID": "1010318609",
+          "UnitType": "1",
+          "icon": "Icon_zoneskill_0002"
+        },
+        {
+          "ID": "1010318610",
+          "UnitType": "1",
+          "icon": "Icon_zoneskill_0004"
+        },
+        {
+          "ID": "1010318611",
+          "UnitType": "1",
+          "icon": "Icon_zoneskill_0005"
+        },
+        {
+          "ID": "1010318612",
+          "UnitType": "0",
+          "skill": {
+            "ID": "1010318602",
+            "name": "Reverse Offset",
+            "SpecificEffects": "When in combat from actively attacking with a Sniper Rifle, converts <color=#F74848>1</color> dispellable buff on the target into a random debuff, lasting for <color=#F74848>2</color> turns. On a critical hit, converts <color=#F74848>1</color> more. Can trigger up to <color=#F74848>2</color> times per turn.",
+            "SkillIcon": "Icon_skill_passive_5115",
+            "icon": "Icon_skill_passive_5115"
+          }
+        },
+        {
+          "ID": "1010318613",
+          "UnitType": "0",
+          "skill": {
+            "ID": "1010318603",
+            "name": "Additional Order",
+            "describe": "Uses a Sniper Rifle to attack a target, dealing <color=#F74848>1.2x</color> DMG. If carrying <color=#F74848>2</color> or more stacks of <buf ID=1010318604>[Winning Chip]</buf> and the attack hits, immediately triggers <buf ID=1010318603>[Risk Liquidation]</buf> <color=#F74848>1</color> time.",
+            "SkillIcon": "Icon_skill_main_1135",
+            "icon": "Icon_skill_main_1135",
+            "Ap": "3",
+            "type": "EquipmentSkill"
+          }
+        },
+        {
+          "ID": "1010318614",
+          "UnitType": "0",
+          "skill": {
+            "ID": "1010318604",
+            "name": "First-Mover Advantage",
+            "SpecificEffects": "At the start of battle, allies in the same squad gain <buf ID=5007072>[Primed]</buf>, lasting for <color=#F74848>1</color> turn.",
+            "SkillIcon": "Icon_skill_passive_5103",
+            "icon": "Icon_skill_passive_5103"
+          }
+        },
+        {
+          "ID": "1010318615",
+          "UnitType": "0",
+          "skill": {
+            "ID": "1010318605",
+            "name": "Monopoly Code",
+            "SpecificEffects": "When in combat from actively attacking with a Sniper Rifle, if the target is a Boss, consumes <color=#F74848>1</color> PP to inflict <buf ID=7101209>[DMG Down V]</buf> and <buf ID=1010318607>[Trap Contract]</buf> on it before attacking, lasting for <color=#F74848>1</color> turn. Can trigger <color=#F74848>1</color> time per turn. Can hold up to <color=#F74848>2</color> PP per battle.",
+            "SkillIcon": "Icon_kassandra_pp",
+            "icon": "Icon_kassandra_pp",
+            "resource": "PP"
+          }
+        },
+        {
+          "ID": "1010318616",
+          "UnitType": "0",
+          "skill": {
+            "ID": "1010318606",
+            "name": "Strategic Armament",
+            "describe": "Immediately gains <color=#F74848>2</color> AP and equips <buf ID=1010318606>[Harassment Round]</buf>. Can continue to act with full Movement.",
+            "SkillIcon": "Icon_kassandra_order",
+            "icon": "Icon_kassandra_order",
+            "Ap": "0",
+            "CD": "2",
+            "type": "Order"
+          }
+        },
+        {
+          "ID": "1010318617",
+          "UnitType": "0",
+          "skill": {
+            "ID": "1010318607",
+            "name": "Breach Compensation",
+            "SpecificEffects": "After an enemy within Sniper Rifle range is actively attacked, if <buf ID=1010318603>[Risk Liquidation]</buf> is triggered and both of own Arms are intact, attacks that enemy with a Sniper Rifle, dealing <color=#F74848>0.6x</color> DMG. Prioritizes the part targeted by the active attack and ignores all DMG reduction effects. Can trigger up to <color=#F74848>2</color> times per turn.",
+            "SkillIcon": "Icon_skill_passive_5141",
+            "icon": "Icon_skill_passive_5141"
+          }
+        },
+        {
+          "ID": "1010318618",
+          "UnitType": "0",
+          "skill": {
+            "ID": "1010318608",
+            "name": "Final Echo of Strife",
+            "describe": "Uses a Sniper Rifle to attack a target, dealing <color=#F74848>1.8x</color> DMG. For each <color=#F74848>1</color> stack of <buf ID=1010318604>[Winning Chip]</buf> carried, Final DMG, Crit Rate and Crit DMG increase by <color=#F74848>6%</color>, up to <color=#F74848>30%</color>.",
+            "SkillIcon": "Icon_kassandra_strife",
+            "icon": "Icon_kassandra_strife",
+            "Ap": "4",
+            "type": "EquipmentSkill"
+          }
+        },
+        {
+          "ID": "1010318619",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318620",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318621",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318622",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318623",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318624",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318625",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318626",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318627",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318628",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318629",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318630",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318631",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318632",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318633",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318634",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318635",
+          "UnitType": "2",
+          "icon": "3-1"
+        },
+        {
+          "ID": "1010318636",
+          "UnitType": "0",
+          "skill": {
+            "ID": "1010318601",
+            "name": "Disarming Shot",
+            "describe": "Uses a Sniper Rifle to attack a target <color=#F74848>2</color> times, dealing <color=#F74848>2x0.55x</color> DMG. After combat, inflicts <buf ID=1004021>[Weapon Inhibition]</buf>, <buf ID=1004061>[Code Inhibition]</buf> or <buf ID=7101508>[Movement Inhibition II]</buf> on the target based on the parts hit (Arms, Body or Legs), lasting for <color=#F74848>1</color> turn.",
+            "SkillIcon": "Icon_skill_main_1117",
+            "icon": "Icon_skill_main_1117",
+            "Ap": "2",
+            "type": "EquipmentSkill"
+          }
+        }
+      ],
+      "AllowedMechaDriveList_DriveAllowedList": "Light",
+      "AlternateSkins": "",
+      "Introduction": "",
+      "stats": {},
+      "version": "4.1"
+    },
+    {
       "ID": "10103141",
       "PilotName": "Kelly",
       "PortraitHeroIcon": "Pilot_10103141A_half",

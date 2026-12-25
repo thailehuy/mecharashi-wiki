@@ -3571,6 +3571,15 @@
    ]
   },
   {
+   "name": "Clause",
+   "effect": "Triggers <buf ID=1010318603>[Risk Liquidation]</buf> at <color=#F74848>10</color> stacks. Stacks up to <color=#F74848>20</color> times.",
+   "kind": "other",
+   "carriers": [],
+   "ids": [
+    "1010318602"
+   ]
+  },
+  {
    "name": "Cleave",
    "effect": "Uses a Polearm to attack all targets within an I-shaped (3x1-tile) or L-shaped (3x1-tile) area ahead, dealing <color=#F74848>0.4x</color> AoE DMG.",
    "kind": "other",
@@ -6464,6 +6473,26 @@
    ]
   },
   {
+   "name": "Dividend Transfer",
+   "effect": "After actively attacking, can trigger <buf ID=900004>[Re-ATK]</buf>, and can move <color=#F74848>2</color> tiles before attacking. Removes <color=#F74848>1</color> stack after triggering. Stacks up to <color=#F74848>2</color> times. Can trigger <color=#F74848>1</color> time per turn.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Kassandra",
+     "s": [
+      {
+       "k": "Neural Drive γ2",
+       "n": "Black Crow 1"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "1010318605"
+   ]
+  },
+  {
    "name": "DMG Dealt UP VIII",
    "effect": "DMG Dealt +80%.",
    "boss": true,
@@ -6603,6 +6632,27 @@
    ],
    "ids": [
     "boss-dmg-down-iii"
+   ],
+   "fam": "dmg down"
+  },
+  {
+   "name": "DMG Down V",
+   "effect": "DMG Dealt -30%.",
+   "kind": "debuff",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Kassandra",
+     "s": [
+      {
+       "k": "Neural Link",
+       "n": "Monopoly Code"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "7101209"
    ],
    "fam": "dmg down"
   },
@@ -12000,6 +12050,15 @@
    ]
   },
   {
+   "name": "Harassment Round",
+   "effect": "After actively attacking with a Sniper Rifle, inflicts <buf ID=7101505>[Crash]</buf> on the target, lasting for <color=#F74848>1</color> turn. Removed after triggering.",
+   "kind": "other",
+   "carriers": [],
+   "ids": [
+    "1010318606"
+   ]
+  },
+  {
    "name": "Hawk Rush",
    "effect": "When attacking with two weapons, DMG <color=#F74848>+5%</color>. Can stack up to <color=#F74848>4</color> times.",
    "kind": "buff",
@@ -12814,6 +12873,20 @@
     },
     {
      "t": "pilot",
+     "u": "Kassandra",
+     "s": [
+      {
+       "k": "Neural Drive γ1",
+       "n": "Hunter's Mark 1"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Hunter's Mark 4"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
      "u": "Veronica",
      "s": [
       {
@@ -12849,6 +12922,16 @@
     {
      "t": "pilot",
      "u": "Bertha",
+     "s": [
+      {
+       "k": "Neural Drive γ1",
+       "n": "Hunter's Mark 3"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
+     "u": "Kassandra",
      "s": [
       {
        "k": "Neural Drive γ1",
@@ -17317,6 +17400,26 @@
    ]
   },
   {
+   "name": "Non-Percentage-Based Fixed DMG",
+   "effect": "Fixed DMG that is not based on HP Percentage.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "st",
+     "u": "Argus",
+     "s": [
+      {
+       "k": "Module",
+       "n": "Rout Module"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "900176"
+   ]
+  },
+  {
    "name": "Nullify Buff",
    "effect": "Immune to the next buff. One stack is removed upon triggering. Stacks up to 10 times.",
    "boss": true,
@@ -19037,6 +19140,16 @@
       {
        "k": "Neural Link",
        "n": "Instigate"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
+     "u": "Kassandra",
+     "s": [
+      {
+       "k": "Neural Link",
+       "n": "First-Mover Advantage"
       }
      ]
     }
@@ -21300,6 +21413,24 @@
     },
     {
      "t": "pilot",
+     "u": "Kassandra",
+     "s": [
+      {
+       "k": "Neural Link",
+       "n": "Sniper Warfare 1"
+      },
+      {
+       "k": "Neural Drive β",
+       "n": "Sniper Warfare 3"
+      },
+      {
+       "k": "Neural Drive γ1",
+       "n": "Sniper Warfare 4"
+      }
+     ]
+    },
+    {
+     "t": "pilot",
      "u": "Kelly",
      "s": [
       {
@@ -23346,6 +23477,38 @@
    ],
    "ids": [
     "boss-risk-it-all"
+   ]
+  },
+  {
+   "name": "Risk Liquidation",
+   "effect": "All parts hit by the active attack take a combined total of <buf ID=900017>[Fixed DMG]</buf> equal to <color=#F74848>4x</color> Weapon ATK. Parts destroyed this way count as destroyed by the attacker. If every part hit by the active attack is already destroyed, deals the <buf ID=900017>[Fixed DMG]</buf> to the remaining intact parts instead.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Kassandra",
+     "s": [
+      {
+       "k": "Talent",
+       "n": "Armament Rhapsody"
+      },
+      {
+       "k": "Neural Link",
+       "n": "Breach Compensation"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Black Crow 1"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Black Crow 2"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "1010318603"
    ]
   },
   {
@@ -27296,6 +27459,26 @@
    ]
   },
   {
+   "name": "Trap Contract",
+   "effect": "<buf ID=900176>[Non-Percentage-Based Fixed DMG]</buf> taken increases by <color=#F74848>15%</color>, lasting for <color=#F74848>1</color> turn.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Kassandra",
+     "s": [
+      {
+       "k": "Neural Link",
+       "n": "Monopoly Code"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "1010318607"
+   ]
+  },
+  {
    "name": "Turbulent Disruption",
    "effect": "When dealing damage with an active attack, inflicts [Crash] on self after combat, lasting for 1 turn.",
    "boss": true,
@@ -27949,6 +28132,26 @@
    ],
    "ids": [
     "6012449"
+   ]
+  },
+  {
+   "name": "Unilateral Agreement",
+   "effect": "Each time a debuff is successfully inflicted on an enemy, that enemy gains <color=#F74848>1</color> stack of <buf ID=1010318602>[Clause]</buf>. If an enemy carrying <color=#F74848>10</color> or more stacks of <buf ID=1010318602>[Clause]</buf> is actively attacked and hit, <buf ID=1010318603>[Risk Liquidation]</buf> is triggered after combat and <color=#F74848>10</color> stacks of <buf ID=1010318602>[Clause]</buf> are removed. <buf ID=1010318602>[Clause]</buf> stacks up to <color=#F74848>20</color> times.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Kassandra",
+     "s": [
+      {
+       "k": "Talent",
+       "n": "Armament Rhapsody"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "1010318601"
    ]
   },
   {
@@ -28953,6 +29156,30 @@
    ],
    "ids": [
     "900047"
+   ]
+  },
+  {
+   "name": "Winning Chip",
+   "effect": "Sniper Rifle normal attacks and Sniper Rifle active attack skills activated in the Bionic Computer can use <buf ID=900014>[Aiming]</buf>. Each stack increases Sniper Rifle DMG and Crit Rate by <color=#F74848>5%</color>. Stacks up to <color=#F74848>7</color> times.",
+   "kind": "other",
+   "carriers": [
+    {
+     "t": "pilot",
+     "u": "Kassandra",
+     "s": [
+      {
+       "k": "Talent",
+       "n": "Armament Rhapsody"
+      },
+      {
+       "k": "Neural Drive γ2",
+       "n": "Black Crow 3"
+      }
+     ]
+    }
+   ],
+   "ids": [
+    "1010318604"
    ]
   },
   {
