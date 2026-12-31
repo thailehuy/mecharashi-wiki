@@ -269,8 +269,8 @@ pilot only needs its own γ partitions, `<pilotID>-gamma1` and
 - `skins`: variant tokens of `data/unlisted/mechs/Skins/<Type>/Img_Skin_<wap-id>_<variant>.png`.
   To find and add a new skin: the CN skin list is `ConfigDataWapPaintingPlanInfo` in
   `mined/cn/out/stats.db` (rows whose `PaintingPanelPictureResource` is `Img_Skin_wap…`).
-  The art is all in the client install's `ui_uiimages_uiskinreward_abs.b`, not the
-  cache. Export it with `python scripts/extract_skin.py <wap>_<variant> --type <Type>`
+  The art is all in `ui_uiimages_uiskinreward_abs.b` (the newest copy: the client
+  install's or the download cache's). Export it with `python scripts/extract_skin.py <wap>_<variant> --type <Type>`
   (`--list` shows every skin in the bundle). Armament Kits have their own wap id
   (Ranger's Undaunted Spirit is `wap3132`), so save them under the base ST's id with
   `--as <base-wap>_S<n>`. The kit's base ST is in `ConfigDataWapTemplateInfo`, found by
