@@ -509,6 +509,7 @@ Pages.sts = {
             (/^C?L$/.test(MECH_AVAILABILITY[m.name] || '')
               ? '<div class="cn-warning">Limited STs cannot be made into modules</div>'
               : '') +
+            ModuleLabel.glossaryHtml() +
             '<div class="detail-talents">' + moduleCards + '</div>' +
           '</div>' +
           (hiddenCards ? (
