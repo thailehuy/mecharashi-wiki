@@ -103,18 +103,17 @@ def bash():
     sys.exit('bash not found (set BASH to Git Bash)')
 
 
-def pipeline(kind, *args):
-    subprocess.run([bash(), './pipeline.sh', *kind.flag, *args], cwd=PIPELINE_DIR, check=True)
+def pipeline(kind, *args, **env):
+    subprocess.run([bash(), './pipeline.sh', *kind.flag, *args], cwd=PIPELINE_DIR, check=True, env={**os.environ, **env})
 
 
-def client_pools(kind, client):
-    """The mapped pools (wap or pilot id -> pool key) the client's bundles have, and its pool keys without one."""
+def client_pools(kind, client, cache):
+    """The mapped pools (wap or pilot id -> pool key) the client's bundles have (with `cache`, also the ones the game
+    downloaded since it was installed), and its pool keys without one."""
     if not os.path.exists(os.path.join(PIPELINE_DIR, 'settings.local.json')):
         subprocess.run([sys.executable, 'make-settings.py'], cwd=PIPELINE_DIR, check=True)
     pipeline(kind, 'sync')
-    extra = []
-    if kind.name == 'pilot':
-        extra = ['--kind', 'pilot'] + (['--cache', CACHES[client]] if os.path.isdir(CACHES[client]) else [])
+    extra = ['--kind', kind.name] + (['--cache', CACHES[client]] if cache and os.path.isdir(CACHES[client]) else [])
     r = subprocess.run([sys.executable, 'scripts/export-gacha-prefab.py', *extra, '--settings', 'settings.local.json',
                         '--bundles', BUNDLES[client], '--list'], cwd=PIPELINE_DIR, check=True,
                        capture_output=True, encoding='utf-8', env={**os.environ, 'PYTHONIOENCODING': 'utf8'})
@@ -162,14 +161,18 @@ def new_only(kind):
     path = os.path.join(OUT_DIR, kind.rel('manifest.json'))
     have = {row[kind.key]: row for row in json.load(open(path, encoding='utf-8'))} if os.path.exists(path) else {}
     todo = {}  # wap / pilot id -> client to build it from
+    cached = set()  # new mechs whose pool only the download cache has; the others are built from the install
     for client in ('global', 'cn'):
         if not os.path.isdir(BUNDLES[client]):
             print(f'{label}: no {client} client at {BUNDLES[client]}, skipped')
             continue
-        mapped, unmapped = client_pools(kind, client)
+        mapped, unmapped = client_pools(kind, client, cache=True)
+        installed = client_pools(kind, client, cache=False)[0] if kind.name == 'mech' else mapped
         for key in mapped:
             if key not in todo and (key not in have or (client == 'global' and have[key]['client'] == 'cn')):
                 todo[key] = client
+                if key not in installed:
+                    cached.add(key)
         for pool in unmapped:
             if pool not in kind.skip:
                 print(f'{label}: {client} pool prefab {kind.prefab.format(pool)} has no {kind.key}: if it is a new '
@@ -181,7 +184,9 @@ def new_only(kind):
         keys = sorted(k for k, c in todo.items() if c == client)
         if keys:
             print(f'{label}: building {client} pools {" ".join(keys)}', flush=True)
-            pipeline(kind, 'export', client, *keys)
+            for group, env in (([k for k in keys if k not in cached], {}), ([k for k in keys if k in cached], {'MECH_CACHE': '1'})):
+                if group:
+                    pipeline(kind, 'export', client, *group, **env)
             pipeline(kind, 'build', client, *keys)
     pipeline(kind, 'stage')
 

@@ -62,6 +62,9 @@ class Bundles:
     def __init__(self, paths=None):
         if paths is None:
             names = {os.path.basename(p) for pat in BUNDLES for p in glob.glob(os.path.join(BUNDLE_DIR, pat))}
+            # A new patch's art bundles may only be in the download cache (a folder per bundle, without its extension).
+            names |= {os.path.basename(p) + os.path.splitext(pat)[1] for pat in BUNDLES
+                      for p in glob.glob(os.path.join(CACHE_DIR, os.path.splitext(pat)[0]))}
             paths = [newest(n) for n in sorted(names)]
         env = UnityPy.load(*paths)
         self.cabs = {}
