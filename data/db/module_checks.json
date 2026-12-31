@@ -1,0 +1,394 @@
+{
+ "4032": {"name": "Cutter Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [403211, 403221, 403231, 403241]}]},
+ "4030": {"name": "Blade Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [403011, 403021, 403031, 403041]}]},
+ "4029": {"name": "Chainsaw Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [402911, 402921, 402931, 402941]}]},
+ "4028": {"name": "Flamethrower Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [402811, 402821, 402831, 402841]}]},
+ "4025": {"name": "Anti-Tactical Mod", "checks": [
+  {"when": "When hit by an AoE Code + Attack skill", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": 32, "attacks": ["AoE Code + Attack skill"], "levels": ["1", "2", "3", "4"], "buffs": [402511, 402521, 402531, 402541]}]},
+ "4024": {"name": "Anti-Sniper Mod", "checks": [
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [402411, 402421, 402431, 402441]}]},
+ "4023": {"name": "Anti-Melee Mod", "checks": [
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [402311, 402321, 402331, 402341]}]},
+ "4022": {"name": "Anti-Assault Mod", "checks": [
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [402211, 402221, 402231, 402241]}]},
+ "4020": {"name": "Rail Gun Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [402011, 402021, 402031, 402041]}]},
+ "4019": {"name": "Rocket Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [401911, 401921, 401931, 401941]}]},
+ "4018": {"name": "ML Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [401811, 401821, 401831, 401841]}]},
+ "4017": {"name": "Light Rifle Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [401711, 401721, 401731, 401741]}]},
+ "4016": {"name": "Sniper Rifle Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [401611, 401621, 401631, 401641]}]},
+ "4015": {"name": "HMG Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [401511, 401521, 401531, 401541]}]},
+ "4014": {"name": "MG Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [401411, 401421, 401431, 401441]}]},
+ "4013": {"name": "Shotgun Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [401311, 401321, 401331, 401341]}]},
+ "4012": {"name": "Polearm Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [401211, 401221, 401231, 401241]}]},
+ "4011": {"name": "Knuckle Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [401111, 401121, 401131, 401141]}]},
+ "4010": {"name": "PB Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [401011, 401021, 401031, 401041]}]},
+ "4007": {"name": "DMG Taken Mod", "checks": [
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [400711, 400721, 400731, 400741]}]},
+ "4003": {"name": "Crit DMG Mod", "checks": [
+  {"when": "Any attack", "effect": "ActorCriticalDamageAdd", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [400311, 400321, 400331, 400341]}]},
+ "3044": {"name": "Bulwark Array Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "nearby", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "trigger": ["0x40"]}, "levels": ["8"], "buffs": [7100306]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any"}, "levels": ["8"], "buffs": [7100306]}]},
+ "3043": {"name": "Crit Lock Mod", "checks": [
+  {"when": "Main attack only", "effect": "SkillAttackMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "stage": ["first"], "also": ["ActiveSkillNeedAimAction"], "levels": ["8"], "buffs": [304386]}]},
+ "3038": {"name": "Opportunist Mod", "checks": [
+  {"when": "In combat", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "also": ["HpPercentCompare2Target"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [303811, 303821, 303831, 303841, 303851, 303861, 303871, 303881]},
+  {"when": "Attacking, but not actively (retaliation, link, extra strikes)", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 2097600, "attacks": ["retaliation", "link", "extra", "extra AoE"], "also": ["HpPercentCompare2Target"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [303812, 303822, 303832, 303842, 303852, 303862, 303872, 303882]}]},
+ "3030": {"name": "Bastion Mod", "checks": [
+  {"when": "Attacking with two weapons at once", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 606208, "attacks": ["double shoulder", "double hand", "double weapons"], "also": ["any:WeaponEquipSlotTypeWithWeaponBetweenIsEquip"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [303011, 303021, 303031, 303041, 303051, 303061, 303071, 303081]}]},
+ "3026": {"name": "Integration Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["HpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [302611, 302621, 302631, 302641, 302651, 302661, 302671, 302681]}]},
+ "3025": {"name": "Safeguard Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["NearbyFriendlyCount"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [302511, 302521, 302531, 302541, 302551, 302561, 302571, 302581]},
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["NearbyFriendlyCount"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [302511, 302521, 302531, 302541, 302551, 302561, 302571, 302581]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "aura", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [302584]},
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "aura", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [302584]}]},
+ "3021": {"name": "Matrix Mod", "checks": [
+  {"when": "When hit by an AoE Code + Attack skill", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": 32, "attacks": ["AoE Code + Attack skill"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [302111, 302121, 302131, 302141, 302151, 302161, 302171, 302181]},
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [302112, 302122, 302132, 302142, 302152, 302162, 302172, 302182]}]},
+ "3020": {"name": "Defender Mod", "checks": [
+  {"when": "When an enemy initiates combat on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": 259, "attacks": ["normal", "Attack skill", "extra"], "also": ["CurrBattleCampType", "TargetCanCounterAttack"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [302011, 302021, 302031, 302041, 302051, 302061, 302071, 302081]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "When an enemy initiates combat on it", "mask": 259, "attacks": ["normal", "Attack skill", "extra"], "also": ["CurrBattleCampType", "TargetCanCounterAttack"], "trigger": ["0x4000"]}, "levels": ["8"], "buffs": [302084]}]},
+ "3018": {"name": "Poke Mod", "checks": [
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["NearbyEnemyCount"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [301811, 301821, 301831, 301841, 301851, 301861, 301871, 301881]}]},
+ "3017": {"name": "Aim Afar Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["NearbyEnemyCount"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [301711, 301721, 301731, 301741, 301751, 301761, 301771, 301781]}]},
+ "3016": {"name": "Flawless Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 2359783, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "retaliation", "link", "extra", "multi-target", "extra AoE"], "also": ["HpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [301611, 301621, 301631, 301641, 301651, 301661, 301671, 301681]},
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": 2359783, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "retaliation", "link", "extra", "multi-target", "extra AoE"], "also": ["HpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [301613, 301623, 301633, 301643, 301653, 301663, 301673, 301683]}]},
+ "3015": {"name": "Adaptive Mod", "checks": [
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["HpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [301511, 301521, 301531, 301541, 301551, 301561, 301571, 301581]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["HpPercent"], "levels": ["8"], "buffs": [301583]}]},
+ "3014": {"name": "Fortitude Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["HpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [301411, 301421, 301431, 301441, 301451, 301461, 301471, 301481]}]},
+ "3013": {"name": "Retaliation Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["any:AttackStage", "any:SkillGroup"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [301311, 301321, 301331, 301341, 301351, 301361, 301371, 301381]}]},
+ "3012": {"name": "Vigilant Mod", "checks": [
+  {"when": "Vigilant Shot only", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "stage": ["vigilant shot"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [301212, 301222, 301232, 301242, 301252, 301262, 301272, 301282]}]},
+ "3011": {"name": "Link Mod", "checks": [
+  {"when": "Link attacks only", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "stage": ["link"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [301112, 301122, 301132, 301142, 301152, 301162, 301172, 301182]}]},
+ "3010": {"name": "Combo Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["ExtraMoveOrActionChance"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [301012, 301022, 301032, 301042, 301052, 301062, 301072, 301082]}]},
+ "3009": {"name": "Fortification Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300911, 300921, 300931, 300941, 300951, 300961, 300971, 300981]}]},
+ "3008": {"name": "Crusher Mod", "checks": [
+  {"when": "Initiating combat", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 259, "attacks": ["normal", "Attack skill", "extra"], "also": ["ContainsBufCategory"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300811, 300821, 300831, 300841, 300851, 300861, 300871, 300881]},
+  {"when": "Using an AoE Code + Attack skill", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": 32, "attacks": ["AoE Code + Attack skill"], "also": ["ContainsBufCategory"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300814, 300824, 300834, 300844, 300854, 300864, 300874, 300885]}]},
+ "3007": {"name": "Breaker Mod", "checks": [
+  {"when": "Using an AoE Code + Attack skill", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 32, "attacks": ["AoE Code + Attack skill"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300712, 300722, 300732, 300742, 300752, 300762, 300772, 300782]}]},
+ "3006": {"name": "Accumulator Mod", "checks": [
+  {"when": "Actively attacking", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["CurrExecActiveSkillCanBeATriggerSrc", "MoveDistance"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300611, 300621, 300631, 300641, 300651, 300661, 300671, 300681]}]},
+ "3005": {"name": "Kinetic Mod", "checks": [
+  {"when": "Initiating combat", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 259, "attacks": ["normal", "Attack skill", "extra"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300511, 300521, 300531, 300541, 300551, 300561, 300571, 300581]}]},
+ "3004": {"name": "Matching Mod", "checks": [
+  {"when": "In combat", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "also": ["TargetCanCounterAttack"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300412, 300422, 300432, 300442, 300452, 300462, 300472, 300482]}]},
+ "3003": {"name": "Suppression Mod", "checks": [
+  {"when": "Initiating combat", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 259, "attacks": ["normal", "Attack skill", "extra"], "also": ["TargetCanCounterAttack"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300311, 300321, 300331, 300341, 300351, 300361, 300371, 300381]}]},
+ "3002": {"name": "Execution Mod", "checks": [
+  {"when": "Any attack", "effect": "DefenderActorWapBodyDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["WapPartHpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300212, 300222, 300232, 300242, 300252, 300262, 300272, 300282]},
+  {"when": "Any attack", "effect": "DefenderActorWapLeftArmDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["WapPartHpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300213, 300223, 300233, 300243, 300253, 300263, 300273, 300283]},
+  {"when": "Any attack", "effect": "DefenderActorWapRightArmDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["WapPartHpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300214, 300224, 300234, 300244, 300254, 300264, 300274, 300284]},
+  {"when": "Any attack", "effect": "DefenderActorWapLegDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["WapPartHpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300215, 300225, 300235, 300245, 300255, 300265, 300275, 300285]},
+  {"when": "Any attack", "effect": "DefenderActorWapEntiretyDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["WapPartHpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300216, 300226, 300236, 300246, 300256, 300266, 300276, 300286]},
+  {"when": "Any attack", "effect": "AttackerPursuit", "side": "extra", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "also": ["ActiveSkillAttackEffect"], "trigger": ["0x200"]}, "levels": ["8"], "buffs": [300288]}]},
+ "3001": {"name": "Surmount Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["TargetHpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [300111, 300121, 300131, 300141, 300151, 300161, 300171, 300181]},
+  {"when": "Any attack", "effect": "AttackerPursuit", "side": "extra", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "also": ["ActiveSkillAttackEffect"], "trigger": ["0x200"]}, "levels": ["8"], "buffs": [300184]}]},
+ "2081": {"name": "Deathmark Module", "checks": [
+  {"when": "Main attack only", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "stage": ["first"], "also": ["ActiveSkillApCost", "CurrExecActiveSkillCanBeATriggerSrc"], "levels": ["1", "2", "3", "4"], "buffs": [208114, 208113, 208112, 208111, 208124, 208123, 208122, 208121, 208134, 208133, 208132, 208131, 208144, 208143, 208142, 208141]}]},
+ "2082": {"name": "Abyssal Link", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [208211, 208221, 208231, 208241]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "also": ["TerrainEffectCreatedDuringOwnerAction"], "trigger": ["0x10"]}, "levels": ["1", "2", "3", "4"], "buffs": [208213, 208223, 208233, 208243]}]},
+ "2084": {"name": "Thousand Echo Array", "checks": [
+  {"when": "Actively attacking", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "levels": ["1", "2", "3", "4"], "buffs": [208411, 208421, 208431, 208441]}]},
+ "2085": {"name": "Hundred-Eye Spectral System", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [208511, 208521, 208531, 208541]},
+  {"when": "Main attack, Re-ATK, pursuit, extra strikes and combo only", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "stage": ["first", "attack again", "pursuit", "extra", "combo"], "also": ["BufLevel"], "gain": {"when": "Initiating combat", "mask": 259, "attacks": ["normal", "Attack skill", "extra"], "trigger": ["0x10000000"]}, "levels": ["1", "2", "3", "4"], "buffs": [208513, 208523, 208533, 208543]}]},
+ "2080": {"name": "Frostedge Amplifier", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [208011, 208021, 208031, 208041]},
+  {"when": "Actively attacking", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["TargetLinearDistance"], "levels": ["1", "2", "3", "4"], "buffs": [208012, 208022, 208032, 208042]}]},
+ "2079": {"name": "Raptor Unit", "checks": [
+  {"when": "Actively attacking", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["AttackerEquipmentType", "WapPartRemainNums"], "levels": ["1", "2", "3", "4"], "buffs": [207913, 207923, 207933, 207943]},
+  {"when": "Actively attacking", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["AttackerEquipmentType", "BodyPartSizeType", "WapPartRemainNums"], "levels": ["1", "2", "3", "4"], "buffs": [207914, 207924, 207934, 207944]}]},
+ "2078": {"name": "Asynchronous Sensor", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [207811, 207812, 207821, 207822, 207831, 207832, 207841, 207842]}]},
+ "2077": {"name": "Roaring Frame", "checks": [
+  {"when": "Main attack, Re-ATK, pursuit and combo only", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "stage": ["first", "attack again", "pursuit", "combo"], "also": ["AttackerStandOrgGird", "CurrExecActiveSkillCanBeATriggerSrc"], "levels": ["1", "2", "3", "4"], "buffs": [207712, 207722, 207732, 207742]}]},
+ "2074": {"name": "Refraction Array", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [207411, 207421, 207431, 207441]}]},
+ "2073": {"name": "Doomsday Core", "checks": [
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["ContainsBufCategory"], "levels": ["1", "2", "3", "4"], "buffs": [207311, 207321, 207331, 207341]},
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["ContainsBufCategory"], "levels": ["1", "2", "3", "4"], "buffs": [207313, 207323, 207333, 207343]},
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [207314, 207324, 207334, 207344]}]},
+ "2072": {"name": "Deep Linker", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [207211, 207221, 207231, 207241]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any"}, "levels": ["1", "2", "3", "4"], "buffs": [207212, 207222, 207232, 207242]}]},
+ "2070": {"name": "Annihilation Drive", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Any attack", "mask": 2097639, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "retaliation", "link", "extra", "extra AoE"], "trigger": ["0x200"]}, "levels": ["1", "2", "3", "4"], "buffs": [207012, 207012, 207032, 207042]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "attacking ally", "mask": null, "attacks": "any", "gain": {"when": "Any attack", "mask": 2097639, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "retaliation", "link", "extra", "extra AoE"], "also": ["RelationShipBetweenSrcActorAndBufOwner"], "trigger": ["0x200", "0x40"]}, "levels": ["1", "2", "3", "4"], "buffs": [207015, 207025, 207035, 207045]}]},
+ "2069": {"name": "Tempered Frame", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["WeaponEquipSlotTypeWithWeaponEquip"], "levels": ["1", "2", "3", "4"], "buffs": [206911, 206921, 206931, 206941]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["WeaponEquipSlotTypeWithWeaponEquip", "any:WeaponEquipSlotTypeWithWeaponEquip"], "levels": ["1", "2", "3", "4"], "buffs": [206912, 206922, 206932, 206942]}]},
+ "2068": {"name": "Flame Chaser", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [206811, 206821, 206831, 206841]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "also": ["BufLevel", "MoveDistance"], "trigger": ["0x10", "0x40", "0x40"]}, "levels": ["1", "2", "3", "4"], "buffs": [206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843, 206813, 206823, 206833, 206843]}]},
+ "2061": {"name": "Eclipse Fire Core", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [206112, 206122, 206132, 206142]}]},
+ "2067": {"name": "Thorn Circuit", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["NearTargetCount"], "levels": ["1", "2", "3", "4"], "buffs": [206711, 206721, 206731, 206741]},
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["NearTargetCount"], "levels": ["1", "2", "3", "4"], "buffs": [206711, 206721, 206731, 206741]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [206712, 206722, 206732, 206742]}]},
+ "2062": {"name": "Genmon Magnetic Pole Engine \u00b7 Jing", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Link attack", "mask": 128, "attacks": ["link"], "trigger": ["0x80"]}, "levels": ["1", "2", "3", "4"], "buffs": [206212, 206222, 206232, 206242]}]},
+ "2059": {"name": "Codex System", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Actively attacking", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["AttackerEquipmentType"], "trigger": ["0x200"]}, "levels": ["1", "2", "3", "4"], "buffs": [205912, 205922, 205932, 205942]}]},
+ "2060": {"name": "Vector Beam Drive", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "also": ["BufSrcActorIsAttacker", "any:ActiveSkillHealEffectAsTarget", "any:SufferDamageType"], "trigger": ["0x200", "0x400"]}, "levels": ["1", "2", "3", "4"], "buffs": [206013, 206023, 206033, 206043]}]},
+ "2056": {"name": "Defier Unit", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "trigger": ["0x4000"]}, "levels": ["1", "2", "3", "4"], "buffs": [205613, 205623, 205633, 205643]}]},
+ "2055": {"name": "Nebula System", "checks": [
+  {"when": "Actively attacking: main attack only", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "stage": ["first"], "levels": ["1", "2", "3", "4"], "buffs": [205513, 205523, 205533, 205543]}]},
+ "2054": {"name": "Iron Rain Transmuter", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [205414, 205424, 205434, 205444]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "trigger": ["0x2000"]}, "levels": ["1", "2", "3", "4"], "buffs": [205413, 205423, 205433, 205443]}]},
+ "2053": {"name": "Delphi System", "checks": [
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "gain": {"when": "In combat", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "also": ["BufOwnerIsCurrSkillCaster"]}, "levels": ["1", "2", "3", "4"], "buffs": [205312, 205322, 205332, 205342]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "In combat", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"]}, "levels": ["1", "2", "3", "4"], "buffs": [205314, 205324, 205334, 205344]},
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "gain": {"when": "In combat", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "also": ["BufOwnerIsCurrSkillCaster", "BufOwnerIsCurrSkillTarget"]}, "levels": ["1", "2", "3", "4"], "buffs": [205312, 205322, 205332, 205342]}]},
+ "2052": {"name": "Sentinel Unit", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "target", "mask": null, "attacks": "any", "gain": {"when": "Repairing", "mask": 528, "attacks": ["repair", "ranged repair"], "also": ["RelationShipBetweenSrcActorAndBufOwner"], "trigger": ["0x2000", "0x40"]}, "levels": ["1", "2", "3", "4"], "buffs": [7100302, 7100302, 7100304, 7100306]}]},
+ "2051": {"name": "Flash Array", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "trigger": ["0x4"]}, "levels": ["1", "2", "3", "4"], "buffs": [205114, 205124, 205134, 205144]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "also": ["ActiveSkillAttackEffect", "AttackStage"], "trigger": ["0x200"]}, "levels": ["1", "2", "3", "4"], "buffs": [205114, 205124, 205134, 205144]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [205116, 205126, 205136, 205146]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "also": ["ActiveSkillAttackEffect", "BufLevel"], "trigger": ["0x2000"]}, "levels": ["1", "2", "3", "4"], "buffs": [205114, 205124, 205134, 205144]}]},
+ "2050": {"name": "Zanshin", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "also": ["SufferDamageType"], "trigger": ["0x400"]}, "levels": ["1", "2", "3", "4"], "buffs": [205013, 205023, 205033, 205043]}]},
+ "2049": {"name": "Hrodvitnir Unit", "checks": [
+  {"when": "Any attack", "effect": "AttackerPursuit", "side": "extra", "on": "self", "mask": null, "attacks": "any", "also": ["HpPercent"], "levels": ["1", "2", "3", "4"], "buffs": [204911, 204912, 204913, 204914, 204915, 204916, 204917, 204921, 204922, 204923, 204924, 204925, 204926, 204927, 204931, 204932, 204933, 204934, 204935, 204936, 204937, 204941, 204942, 204943, 204944, 204945]}]},
+ "2047": {"name": "Fireweaver Chip", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4"], "buffs": [204711, 204721, 204731, 204741]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType", "WeaponAmmoCount"], "levels": ["1", "2", "3", "4"], "buffs": [204712, 204722, 204723, 204732, 204733, 204742, 204743, 204744]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType", "any:WeaponAmmoCount"], "levels": ["1", "2", "3", "4"], "buffs": [204713, 204724, 204734, 204745]}]},
+ "2046": {"name": "Flame Core", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["ActiveSkillApCost"], "levels": ["1", "2", "3", "4"], "buffs": [204611, 204612, 204621, 204622, 204631, 204632, 204641, 204642]}]},
+ "2044": {"name": "Rad-Synchronizer", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any"}, "levels": ["1", "2", "3", "4"], "buffs": [204412, 204422, 204432, 204442]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Execution only", "mask": null, "attacks": "any", "stage": ["execution"]}, "levels": ["1", "2", "3", "4"], "buffs": [204412, 204422, 204432, 204442]}]},
+ "2042": {"name": "Immaculateur", "checks": [
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["PilotProfessionType", "TargetHitWapPartHpMaxOrMin"], "levels": ["1", "2", "3", "4"], "buffs": [204213, 204223, 204233, 204243]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["PilotProfessionType"], "levels": ["1", "2", "3", "4"], "buffs": [204212, 204222, 204232, 204242]}]},
+ "2041": {"name": "Auto-Adaptive Mod", "checks": [
+  {"when": "In combat", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "also": ["CurrExecActiveSkillCanBeATriggerSrc", "any:TargetType", "any:WapPartRemainNums"], "levels": ["1", "2", "3", "4"], "buffs": [204111, 204121, 204131, 204141]}]},
+ "2040": {"name": "Lumiflow Lidar", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [204011, 204021, 204031, 204041]}]},
+ "2036": {"name": "Supercomputer Type-R", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Actively attacking", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["BufOwnerIsCurrSkillCaster"]}, "levels": ["1", "2", "3", "4"], "buffs": [203612, 203622, 203632, 203642]}]},
+ "2035": {"name": "Cavalry System", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["SetupWeaponCount"], "levels": ["1", "2", "3", "4"], "buffs": [203511, 203521, 203531, 203541]}]},
+ "2033": {"name": "Triangular Frame", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["StandOnTerrainEffect"], "levels": ["1", "2", "3", "4"], "buffs": [203311, 203321, 203331, 203341]},
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["StandOnTerrainEffect"], "levels": ["1", "2", "3", "4"], "buffs": [203311, 203321, 203331, 203341]}]},
+ "2031": {"name": "M-SWIR Scope", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Initiating combat", "mask": 259, "attacks": ["normal", "Attack skill", "extra"], "also": ["ExtraMoveOrActionChance"], "trigger": ["0x200", "0x10"]}, "levels": ["1", "2", "3", "4"], "buffs": [203113, 203123, 203133, 203143]}]},
+ "2025": {"name": "Garm Unit", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["CurrBattleCampType"], "levels": ["1", "2", "3", "4"], "buffs": [202511, 202521, 202531, 202541]}]},
+ "2024": {"name": "Energy Booster", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [202411, 202421, 202431, 202441]}]},
+ "2023": {"name": "Turbo Booster", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4"], "buffs": [202311, 202321, 202331, 202341]}]},
+ "2020": {"name": "Enlightenment Core", "checks": [
+  {"when": "Actively attacking, except extra strikes", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 39, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill"], "also": ["ActiveSkillApCost"], "levels": ["1", "2", "3", "4"], "buffs": [202011, 202021, 202023, 202031, 202033, 202041, 202043]}]},
+ "2019": {"name": "Bloodlust Unit", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "In combat", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "trigger": ["0x4000"]}, "levels": ["1", "2", "3", "4"], "buffs": [201912, 201922, 201932, 201942]}]},
+ "2015": {"name": "Dominator Locator", "checks": [
+  {"when": "In combat", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "levels": ["1", "2", "3", "4"], "buffs": [201511, 201521, 201531, 201541]}]},
+ "2011": {"name": "Coordination Unit", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "target", "mask": null, "attacks": "any", "gain": {"when": "Repairing", "mask": 528, "attacks": ["repair", "ranged repair"], "trigger": ["0x2000"]}, "levels": ["1", "2", "3", "4"], "buffs": [7100303, 7100303, 7100305, 7100305]}]},
+ "2010": {"name": "Cluster Energizer", "checks": [
+  {"when": "Using an AoE Code + Attack skill", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 32, "attacks": ["AoE Code + Attack skill"], "also": ["AOESkillAttackTargetCount"], "levels": ["1", "2", "3", "4"], "buffs": [201012, 201022, 201032, 201042]}]},
+ "2009": {"name": "Thundercloud FCS", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Using an AoE Code + Attack skill", "mask": 32, "attacks": ["AoE Code + Attack skill"], "also": ["AOESkillAttackTargetCount"], "trigger": ["0x800"]}, "levels": ["1", "2", "3", "4"], "buffs": [200914, 200914, 200914, 200914, 200914, 200914, 200924, 200924, 200924, 200924, 200924, 200924, 200936, 200936, 200936, 200936, 200936, 200936, 200936, 200936, 200936, 200936, 200936, 200936, 200936, 200936, 200936, 200946, 200946, 200946, 200946, 200946, 200946, 200946, 200946, 200946, 200946, 200946, 200946, 200946, 200946, 200946]}]},
+ "2008": {"name": "Synchronize Hub", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["WeaponEquipSlotTypeWithWeaponBetweenIsEquip"], "levels": ["1", "2", "3", "4"], "buffs": [200811, 200821, 200831, 200841]}]},
+ "2007": {"name": "Mirror Core", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["WeaponEquipSlotTypeWithWeaponBetweenIsEquip"], "levels": ["1", "2", "3", "4"], "buffs": [200711, 200721, 200731, 200741]}]},
+ "2006": {"name": "Fang Frame", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["WeaponCategoryEquipSlotTypeWithWeaponBetweenIsEquip"], "levels": ["1", "2", "3", "4"], "buffs": [200611, 200621, 200631, 200641]}]},
+ "2001": {"name": "HCI System", "checks": [
+  {"when": "Initiating combat", "effect": "AttackerPursuit", "side": "extra", "on": "self", "mask": 259, "attacks": ["normal", "Attack skill", "extra"], "levels": ["1", "2", "3", "4"], "buffs": [200111, 200121, 200131, 200141]}]},
+ "3035": {"name": "Focus Mod", "checks": [
+  {"when": "Any attack", "effect": "ActorCriticalDamageAdd", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "also": ["ActiveSkillAttackEffect"], "trigger": ["0x200"]}, "levels": ["8"], "buffs": [303583]}]},
+ "3027": {"name": "Maverick Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["NearTargetCount"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [302711, 302721, 302731, 302741, 302751, 302761, 302771, 302781]}]},
+ "3031": {"name": "Skirmishing Mod", "checks": [
+  {"when": "In combat", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "also": ["ActiveSkillCastDistance"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [303111, 303121, 303131, 303141, 303151, 303161, 303171, 303181]}]},
+ "3033": {"name": "Sentinel Mod", "checks": [
+  {"when": "In combat", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "also": ["TargetInBestRange"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [303311, 303321, 303331, 303341, 303351, 303361, 303371, 303381]}]},
+ "3034": {"name": "Eruption Mod", "checks": [
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [303412, 303422, 303432, 303442, 303452, 303462, 303472, 303482]}]},
+ "3036": {"name": "Bombardment Mod", "checks": [
+  {"when": "Using a Code + Attack skill", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 36, "attacks": ["Code + Attack skill", "AoE Code + Attack skill"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [303611, 303621, 303631, 303641, 303651, 303661, 303671, 303681]}]},
+ "3040": {"name": "Ravage Mod", "checks": [
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["StandOnTerrainEffect"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [304012, 304022, 304032, 304042, 304052, 304062, 304072, 304082]},
+  {"when": "Any attack", "effect": "AttackerFixDamageRatioMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [304083]}]},
+ "3041": {"name": "Augmenter", "checks": [
+  {"when": "Any attack", "effect": "DefenderActorWapBodyDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["WapPartHpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [304112, 304122, 304132, 304142, 304152, 304162, 304172, 304182]},
+  {"when": "Any attack", "effect": "DefenderActorWapLeftArmDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["WapPartHpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [304113, 304123, 304133, 304143, 304153, 304163, 304173, 304183]},
+  {"when": "Any attack", "effect": "DefenderActorWapRightArmDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["WapPartHpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [304114, 304124, 304134, 304144, 304154, 304164, 304174, 304184]},
+  {"when": "Any attack", "effect": "DefenderActorWapLegDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["WapPartHpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [304115, 304125, 304135, 304145, 304155, 304165, 304175, 304185]},
+  {"when": "Any attack", "effect": "DefenderActorWapEntiretyDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["WapPartHpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [304116, 304126, 304136, 304146, 304156, 304166, 304176, 304186]}]},
+ "3045": {"name": "Coordinated Support Mod", "checks": [
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": 2359783, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "retaliation", "link", "extra", "multi-target", "extra AoE"], "also": ["NearbyEnemyCount"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [304512, 304522, 304532, 304542, 304552, 304562, 304572, 304582]}]},
+ "3059": {"name": "Descension Module", "checks": [
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["AttackerDistance"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [305913, 305923, 305933, 305943, 305953, 305963, 305973, 305983]},
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerDistance"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [305912, 305922, 305932, 305942, 305952, 305962, 305972, 305982]}]},
+ "3046": {"name": "Counterblade Mod", "checks": [
+  {"when": "Retaliating", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 64, "attacks": ["retaliation"], "gain": {"when": "When actively attacked", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["CurrActiveSkillBeHitRate"], "trigger": ["0x400"]}, "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [304612, 304622, 304632, 304642, 304652, 304662, 304672, 304682]},
+  {"when": "Any attack", "effect": "SkillAttackMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Retaliating", "mask": 64, "attacks": ["retaliation"], "trigger": ["0x200"]}, "levels": ["8"], "buffs": [304684]}]},
+ "3060": {"name": "Momentum Module", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [306011, 306012, 306021, 306022, 306031, 306032, 306041, 306042, 306051, 306052, 306061, 306062, 306071, 306072, 306081, 306073]},
+  {"when": "Any attack", "effect": "AttackerPursuit", "side": "extra", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Initiating combat, except extra strikes", "mask": 3, "attacks": ["normal", "Attack skill"], "also": ["ContainsBufCategory"], "trigger": ["0x40"]}, "levels": ["8"], "buffs": [306084, 306086, 306088, 306090]}]},
+ "3061": {"name": "Force Field Module", "checks": [
+  {"when": "Any attack", "effect": "SkillAttackMulti", "side": "dealt", "on": "aura", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [306187]},
+  {"when": "Any attack", "effect": "SkillAttackMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [306188]}]},
+ "3062": {"name": "Last Stand Module", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["HpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [306211, 306221, 306231, 306241, 306251, 306261, 306271, 306281]},
+  {"when": "Actively attacking, except extra strikes", "effect": "SkillAttackMulti", "side": "dealt", "on": "self", "mask": 39, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill"], "also": ["TargetCountByHpPercent"], "levels": ["8"], "buffs": [306282, 306283, 306284, 306285]}]},
+ "3064": {"name": "Pack Hunt Module", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [306411, 306412, 306421, 306422, 306431, 306432, 306441, 306442, 306451, 306452, 306461, 306462, 306471, 306472, 306481, 306482]},
+  {"when": "Any attack", "effect": "AttackerFixDamageRatioMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [306483]}]},
+ "2075": {"name": "Radiant Core", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "also": ["NearTargetCount"], "trigger": ["0x10"]}, "levels": ["1", "2", "3", "4"], "buffs": [207511, 207521, 207531, 207541]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "trigger": ["0x8004"]}, "levels": ["1", "2", "3", "4"], "buffs": [207511, 207521, 207531, 207531, 207541, 207541]}]},
+ "3063": {"name": "Xeno-Gear Module", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["WeaponEquipSlotTypeWithWeaponBetweenIsEquip"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [306311, 306321, 306331, 306341, 306351, 306361, 306371, 306381]},
+  {"when": "Actively attacking", "effect": "SkillAttackMulti", "side": "dealt", "on": "self", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["CurrBattleCampType"], "gain": {"when": "Using a Code, Code + Attack or repair skill", "mask": 572, "attacks": ["Code + Attack skill", "Code skill", "repair", "AoE Code + Attack skill", "ranged repair"], "trigger": ["0x2000"]}, "levels": ["8"], "buffs": [306383]}]},
+ "3065": {"name": "Annihilation Module", "checks": [
+  {"when": "Any attack", "effect": "ActorCriticalDamageAdd", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [306583]}]},
+ "3066": {"name": "Raiding Module", "checks": [
+  {"when": "Actively attacking", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["AttackerEquipmentType"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [306611, 306621, 306631, 306641, 306651, 306661, 306671, 306681]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Actively attacking", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["AttackerEquipmentType", "ExtraMoveOrActionChance"], "trigger": ["0x200", "0x10"]}, "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [306614, 306624, 306634, 306644, 306654, 306664, 306674, 306683]},
+  {"when": "Any attack", "effect": "ActorCriticalDamageAdd", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["ExtraMoveOrActionChance"], "levels": ["8"], "buffs": [306684]}]},
+ "3067": {"name": "First Strike Module", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["TurnActionEndActorNum"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [306711, 306721, 306731, 306741, 306751, 306761, 306771, 306781]},
+  {"when": "Attacking with both arm weapons", "effect": "SkillAttackMulti", "side": "dealt", "on": "self", "mask": 65536, "attacks": ["double hand"], "also": ["AttackerEquipmentType", "WeaponCategoryEquipSlotTypeWithWeaponBetweenIsEquip"], "levels": ["8"], "buffs": [306782]}]},
+ "3068": {"name": "Escalation Module", "checks": [
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["HpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7"], "buffs": [306818, 306828, 306838, 306848, 306858, 306868, 306878]},
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [306888]}]},
+ "3069": {"name": "Predator Module", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [306911, 306921, 306931, 306941, 306951, 306961, 306971, 306981]},
+  {"when": "Any attack", "effect": "DefenderActorWapBodyDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [306913, 306923, 306933, 306943, 306953, 306963, 306973, 306983]},
+  {"when": "Any attack", "effect": "SkillAttackMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["ExtraMoveOrActionChance"], "levels": ["8"], "buffs": [306984]}]},
+ "3070": {"name": "Keen Edge Module", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 2359783, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "retaliation", "link", "extra", "multi-target", "extra AoE"], "also": ["HpPercent"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [307011, 307021, 307031, 307041, 307051, 307061, 307071, 307081]},
+  {"when": "Any attack", "effect": "MissileAttackMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [307083]},
+  {"when": "Any attack", "effect": "RocketAttackMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [307083]},
+  {"when": "Any attack", "effect": "RailGunAttackMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [307083]},
+  {"when": "Any attack", "effect": "FunnelAttackMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [307083]},
+  {"when": "Any attack", "effect": "PhotonPackAttackMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [307083]},
+  {"when": "Any attack", "effect": "ActorWeaponCriticalAppendMulti4Heavy", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [307083]}]},
+ "3071": {"name": "Rout Module", "checks": [
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["BufSrcActorIsAttacker", "ContainsBufCategory"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [307112, 307122, 307132, 307142, 307152, 307162, 307172, 307184]},
+  {"when": "Any attack on it", "effect": "DenfenderActorFixValueDamageMulti", "side": "taken", "on": "aura", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [307183]}]},
+ "3072": {"name": "Rampart Breaker Module", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["CurrExecActiveSkillTargetWapPartDestroyedCount", "any:TargetType"], "levels": ["1", "2", "3", "4", "5", "6", "7", "8"], "buffs": [307211, 307221, 307231, 307241, 307251, 307261, 307271, 307281]}]},
+ "3053": {"name": "Overhead Strike Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [305381]},
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "also": ["WholeSkillBufOwnerOnHitCount"], "levels": ["8"], "buffs": [305383]},
+  {"when": "Attacking with both arm weapons", "effect": "SkillAttackMulti", "side": "dealt", "on": "self", "mask": 65536, "attacks": ["double hand"], "also": ["AttackerEquipmentType"], "levels": ["8"], "buffs": [305384]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "trigger": ["0x8004"]}, "levels": ["8"], "buffs": [206242, 206242, 206242, 206242]}]},
+ "3056": {"name": "Burning Soul Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [305681, 305682]},
+  {"when": "Actively attacking", "effect": "SkillAttackMulti", "side": "dealt", "on": "self", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "gain": {"when": "Actively attacking", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "trigger": ["0x2000"]}, "levels": ["8"], "buffs": [305684]}]},
+ "2065": {"name": "True Knowledge System", "checks": [
+  {"when": "Actively attacking", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "levels": ["4"], "buffs": [206541]},
+  {"when": "Actively attacking", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["AttackerEquipmentType", "BufLevel"], "levels": ["4"], "buffs": [206542, 206543, 206544, 206545]}]},
+ "3054": {"name": "All Creation Module", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["ProfessionNum"], "levels": ["8"], "buffs": [305481, 305482, 305483, 305484]}]},
+ "2045": {"name": "Mirror Matrix", "checks": [
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": null, "attacks": "any", "levels": ["4"], "buffs": [204542]}]},
+ "20483": {"name": "Hyper Frame", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["WapPartHasExtraHp"], "levels": ["2"], "buffs": [204841]}]},
+ "3052": {"name": "Remote Strike Mod", "checks": [
+  {"when": "Actively attacking", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["AttackerDistance"], "levels": ["8"], "buffs": [305282]}]},
+ "3057": {"name": "Constellation Mod", "checks": [
+  {"when": "Using a Code + Attack skill", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": 36, "attacks": ["Code + Attack skill", "AoE Code + Attack skill"], "levels": ["8"], "buffs": [305786]},
+  {"when": "Using a Code + Attack skill", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 36, "attacks": ["Code + Attack skill", "AoE Code + Attack skill"], "levels": ["8"], "buffs": [305782]}]},
+ "30481": {"name": "Dragon Might - Dawn", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "aura", "mask": null, "attacks": "any", "also": ["BufLevel"], "levels": ["2"], "buffs": [304812, 304823]}]},
+ "30484": {"name": "Dragon Might - Rising Blade", "checks": [
+  {"when": "In combat", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "also": ["ActorNpcType", "WeaponEquipSlotTypeWithWeaponEquip"], "levels": ["2"], "buffs": [304861]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["WeaponEquipSlotTypeWithWeaponEquip"], "levels": ["2"], "buffs": [304851]}]},
+ "2057": {"name": "Courage Core", "checks": [
+  {"when": "Actively attacking", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "levels": ["4"], "buffs": [205741]},
+  {"when": "Initiating combat", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 259, "attacks": ["normal", "Attack skill", "extra"], "also": ["ActorNpcType"], "levels": ["4"], "buffs": [205742]}]},
+ "3047": {"name": "Glint Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [304781]}]},
+ "30483": {"name": "Dragon Might - Guardianship", "checks": [
+  {"when": "In combat", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "also": ["ActorNpcType", "WeaponEquipSlotTypeWithWeaponEquip"], "levels": ["2"], "buffs": [304841]},
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["WeaponEquipSlotTypeWithWeaponEquip"], "levels": ["2"], "buffs": [304831]}]},
+ "3055": {"name": "Raging Tide Mod", "checks": [
+  {"when": "Any attack", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "target", "mask": 2359783, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "retaliation", "link", "extra", "multi-target", "extra AoE"], "levels": ["8"], "buffs": [305582]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [305583]},
+  {"when": "Actively attacking", "effect": "DefenderSkillAttackMulti", "side": "taken", "on": "target", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["WholeSkillBufOwnerOnHitCount"], "levels": ["8"], "buffs": [305589]}]},
+ "3032": {"name": "Inspiration Mod", "checks": [
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "aura", "mask": null, "attacks": "any", "also": ["HpPercent"], "levels": ["8"], "buffs": [303282]}]},
+ "20344": {"name": "RTX Frame", "checks": [
+  {"when": "Any attack", "effect": "OverPower2ActorAttack", "side": "extra", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "No attack-type check", "mask": null, "attacks": "any", "trigger": ["0x8004"]}, "levels": ["1"], "buffs": [203442]}]},
+ "3058": {"name": "Sniping Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [305881, 305882]},
+  {"when": "Any attack", "effect": "DefenderSkillAttackMulti", "side": "taken", "on": "target", "mask": 2359783, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "retaliation", "link", "extra", "multi-target", "extra AoE"], "also": ["AttackerDistance"], "levels": ["8"], "buffs": [305883]},
+  {"when": "Attacking, but not actively (retaliation, link, extra strikes)", "effect": "DefenderSkillAttackMulti", "side": "taken", "on": "target", "mask": 2097600, "attacks": ["retaliation", "link", "extra", "extra AoE"], "also": ["AttackerDistance"], "levels": ["8"], "buffs": [305884]}]},
+ "3028": {"name": "Siege Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["NearbyEnemyCount"], "levels": ["8"], "buffs": [302881]},
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["NearbyEnemyCount"], "levels": ["8"], "buffs": [302881]}]},
+ "2037": {"name": "Ascendancy Core", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "In combat", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "trigger": ["0x20016000"]}, "levels": ["4"], "buffs": [203742]},
+  {"when": "Any attack", "effect": "AttackerFixDamageRatioMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "In combat", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "trigger": ["0x20016000"]}, "levels": ["4"], "buffs": [203742]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Retaliation while protecting only", "mask": null, "attacks": "any", "stage": ["protect retaliation"], "trigger": ["0x200"]}, "levels": ["4"], "buffs": [203742]},
+  {"when": "Any attack", "effect": "AttackerFixDamageRatioMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Retaliation while protecting only", "mask": null, "attacks": "any", "stage": ["protect retaliation"], "trigger": ["0x200"]}, "levels": ["4"], "buffs": [203742]}]},
+ "20381": {"name": "Assaulter Fixture", "checks": [
+  {"when": "Initiating combat", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 259, "attacks": ["normal", "Attack skill", "extra"], "also": ["TargetCanCounterAttack"], "levels": ["2"], "buffs": [203821]}]},
+ "20393": {"name": "Pressurized Accumulator", "checks": [
+  {"when": "Actively attacking, except extra strikes", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 39, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill"], "also": ["CurrBattleCampType"], "levels": ["1"], "buffs": [203931]}]},
+ "3050": {"name": "Dominance Mod", "checks": [
+  {"when": "In combat", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": 451, "attacks": ["normal", "Attack skill", "retaliation", "link", "extra"], "also": ["HpPercentCompare2Target"], "levels": ["8"], "buffs": [305081]}]},
+ "3049": {"name": "Anomalous Mod", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "levels": ["8"], "buffs": [304981]}]},
+ "2058": {"name": "Shadow Strike Link", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["PilotProfessionType"], "levels": ["4"], "buffs": [205842]}]},
+ "1003": {"name": "Mini-PC - Sniper", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType", "Probability"], "levels": ["4"], "buffs": [100342]}]},
+ "1002": {"name": "Pressurizer", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType", "Probability"], "levels": ["4"], "buffs": [100242]}]},
+ "1001": {"name": "Basher", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType", "Probability"], "levels": ["4"], "buffs": [100142]}]},
+ "1004": {"name": "Aiming Aid", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "also": ["AttackerEquipmentType", "Probability"], "levels": ["4"], "buffs": [100442]}]},
+ "1007": {"name": "Shock Absorber", "checks": [
+  {"when": "Any attack on it", "effect": "DefenderActorDamgeMulti", "side": "taken", "on": "self", "mask": 2359783, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "retaliation", "link", "extra", "multi-target", "extra AoE"], "also": ["Probability"], "levels": ["4"], "buffs": [100742]}]},
+ "4034": {"name": "Gale Tuning Unit", "checks": [
+  {"when": "Any attack on it", "effect": "DefenderTerrainDamageMulti", "side": "taken", "on": "self", "mask": null, "attacks": "any", "also": ["any:BattleMapEnvironmentAdaptType"], "levels": ["4"], "buffs": [403441]}]},
+ "20861": {"name": "Star Pivot Core", "checks": [
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Actively attacking, except extra strikes: main attack, Re-ATK, pursuit and combo only", "mask": 39, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill"], "stage": ["first", "attack again", "pursuit", "combo"], "also": ["ActiveSkillAttackEffect"], "trigger": ["0x200"]}, "levels": ["1"], "buffs": [208612]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Actively attacking, except extra strikes: execution only", "mask": 39, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill"], "stage": ["execution"], "also": ["ActiveSkillAttackEffect", "CurrExecActiveSkillCanBeATriggerSrc"], "trigger": ["0x200"]}, "levels": ["1"], "buffs": [208612]},
+  {"when": "Any attack", "effect": "AttackerActorDamageMulti", "side": "dealt", "on": "self", "mask": null, "attacks": "any", "gain": {"when": "Actively attacking, except extra strikes", "mask": 39, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill"], "also": ["ActiveSkillAttackEffect", "CurrExecActiveSkillCanBeATriggerSrc", "any:AttackStage", "any:BufSrcTargetIsSkillCaster"], "trigger": ["0x200"]}, "levels": ["1"], "buffs": [208612]}]},
+ "20862": {"name": "Starsplitter Unit", "checks": [
+  {"when": "Actively attacking", "effect": "Bomb", "side": "extra", "on": "target", "mask": 295, "attacks": ["normal", "Attack skill", "Code + Attack skill", "AoE Code + Attack skill", "extra"], "also": ["ActiveSkillAttackEffectAsTarget", "BufLevel", "NearTargetCount"], "levels": ["2"], "buffs": [208632]}]}
+}

@@ -16,6 +16,8 @@ DB = os.path.join(DATA, 'db')
 
 QUALITY_ORDER = {'SSR': 0, 'SR': 1, 'R': 2}
 BACKPACK_QUALITY_ORDER = {'SSSR': 0, 'UR': 1, 'SSR': 2, 'SR': 3, 'R': 4}
+# Attack-type label of a listed module (texts in js/pages/modules.js)
+MODULE_LABELS = {'combat', 'initiating', 'active', 'code', 'special', 'any', 'defense', 'utility'}
 STAT_KEYS = [('combat', 'Combat'), ('assault', 'Assault'), ('shooting', 'Shooting'),
              ('tactics', 'Tactics'), ('defense', 'Defense'), ('engineering', 'Engineering'),
              ('ap_init', 'InitialPilotAPValue_PilotAPInitBase'),
@@ -65,6 +67,9 @@ def validate(t):
             fam = t['modules'].get(mod['family'])
             if not fam or str(mod['level']) not in fam['levels']:
                 errors.append(f'mechs[{mid}].modules: unknown module {mod["family"]} level {mod["level"]}')
+    for fam_id, f in t['modules'].items():
+        if 'category' in f and f.get('label') not in MODULE_LABELS:
+            errors.append(f'modules[{fam_id}]: label {f.get("label")!r} is not one of {sorted(MODULE_LABELS)}')
     for part_id, part in t['mech_parts'].items():
         ref('mechs', part['mech'], f'mech_parts[{part_id}]')
     def crafting_refs(row, where):
@@ -226,7 +231,7 @@ def build_modules(t):
     # Only families with a category are listed on the Modules page; the rest
     # exist just for the mechs that carry them. File order = page order.
     return {'modules': {
-        fam_id: {'name': f['name'], 'icon': f['icon'], 'category': f['category'],
+        fam_id: {'name': f['name'], 'icon': f['icon'], 'category': f['category'], 'label': f['label'],
                  'maxLevel': f['max_level'], 'currentLevel': f['current_level'],
                  'levels': {lv: row['effect'] for lv, row in f['levels'].items()}}
         for fam_id, f in t['modules'].items() if 'category' in f

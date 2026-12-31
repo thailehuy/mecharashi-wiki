@@ -1689,6 +1689,73 @@ a.material-item:hover .material-icon-wrap {
   color: #ffffff;
 }
 
+.module-card-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+/* Attack-type label under a module's name, and its glossary */
+.module-label {
+  --label: #94a3b8;
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--label);
+  border: 1px solid var(--label);
+  border-radius: 3px;
+  padding: 0 6px;
+  white-space: nowrap;
+}
+
+.module-label-combat     { --label: #ff7a90; }
+.module-label-initiating { --label: #fdba74; }
+.module-label-active     { --label: #fde047; }
+.module-label-code       { --label: #7dd3fc; }
+.module-label-special    { --label: #d8b4fe; }
+.module-label-any        { --label: #cbd5e1; }
+.module-label-defense    { --label: #86efac; }
+.module-label-utility    { --label: #5eead4; }
+
+.module-label-glossary {
+  background-color: #1a1a20;
+  border: 1px solid #2a2a4a;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0 1rem;
+}
+
+.module-label-glossary-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.module-label-glossary dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 0.35rem 1.5rem;
+  margin: 0;
+}
+
+.module-label-glossary dl > div {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  align-items: baseline;
+}
+
+.module-label-glossary dt,
+.module-label-glossary dd {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: #b0b0c8;
+}
+
 .module-card-mechs {
   display: flex;
   flex-wrap: wrap;

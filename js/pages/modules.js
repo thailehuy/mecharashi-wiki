@@ -15,6 +15,40 @@ var MODULE_CATEGORY_LABEL = {
   SuitS:       'Producible Module',
 };
 
+// When a module's main effect applies, one label per module (`label` in
+// data/db/modules.json), in glossary order.
+var MODULE_LABELS = [
+  ['combat',     'In Combat',         'Single-target fights, whether you start them or not: normal attacks, Attack skills, retaliation, Link Attacks and extra strikes.'],
+  ['initiating', 'Initiating Combat', 'Only when you start a single-target fight. No retaliation or Link Attacks.'],
+  ['active',     'Actively Attacking', 'Any attack you start: Initiating Combat plus Code + Attack skills, such as AoE.'],
+  ['code',       'Code Attack',       'Only Code + Attack skills. Some modules need an AoE one.'],
+  ['special',    'Special Attack',    'Tied to one kind of attack: retaliation, Link Attack or Vigilant Shot.'],
+  ['any',        'Any Attack',        'No limit on the attack type. Other conditions in the text still apply.'],
+  ['defense',    'Defense',           'Protects the ST: DMG Taken, Armor, HP, Dodge Rate, shields.'],
+  ['utility',    'Utility',           'Repairs, support and other effects.'],
+];
+
+var ModuleLabel = {
+  html: function (key) {
+    var label = MODULE_LABELS.find(function (l) { return l[0] === key; });
+    if (!label) return '';
+    return '<span class="module-label module-label-' + key + '" title="' + label[2] + '">' + label[1] + '</span>';
+  },
+
+  glossaryHtml: function () {
+    return (
+      '<div class="module-label-glossary">' +
+        '<div class="module-label-glossary-title">Labels: when the module\'s main effect applies</div>' +
+        '<dl>' +
+          MODULE_LABELS.map(function (l) {
+            return '<div><dt>' + ModuleLabel.html(l[0]) + '</dt><dd>' + l[2] + '</dd></div>';
+          }).join('') +
+        '</dl>' +
+      '</div>'
+    );
+  }
+};
+
 // Shared level-slider widget: used both on this listing page and inline on
 // each mech's detail page (js/pages/sts.js), so equipped modules with level
 // data can preview every level's effect without a separate lookup.
@@ -124,6 +158,7 @@ Pages.modules = {
           '<h1>Modules</h1>' +
           '<span class="badge bg-secondary ms-3">' + families.length + '</span>' +
         '</div>' +
+        ModuleLabel.glossaryHtml() +
         '<div class="search-box-wrap">' +
           '<input type="text" class="search-box" id="module-search" placeholder="Search modules by name or ST..." />' +
         '</div>' +
@@ -182,7 +217,10 @@ Pages.modules = {
           '<div class="module-card">' +
             '<a class="module-card-header" href="' + App.href('modules', mod.name.toLowerCase()) + '">' +
               '<img class="module-card-icon" src="' + iconSrc + '"' + moduleIconErrorAttr(mod.icon) + ' alt="" />' +
-              '<span class="module-card-name">' + $('<span>').text(mod.name).html() + '</span>' +
+              '<span class="module-card-title">' +
+                '<span class="module-card-name">' + $('<span>').text(mod.name).html() + '</span>' +
+                ModuleLabel.html(mod.label) +
+              '</span>' +
             '</a>' +
             mechIconsHtml +
             (sliderHtml || '') +
@@ -273,6 +311,7 @@ Pages.modules = {
 
     return (
       '<a href="' + App.href('modules') + '" class="btn-back">&#8592; Back to Modules</a>' +
+      ModuleLabel.glossaryHtml() +
 
       '<div class="module-detail-header">' +
         '<div class="module-detail-portrait">' +
@@ -281,6 +320,7 @@ Pages.modules = {
         '<div class="module-header-name-row">' +
           '<h2 class="detail-name">' + $('<span>').text(mod.name).html() + '</h2>' +
           '<div class="detail-tags">' +
+            ModuleLabel.html(mod.label) +
             '<span class="tag tag-wtype">' + (MODULE_CATEGORY_LABEL[mod.category] || mod.category) + '</span>' +
           '</div>' +
         '</div>' +
