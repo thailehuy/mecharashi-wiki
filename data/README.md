@@ -276,7 +276,8 @@ pilot only needs its own γ partitions, `<pilotID>-gamma1` and
   (Ranger's Undaunted Spirit is `wap3132`), so save them under the base ST's id with
   `--as <base-wap>_S<n>`. The kit's base ST is in `ConfigDataWapTemplateInfo`, found by
   `WapPaintingPlanId`.
-- `hidden_modules` (optional) is copied to the page as is.
+- `hidden_modules` (optional) is copied to the page as is. Each needs a
+  `label` too, see `modules.json`.
 - `no_banner: true`: the ST never had a gacha banner (Sirius is a free ST from the
   shop), so `build_banners.py` doesn't list a placeholder debut for it.
 
@@ -288,15 +289,15 @@ pilot only needs its own γ partitions, `<pilotID>-gamma1` and
   "category": "PropertyS", "label": "any", "max_level": 4, "current_level": 1,
   "levels": { "1": { "effect": "Cutter DMG <color=#F74848>+3%</color>." }, … }
 }
-"4027": { "name": "Firepower Module", "icon": "Icon_skill_passive_1126",
+"4027": { "name": "Firepower Module", "icon": "Icon_skill_passive_1126", "label": "any",
           "levels": { "4": { "effect": "Firepower +<color=#F74848>10%</color>." } } }
 ```
 
 - Families with a `category` (`PropertyS`, `SuitS`, `GeneralSuit`) are listed
   on the Modules page, in file order, and need text for every level
   1..`max_level` (the level slider shows each one).
-- A listed family also needs a `label`: when its main effect applies, shown
-  under its name. `combat`, `initiating`, `active`, `code`, `special`, `any`,
+- Every family needs a `label`: when its main effect applies, shown under its
+  name on the Modules pages and the ST pages. `combat`, `initiating`, `active`, `code`, `special`, `any`,
   `defense` or `utility`; meanings in `MODULE_LABELS` in `js/pages/modules.js`.
   Go by the check in `module_checks.json`, not only by the module's text.
 - Families without one exist only for the STs that carry them and only need

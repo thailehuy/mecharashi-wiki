@@ -3890,6 +3890,7 @@
   "4027": {
     "name": "Firepower Module",
     "icon": "Icon_skill_passive_1126",
+    "label": "any",
     "levels": {
       "4": {
         "effect": "Firepower <color=#F74848>+10%</color>."
@@ -3899,6 +3900,7 @@
   "2064": {
     "name": "AI Fire Control Unit",
     "icon": "Icon_entry_40031",
+    "label": "any",
     "levels": {
       "2": {
         "effect": "Hit Rate <color=#F74848>+10%</color>."
@@ -3908,6 +3910,7 @@
   "3053": {
     "name": "Overhead Strike Mod",
     "icon": "Icon_entry_10103",
+    "label": "any",
     "levels": {
       "8": {
         "effect": "DMG <color=#F74848>+12%</color>. The damage of attacks from the <color=#F74848>5th</color> combo onward is additionally increased by <color=#F74848>12%</color>. When attacking with two Assault Weapons, damage multiplier <color=#F74848>+0.05</color>. <buf ID=206242>[Genmon Magnetic Pole Engine · Jing]</buf> maximum stacks <color=#F74848>+3</color>. Gains <color=#F74848>4</color> stacks after sortie."
@@ -3917,6 +3920,7 @@
   "3056": {
     "name": "Burning Soul Mod",
     "icon": "Icon_entry_10106",
+    "label": "any",
     "levels": {
       "8": {
         "effect": "DMG dealt increases by <color=#F74848>12%</color>. For each <color=#F74848>1</color> friendly <terrian ID=4003081 /> tile, DMG dealt additionally increases by <color=#F74848>2%</color>, up to <color=#F74848>18%</color>. After actively attacking, next active attack multiplier increases by <color=#F74848>+0.05</color>. If the attack does not destroy the target, can move <color=#F74848>1</color> additional tile."
@@ -3926,6 +3930,7 @@
   "2065": {
     "name": "True Knowledge System",
     "icon": "Icon_skill_passive_1176",
+    "label": "active",
     "levels": {
       "4": {
         "effect": "When actively attacking, DMG dealt increases by <color=#F74848>20%</color>. If the current weapon is different than the previous one, DMG dealt additionally increases by <color=#F74848>15%</color>."
@@ -3935,6 +3940,7 @@
   "3054": {
     "name": "All Creation Module",
     "icon": "Icon_entry_10104",
+    "label": "any",
     "levels": {
       "8": {
         "effect": "For each <color=#F74848>1</color> different profession on the team, DMG dealt increases by <color=#F74848>6%</color>, up to <color=#F74848>24%</color>.\nIf there are <color=#F74848>4</color> or more professions on the team, Initial AP <color=#F74848>+1</color>, AP recovery <color=#F74848>+1</color>. Enters the <buf ID=900121>[Restriction Removal]</buf> state, activating the extra module effect integrated within the part."
@@ -3944,6 +3950,7 @@
   "2045": {
     "name": "Mirror Matrix",
     "icon": "Icon_skill_passive_1112",
+    "label": "any",
     "levels": {
       "4": {
         "effect": "When attacking, increases DMG based on hits. For every <color=#F74848>1</color> hit, DMG <color=#F74848>+5%</color>, up to <color=#F74848>30%</color>. Resets after attacking."
@@ -3953,6 +3960,7 @@
   "20483": {
     "name": "Hyper Frame",
     "icon": "Icon_skill_passive_1169",
+    "label": "any",
     "levels": {
       "2": {
         "effect": "When possessing Temporary HP, DMG <color=#F74848>+15%</color>.",
@@ -3963,6 +3971,7 @@
   "3037": {
     "name": "Overcapacity Mod",
     "icon": "Icon_entry_10088",
+    "label": "defense",
     "levels": {
       "8": {
         "effect": "When receiving repair effects, any overflow Repair AMT is converted into Temporary HP, up to <color=#F74848>24%</color>.\nWhen attacked in battle, if possessing Temporary HP, triggers <buf ID=900023>[Quick Draw]</buf>."
@@ -3972,6 +3981,7 @@
   "20481": {
     "name": "Fluid Generator",
     "icon": "Icon_skill_passive_3123",
+    "label": "defense",
     "levels": {
       "2": {
         "effect": "When actively attacking or retaliating, restores HP to undestroyed parts equal to <color=#F74848>15%</color> of damage dealt after combat, and can repair <color=#F74848>1</color> destroyed part.",
@@ -3982,6 +3992,7 @@
   "3052": {
     "name": "Remote Strike Mod",
     "icon": "Icon_entry_10102",
+    "label": "active",
     "levels": {
       "8": {
         "effect": "When actively attacking, if the target is <color=#F74848>5</color> or more tiles away, DMG dealt increases by <color=#F74848>24%</color>. When actively attacking, if inflicted a cumulative of <color=#F74848>4</color> debuffs or more, reloads <color=#F74848>1</color> tactical ammo and applies <buf ID=7101506>[Movement Inhibition I]</buf> to the target after combat, lasting for <color=#F74848>2</color> turns. This effect can trigger <color=#F74848>1</color> time per turn and stops accumulating after triggering."
@@ -3991,6 +4002,7 @@
   "3057": {
     "name": "Constellation Mod",
     "icon": "Icon_entry_10107",
+    "label": "code",
     "levels": {
       "8": {
         "effect": "When using code skill to attack, DMG dealt increases by <color=#F74848>12%</color>, for each <color=#F74848>1</color> hit landed, DMG dealt additionally increases by <color=#F74848>3%</color>, up to <color=#F74848>24%</color>.\nWhen actively attacking, multi-hit weapons hit count increases by <color=#F74848>+1</color>. If a part is broken after attacking, gains <buf ID=7100901>[Movement UP]</buf>, lasting for <color=#F74848>1</color> turn."
@@ -4000,6 +4012,7 @@
   "30482": {
     "name": "Dragon Might - Unchained",
     "icon": "Icon_skill_passive_5123",
+    "label": "utility",
     "levels": {
       "2": {
         "effect": "[Ignores Unit Obstruction] while moving. When [Wataru Ikusabe] pilots the complete [Radiant Dragon] set, he gains Movement <color=#F74848>+1</color>, and ST movement type changes to Levitating, enabling him to pass over low obstacles.",
@@ -4010,6 +4023,7 @@
   "30481": {
     "name": "Dragon Might - Dawn",
     "icon": "Icon_skill_passive_1172",
+    "label": "any",
     "levels": {
       "2": {
         "effect": "Activates the Aura: Grants DMG <color=#F74848>+3%</color> to allies within <color=#F74848>3</color> adjacent tiles. If the pilot is [Wataru Ikusabe], this effect is doubled.",
@@ -4020,6 +4034,7 @@
   "30484": {
     "name": "Dragon Might - Rising Blade",
     "icon": "Icon_skill_passive_1173",
+    "label": "combat",
     "levels": {
       "2": {
         "effect": "Current part cannot equip Shield weapons. When equipping other Melee weapons, DMG <color=#F74848>+5%</color>. This effect doubles when facing a boss.",
@@ -4030,6 +4045,7 @@
   "2057": {
     "name": "Courage Core",
     "icon": "Icon_skill_passive_1132",
+    "label": "active",
     "levels": {
       "4": {
         "effect": "When actively attacking, DMG <color=#F74848>+15%</color>. Doubles when initiating combat against bosses."
@@ -4039,6 +4055,7 @@
   "3047": {
     "name": "Glint Mod",
     "icon": "Icon_entry_10098",
+    "label": "any",
     "levels": {
       "8": {
         "effect": "For every <color=#F74848>1</color> AP possessed, DMG <color=#F74848>+3%</color>, up to <color=#F74848>+24%</color>.\nWhen initiating combat, if a skill consuming <color=#F74848>6</color> AP or more is used, the attack cannot be dodged, <buf ID=900023>[Quick Draw]</buf> and <buf ID=900013>[Vigilant Shot]</buf> cannot trigger, and the hit is guaranteed to critically hit."
@@ -4048,6 +4065,7 @@
   "30483": {
     "name": "Dragon Might - Guardianship",
     "icon": "Icon_skill_passive_2117",
+    "label": "defense",
     "levels": {
       "2": {
         "effect": "When a Shield weapon is equipped to the current part, DMG Taken <color=#F74848>-5%</color>. This effect doubles when facing a boss.",
@@ -4058,6 +4076,7 @@
   "3051": {
     "name": "Energy Conversion Mod",
     "icon": "Icon_entry_10100",
+    "label": "utility",
     "levels": {
       "8": {
         "effect": "Repair AMT <color=#F74848>+12%</color>. When actively using single-target repair skills, Repair AMT is additionally increased by <color=#F74848>12%</color>.\nAfter using a non-offensive Code Skill, the next active attack skill's AP Cost is reduced by <color=#F74848>1</color>. After using an active attack skill, the next non-offensive Code Skill skill's AP Cost is reduced by <color=#F74848>1</color>. Can trigger up to <color=#F74848>1</color> time per turn."
@@ -4067,6 +4086,7 @@
   "3055": {
     "name": "Raging Tide Mod",
     "icon": "Icon_entry_10105",
+    "label": "any",
     "levels": {
       "8": {
         "effect": "DMG dealt increases by <color=#F74848>12%</color>, additionally increases by <color=#F74848>1.5%</color> for each <color=#F74848>1</color> hit landed, up to <color=#F74848>24%</color>.\nWhen actively attacking, if <color=#F74848>6</color> or more hits landed, skill multiplier increases by <color=#F74848>+0.1</color>. This effect is reset after attacking."
@@ -4076,6 +4096,7 @@
   "3032": {
     "name": "Inspiration Mod",
     "icon": "Icon_entry_10083",
+    "label": "defense",
     "levels": {
       "8": {
         "effect": "When allies within <color=#F74848>2</color> adjacent tiles have over <color=#F74848>50%</color> HP, DMG Taken <color=#F74848>-12%</color>.\nAfter performing active repairs, can trigger <buf ID=900004>[Re-ATK]</buf>. Cannot move before attacking. Can only trigger <color=#F74848>1</color> time per turn."
@@ -4085,6 +4106,7 @@
   "20344": {
     "name": "RTX Frame",
     "icon": "Icon_entry_10068",
+    "label": "any",
     "levels": {
       "1": {
         "effect": "When there is a surplus of ST Power, for every <color=#F74848>50</color> surplus Power, DMG <color=#F74848>+3%</color>, up to <color=#F74848>15%</color>.",
@@ -4095,6 +4117,7 @@
   "20343": {
     "name": "MMA PTX",
     "icon": "Icon_entry_10067",
+    "label": "utility",
     "levels": {
       "1": {
         "effect": "Stationary Arm [Blaster]. Can execute <skill mainSkill=20342>[Shock Wave]</skill> with a single [Blaster]. Can execute <skill mainSkill=20343>[High Tide]</skill> with two [Blasters].",
@@ -4105,6 +4128,7 @@
   "20342": {
     "name": "DLSS",
     "icon": "Icon_entry_10067",
+    "label": "utility",
     "levels": {
       "1": {
         "effect": "Stationary Arm [Blaster]. Can execute <skill mainSkill=20342>[Shock Wave]</skill> with a single [Blaster]. Can execute <skill mainSkill=20343>[High Tide]</skill> with two [Blasters].",
@@ -4115,6 +4139,7 @@
   "20341": {
     "name": "Tensor Core",
     "icon": "Icon_entry_10066",
+    "label": "utility",
     "levels": {
       "1": {
         "effect": "At end of action, if no movement occurred during this action, randomly loads <color=#F74848>1</color> Ammo for <color=#F74848>1</color> non-exhausted weapon.",
@@ -4125,6 +4150,7 @@
   "3058": {
     "name": "Sniping Mod",
     "icon": "Icon_entry_10108",
+    "label": "any",
     "levels": {
       "8": {
         "effect": "When attacking, DMG dealt increases by <color=#F74848>12%</color>. For each <color=#F74848>1</color> tile away from the target, DMG dealt additionally increases by <color=#F74848>2%</color>, up to <color=#F74848>24%</color>.\nIf the distance to target is <color=#F74848>5</color> tiles or more when attacking, skill multiplier increases by <color=#F74848>0.1</color>. The effect is doubled if this attack is not an active attack."
@@ -4134,6 +4160,7 @@
   "3028": {
     "name": "Siege Mod",
     "icon": "Icon_skill_passive_5177",
+    "label": "any",
     "levels": {
       "8": {
         "effect": "When there are enemy units within <color=#F74848>2</color> adjacent tiles, DMG <color=#F74848>+9%</color> and DMG Taken -<color=#F74848>9%</color>.\nImmune to <buf ID=900094>[Percentage-Based Fixed DMG]</buf>."
@@ -4143,6 +4170,7 @@
   "2037": {
     "name": "Ascendancy Core",
     "icon": "Icon_entry_10073",
+    "label": "combat",
     "levels": {
       "4": {
         "effect": "In combat, gains DMG and Fixed DMG +<color=#F74848>5%</color> every <color=#F74848>5</color> hits. Stacks up to <color=#F74848>5</color> times. Lasts for <color=#F74848>2</color> turns."
@@ -4152,6 +4180,7 @@
   "20383": {
     "name": "Rebuilder Fixture",
     "icon": "Icon_entry_10075",
+    "label": "defense",
     "levels": {
       "2": {
         "effect": "When any Arm is destroyed, restores <color=#F74848>50%</color> HP to <color=#F74848>1</color> Arm. This effect can trigger again after an interval of <color=#F74848>3</color> turns.",
@@ -4162,6 +4191,7 @@
   "20381": {
     "name": "Assaulter Fixture",
     "icon": "Icon_entry_10074",
+    "label": "initiating",
     "levels": {
       "2": {
         "effect": "When initiating combat, if the target cannot retaliate, DMG <color=#F74848>+15%</color>.",
@@ -4172,6 +4202,7 @@
   "20394": {
     "name": "Conflux Hub",
     "icon": "Icon_entry_10076",
+    "label": "utility",
     "levels": {
       "1": {
         "effect": "Doubles levels of modules slotted in Legs.",
@@ -4182,6 +4213,7 @@
   "20393": {
     "name": "Pressurized Accumulator",
     "icon": "Icon_entry_10078",
+    "label": "active",
     "levels": {
       "1": {
         "effect": "When actively attacking, for every <color=#F74848>1</color> AP consumed, DMG +<color=#F74848>2.5%</color>, up to <color=#F74848>10%</color>.",
@@ -4192,6 +4224,7 @@
   "20392": {
     "name": "Accurate Accumulator",
     "icon": "Icon_entry_10077",
+    "label": "active",
     "levels": {
       "1": {
         "effect": "When actively attacking, for each <color=#F74848>1</color> AP consumed, Hit Rate +<color=#F74848>2.5%</color>, up to <color=#F74848>10%</color>.",
@@ -4202,6 +4235,7 @@
   "20391": {
     "name": "Conflux Hub",
     "icon": "Icon_entry_10076",
+    "label": "utility",
     "levels": {
       "1": {
         "effect": "Doubles levels of modules slotted in Body.",
@@ -4212,6 +4246,7 @@
   "3050": {
     "name": "Dominance Mod",
     "icon": "Icon_entry_10101",
+    "label": "combat",
     "levels": {
       "8": {
         "effect": "When in combat, if this unit's HP percentage is greater than or equal to the enemy's, DMG <color=#F74848>+24%</color>. When actively attacking, if there is an ally within <color=#F74848>3</color> tiles, AP Cost <color=#F74848>-1</color>, down to a minimum of <color=#F74848>1</color> point. Can be triggered up to <color=#F74848>1</color> time per turn."
@@ -4221,6 +4256,7 @@
   "3049": {
     "name": "Anomalous Mod",
     "icon": "Icon_entry_10099",
+    "label": "any",
     "levels": {
       "8": {
         "effect": "For every <color=#F74848>1</color> buff or debuff on this unit, DMG <color=#F74848>+3%</color>, up to <color=#F74848>24%</color>.\nIf the number of buffs and debuffs possessed is greater than or equal to <color=#F74848>6</color>, Assault Weapon Bullets <color=#F74848>+1</color>."
@@ -4230,6 +4266,7 @@
   "2058": {
     "name": "Shadow Strike Link",
     "icon": "Icon_skill_passive_1141",
+    "label": "any",
     "levels": {
       "4": {
         "effect": "When Raiders attack, DMG increases by <color=#F74848>15%</color>. Increases Crit Rate based on hits. For each <color=#F74848>1</color> hit, Crit Rate increases by <color=#F74848>5%</color>, up to <color=#F74848>30%</color>."
@@ -4239,6 +4276,7 @@
   "20581": {
     "name": "Tiger Soul - Unbound",
     "icon": "Icon_skill_passive_5123",
+    "label": "utility",
     "levels": {
       "2": {
         "effect": "When piloting a complete [Shadow Tiger] set, ST ignores unit obstruction when moving. When [Toraoh] pilots a complete [Shadow Tiger] set, Movement is not reduced when Legs are destroyed. ST movement type changes to Levitating, enabling ST to pass over low obstacles.",
@@ -4249,6 +4287,7 @@
   "3042": {
     "name": "Sustain Mod",
     "icon": "Icon_entry_10092",
+    "label": "utility",
     "levels": {
       "8": {
         "effect": "When performing active repairs, Repair AMT increases by <color=#F74848>12%</color>, with an additional increase of <color=#F74848>24%</color> to the part with the lowest HP.\nThis unit and the first summoned unit will not be destroyed when taking fatal damage. After battle, repairs all destroyed parts and restores <color=#F74848>30%</color> of Max HP to all allies within a <color=#F74848>2</color>-block range. This effect can be activated <color=#F74848>1</color> time per deployment."
@@ -4258,6 +4297,7 @@
   "1003": {
     "name": "Mini-PC - Sniper",
     "icon": "Icon_entry_10033",
+    "label": "any",
     "levels": {
       "4": {
         "effect": "When attacking with a Ranged Weapon, has a <color=#F74848>70%</color> chance to trigger: DMG <color=#F74848>+15%</color>."
@@ -4267,6 +4307,7 @@
   "1002": {
     "name": "Pressurizer",
     "icon": "Icon_entry_10032",
+    "label": "any",
     "levels": {
       "4": {
         "effect": "When attacking with an Assault Weapon, has a <color=#F74848>70%</color> chance to trigger: DMG <color=#F74848>+15%</color>."
@@ -4276,6 +4317,7 @@
   "1008": {
     "name": "Buffering Unit",
     "icon": "Icon_entry_10015",
+    "label": "defense",
     "levels": {
       "4": {
         "effect": "When taking damage, has a <color=#F74848>70%</color> chance to trigger: Armor <color=#F74848>+45%</color>."
@@ -4285,6 +4327,7 @@
   "1006": {
     "name": "Radar Jammer",
     "icon": "Icon_entry_10014",
+    "label": "defense",
     "levels": {
       "4": {
         "effect": "When attacked and retaliating, has a <color=#F74848>70%</color> chance to trigger: Dodge Rate <color=#F74848>+12%</color>."
@@ -4294,6 +4337,7 @@
   "1001": {
     "name": "Basher",
     "icon": "Icon_entry_10031",
+    "label": "any",
     "levels": {
       "4": {
         "effect": "When attacking with a Melee Weapon, has a <color=#F74848>70%</color> chance to trigger: DMG <color=#F74848>+15%</color>."
@@ -4303,6 +4347,7 @@
   "1009": {
     "name": "Electronic Blocker",
     "icon": "Icon_entry_10016",
+    "label": "any",
     "levels": {
       "4": {
         "effect": "When attacking, has a <color=#F74848>70%</color> chance to trigger: Target's Dodge Rate <color=#F74848>-12%</color>."
@@ -4312,6 +4357,7 @@
   "1004": {
     "name": "Aiming Aid",
     "icon": "Icon_entry_10034",
+    "label": "any",
     "levels": {
       "4": {
         "effect": "When attacking with a Tactical Weapon, has a <color=#F74848>70%</color> chance to trigger: DMG <color=#F74848>+15%</color>."
@@ -4321,6 +4367,7 @@
   "1010": {
     "name": "Shatter Array",
     "icon": "Icon_entry_10035",
+    "label": "any",
     "levels": {
       "4": {
         "effect": "When attacking, has a <color=#F74848>70%</color> chance to trigger: Ignores <color=#F74848>45%</color> of the target's Armor."
@@ -4330,6 +4377,7 @@
   "1011": {
     "name": "Inner-Cycle Hub",
     "icon": "Icon_entry_10017",
+    "label": "utility",
     "levels": {
       "4": {
         "effect": "When executing a skill with an AP Cost of <color=#F74848>3</color> or more, has a <color=#F74848>25%</color> chance to trigger: Restores <color=#F74848>1</color> AP after combat."
@@ -4339,6 +4387,7 @@
   "1007": {
     "name": "Shock Absorber",
     "icon": "Icon_entry_10071",
+    "label": "defense",
     "levels": {
       "4": {
         "effect": "When taking damage, has a <color=#F74848>70%</color> chance to trigger: DMG Taken <color=#F74848>-15%</color>."
@@ -4348,6 +4397,7 @@
   "1005": {
     "name": "Intensive Analyzer",
     "icon": "Icon_entry_10007",
+    "label": "utility",
     "levels": {
       "4": {
         "effect": "When performing active repairs, has a <color=#F74848>70%</color> chance to trigger: Repair AMT <color=#F74848>+15%</color>."
@@ -4357,6 +4407,7 @@
   "4034": {
     "name": "Gale Tuning Unit",
     "icon": "Icon_skill_passive_2007",
+    "label": "defense",
     "levels": {
       "4": {
         "effect": "Arashi Tide DMG reduction correction <color=#F74848>+10%</color>."
@@ -4366,6 +4417,7 @@
   "20861": {
     "name": "Star Pivot Core",
     "icon": "Icon_skill_passive_1200",
+    "label": "active",
     "levels": {
       "1": {
         "effect": "When actively attacking, each <color=#F74848>1</color> enemy ST destroyed increases own DMG Dealt by <color=#F74848>5%</color>, up to <color=#F74848>2</color> stacks, lasting for <color=#F74848>2</color> turns.",
@@ -4376,6 +4428,7 @@
   "20862": {
     "name": "Starsplitter Unit",
     "icon": "Icon_skill_passive_1202",
+    "label": "active",
     "levels": {
       "2": {
         "effect": "When an active attack destroys an enemy ST, deals DMG equal to <color=#F74848>30%</color> of the attack's DMG to each intact part of the nearest other enemy within <color=#F74848>2</color> rings of the target. This DMG cannot miss. Can trigger <color=#F74848>1</color> time per turn.",
@@ -4386,6 +4439,7 @@
   "20864": {
     "name": "Nightchaser Module",
     "icon": "Icon_skill_passive_5343",
+    "label": "utility",
     "levels": {
       "1": {
         "effect": "Movement <color=#F74848>+1</color>. Similar module effects cannot stack.",

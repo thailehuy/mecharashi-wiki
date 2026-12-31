@@ -1711,6 +1711,17 @@ a.material-item:hover .material-icon-wrap {
   white-space: nowrap;
 }
 
+/* Next to a .tag: the same box, so the two line up */
+.module-header-name-row .detail-tags {
+  align-items: center;
+}
+
+.detail-tags .module-label {
+  font-size: 0.75rem;
+  line-height: inherit;
+  padding: 2px 8px;
+}
+
 .module-label-combat     { --label: #ff7a90; }
 .module-label-initiating { --label: #fdba74; }
 .module-label-active     { --label: #fde047; }

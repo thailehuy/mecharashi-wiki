@@ -16,7 +16,7 @@ DB = os.path.join(DATA, 'db')
 
 QUALITY_ORDER = {'SSR': 0, 'SR': 1, 'R': 2}
 BACKPACK_QUALITY_ORDER = {'SSSR': 0, 'UR': 1, 'SSR': 2, 'SR': 3, 'R': 4}
-# Attack-type label of a listed module (texts in js/pages/modules.js)
+# Attack-type label of a module (texts in js/pages/modules.js)
 MODULE_LABELS = {'combat', 'initiating', 'active', 'code', 'special', 'any', 'defense', 'utility'}
 STAT_KEYS = [('combat', 'Combat'), ('assault', 'Assault'), ('shooting', 'Shooting'),
              ('tactics', 'Tactics'), ('defense', 'Defense'), ('engineering', 'Engineering'),
@@ -61,6 +61,9 @@ def validate(t):
         for e in part['effects']:
             ref('skills', e['skill'], f'neural_partitions[{part_id}]')
     for mid, m in t['mechs'].items():
+        for h in m.get('hidden_modules', []):
+            if h.get('label') not in MODULE_LABELS:
+                errors.append(f'mechs[{mid}].hidden_modules: {h["name"]} has no valid label')
         for part_id in m.get('parts', []):
             ref('mech_parts', part_id, f'mechs[{mid}].parts')
         for mod in m.get('modules', []):
@@ -68,7 +71,7 @@ def validate(t):
             if not fam or str(mod['level']) not in fam['levels']:
                 errors.append(f'mechs[{mid}].modules: unknown module {mod["family"]} level {mod["level"]}')
     for fam_id, f in t['modules'].items():
-        if 'category' in f and f.get('label') not in MODULE_LABELS:
+        if f.get('label') not in MODULE_LABELS:
             errors.append(f'modules[{fam_id}]: label {f.get("label")!r} is not one of {sorted(MODULE_LABELS)}')
     for part_id, part in t['mech_parts'].items():
         ref('mechs', part['mech'], f'mech_parts[{part_id}]')
@@ -196,7 +199,7 @@ def mech_module_out(modules, fam_id, level):
     lv = fam['levels'][str(level)]
     icon = lv.get('icon', fam['icon'])
     return {'ID': lv.get('id', fam_id + str(level)), 'name': fam['name'], 'SpecificEffects': lv['effect'],
-            'SkillIcon': icon, 'icon': icon, 'id': fam_id, 'level': level}
+            'SkillIcon': icon, 'icon': icon, 'id': fam_id, 'level': level, 'label': fam['label']}
 
 
 def build_mechs(t):

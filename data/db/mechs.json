@@ -591,6 +591,7 @@
     "hidden_modules": [
       {
         "name": "Universal Singularity",
+        "label": "any",
         "icon": "Icon_skill_passive_5266",
         "SpecificEffects": "Removes restrictions, enhances all forms:\n<b>Vanguard</b>: Critical Hit chance and Critical Hit DMG increase by <color=#F74848>10%</color>.\n<b>Assault</b>: Assault weapon bullet count <color=#F74848>+1</color>.\n<b>Tactical</b>: Hit Rate increases by <color=#F74848>3%</color> for every <color=#F74848>1</color> AP consumed when using tactical weapons, up to <color=#F74848>15%</color>.\n<b><skill passiveSkill=800159>[Virtual Particle Form]</skill></b>: AP consumption reduces by <color=#F74848>-1</color>, Final DMG dealt increases by <color=#F74848>15%</color>, movement increases by <color=#F74848>+1</color>.\n<b>Only [Hailis] can activate this module.</b>"
       }
@@ -803,29 +804,34 @@
     "hidden_modules": [
       {
         "name": "Restriction Removal",
+        "label": "utility",
         "icon": "Icon_entry_10086",
         "SpecificEffects": "When Eruption Mod reaches maximum level, activates the Hidden Mod of each part.\nBody activates [Mode - Martial]\nL-Arm activates [Mode - Moonflower]\nR-Arm activates [Mode - Affection]\nLegs activate [Mode - Unhurt]."
       },
       {
         "name": "Mode - Martial",
+        "label": "initiating",
         "part": "Body",
         "icon": "Icon_skill_passive_1130",
         "SpecificEffects": "A technological marvel born from the Hyper-Aptamer Experiment.\nWhen initiating combat, has a <color=#F74848>35%</color> chance to trigger <buf ID=900010>[Gusty Strike]</buf>, dealing <color=#F74848>0.4</color>x DMG."
       },
       {
         "name": "Mode - Moonflower",
+        "label": "active",
         "part": "L-Arm",
         "icon": "Icon_skill_passive_5116",
         "SpecificEffects": "A technological marvel born from the Hyper-Aptamer Experiment.\nWhen actively attacking, inflicts <buf ID=7101702>[Armor Down II]</buf> on the target before combat, lasting for <color=#F74848>1</color> turn."
       },
       {
         "name": "Mode - Affection",
+        "label": "any",
         "part": "R-Arm",
         "icon": "Icon_skill_passive_1156",
         "SpecificEffects": "A technological marvel born from the Hyper-Aptamer Experiment.\nAura: Grants DMG <color=#F74848>+6%</color> and Hit Rate <color=#F74848>+3%</color> to allies within <color=#F74848>2</color> adjacent tiles."
       },
       {
         "name": "Mode - Unhurt",
+        "label": "utility",
         "part": "Legs",
         "icon": "Icon_skill_passive_5155",
         "SpecificEffects": "A technological marvel born from the Hyper-Aptamer Experiment.\nWhen the Legs are broken, Movement does not decrease, and it gains the <buf ID=6005461>[Movement Down Immunity]</buf> effect."
@@ -3756,21 +3762,25 @@
     "hidden_modules": [
       {
         "name": "Nova Frame - SPC Type",
+        "label": "any",
         "icon": "Icon_skill_passive_5338",
         "SpecificEffects": "Active from grade SS.\nWhen piloted by [Blightblade Ophelia], Critical Hits and accessory effects can undergo <buf ID=900191>[Second Chance]</buf>."
       },
       {
         "name": "Nova Frame - ER Type",
+        "label": "active",
         "icon": "Icon_skill_passive_5310",
         "SpecificEffects": "Active from grade SS.\nWhen piloted by [Blightblade Ophelia], restores <color=#F74848>1</color> AP after an active attack scores a Critical Hit. Can trigger <color=#F74848>1</color> time per turn."
       },
       {
         "name": "Nova Frame - BH Type",
+        "label": "any",
         "icon": "Icon_skill_passive_5331",
         "SpecificEffects": "Active from grade SS.\nWhen piloted by [Blightblade Ophelia], Alter-Blade and Floating Blade Hit Rate increases by <color=#F74848>10%</color>."
       },
       {
         "name": "Nova Frame - HM Type",
+        "label": "utility",
         "icon": "Icon_skill_passive_5316",
         "SpecificEffects": "Active from grade SS.\nWhen piloted by [Blightblade Ophelia], Movement <color=#F74848>+1</color> and movement type changes to Hover."
       }

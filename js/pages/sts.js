@@ -431,6 +431,7 @@ Pages.sts = {
                 $('<span>').text(mod.name).html() +
                 (!sliderHtml && lv ? '<span class="module-level">Lv.' + lv + '/' + lv + '</span>' : '') +
               '</div>' +
+              ModuleLabel.html(mod.label) +
             '</div>' +
           '</div>' +
           body +
@@ -449,6 +450,7 @@ Pages.sts = {
             '<img class="talent-icon" src="' + iconSrc + '"' + moduleIconErrorAttr(iconName) + ' alt="' + $('<span>').text(mod.name).html() + '" />' +
             '<div>' +
               '<div class="talent-name">' + $('<span>').text(mod.name).html() + partTag + '</div>' +
+              ModuleLabel.html(mod.label) +
             '</div>' +
           '</div>' +
           '<div class="talent-desc">' + desc + '</div>' +
