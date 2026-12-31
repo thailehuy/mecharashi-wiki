@@ -276,6 +276,8 @@ pilot only needs its own γ partitions, `<pilotID>-gamma1` and
   `--as <base-wap>_S<n>`. The kit's base ST is in `ConfigDataWapTemplateInfo`, found by
   `WapPaintingPlanId`.
 - `hidden_modules` (optional) is copied to the page as is.
+- `no_banner: true`: the ST never had a gacha banner (Sirius is a free ST from the
+  shop), so `build_banners.py` doesn't list a placeholder debut for it.
 
 ### `modules.json`
 

@@ -52,7 +52,7 @@ var MECH_RELEASE_ORDER = [
   'Medusa MKII', 'Blue Anonymous Bird',
   'Nivequus', 'Eclipse',
   'Jormungandr', 'Mockingbird',
-  'Argus',
+  'Argus', 'Sirius',
 ];
 
 function mechReleaseOrder(mechName) {

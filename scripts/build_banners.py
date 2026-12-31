@@ -218,7 +218,7 @@ def main():
                         **CN_OVERRIDES.get((b['kind'], b['id']), {})})
     for kind, units in (('pilot', pilots), ('st', mechs)):
         for uid, u in sorted(units.items(), key=lambda kv: (version_key(kv[1]['version']), int(kv[0]))):
-            if version_key(newest) < version_key(u['version']) <= MAX_VERSION:
+            if version_key(newest) < version_key(u['version']) <= MAX_VERSION and not u.get('no_banner'):
                 d = cn_debut.get((kind, uid))
                 banners.append({'id': d['id'] if d else int(uid), 'kind': kind, 'name': u['name'], 'type': 'limited',
                                 'version': u['version'], 'upcoming': True, 'start': None, 'end': None,

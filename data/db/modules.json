@@ -3692,6 +3692,39 @@
       }
     }
   },
+  "3072": {
+    "name": "Rampart Breaker Module",
+    "icon": "Icon_entry_10121",
+    "category": "GeneralSuit",
+    "max_level": 8,
+    "current_level": 8,
+    "levels": {
+      "1": {
+        "effect": "When attacking a target with <color=#F74848>0</color> destroyed parts, DMG Dealt increases by <color=#F74848>4%</color>."
+      },
+      "2": {
+        "effect": "When attacking a target with <color=#F74848>0</color> destroyed parts, DMG Dealt increases by <color=#F74848>6%</color>."
+      },
+      "3": {
+        "effect": "When attacking a target with <color=#F74848>0</color> destroyed parts, DMG Dealt increases by <color=#F74848>8%</color>."
+      },
+      "4": {
+        "effect": "When attacking a target with <color=#F74848>1</color> or fewer destroyed parts, DMG Dealt increases by <color=#F74848>10%</color>."
+      },
+      "5": {
+        "effect": "When attacking a target with <color=#F74848>1</color> or fewer destroyed parts, DMG Dealt increases by <color=#F74848>14%</color>."
+      },
+      "6": {
+        "effect": "When attacking a target with <color=#F74848>2</color> or fewer destroyed parts, DMG Dealt increases by <color=#F74848>16%</color>."
+      },
+      "7": {
+        "effect": "When attacking a target with <color=#F74848>2</color> or fewer destroyed parts, DMG Dealt increases by <color=#F74848>18%</color>."
+      },
+      "8": {
+        "effect": "When attacking a target with <color=#F74848>2</color> or fewer destroyed parts, DMG Dealt increases by <color=#F74848>24%</color>.\nCP <color=#F74848>+3</color> in the lowest unlocked Neural Drive Sector."
+      }
+    }
+  },
   "2076": {
     "name": "Stargazer Unit",
     "icon": "Icon_skill_passive_5319",
@@ -4180,6 +4213,36 @@
     "levels": {
       "4": {
         "effect": "Arashi Tide DMG reduction correction <color=#F74848>+10%</color>."
+      }
+    }
+  },
+  "20861": {
+    "name": "Star Pivot Core",
+    "icon": "Icon_skill_passive_1200",
+    "levels": {
+      "1": {
+        "effect": "When actively attacking, each <color=#F74848>1</color> enemy ST destroyed increases own DMG Dealt by <color=#F74848>5%</color>, up to <color=#F74848>2</color> stacks, lasting for <color=#F74848>2</color> turns.",
+        "id": "20861"
+      }
+    }
+  },
+  "20862": {
+    "name": "Starsplitter Unit",
+    "icon": "Icon_skill_passive_1202",
+    "levels": {
+      "2": {
+        "effect": "When an active attack destroys an enemy ST, deals DMG equal to <color=#F74848>30%</color> of the attack's DMG to each intact part of the nearest other enemy within <color=#F74848>2</color> tiles of the target. This DMG cannot miss. Can trigger <color=#F74848>1</color> time per turn.",
+        "id": "20863"
+      }
+    }
+  },
+  "20864": {
+    "name": "Nightchaser Module",
+    "icon": "Icon_skill_passive_5343",
+    "levels": {
+      "1": {
+        "effect": "Movement <color=#F74848>+1</color>. Similar module effects cannot stack.",
+        "id": "20864"
       }
     }
   }

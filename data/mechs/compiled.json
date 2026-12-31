@@ -6008,6 +6008,107 @@
       "version": "1.8"
     },
     {
+      "ID": "10300103",
+      "name": "Sirius",
+      "type": "Light",
+      "quality": "SSR",
+      "icon": "Icon_mecha_wap1030",
+      "lihuiIcon": "icon_lihui_wap1030",
+      "manufacturerBg": "Laniakea",
+      "introduce": "LTX-616 Sirius\nA mysterious ST said to have been born in Laniakea's Sirius Laboratory. No ST with this number exists in official records, and its core technologies and performance figures are all unknown. Even so, thanks to certain popular urban legends, it is highly popular among the people of Milkhama. One ST collector once offered a high price for it, but in the end came away with nothing.",
+      "output": "1745",
+      "Armor": "48",
+      "fire": "123",
+      "Antiriot": "770",
+      "parts": [
+        {
+          "position": "Body",
+          "aircraftWeight": "260",
+          "maxHp": "9786",
+          "Armor": "470",
+          "Hit": null,
+          "Dodge": null,
+          "Antiriot": "4472"
+        },
+        {
+          "position": "L-Arm",
+          "aircraftWeight": "85",
+          "maxHp": "4782",
+          "Armor": "313",
+          "Hit": "1974",
+          "Dodge": null,
+          "Antiriot": null
+        },
+        {
+          "position": "R-Arm",
+          "aircraftWeight": "85",
+          "maxHp": "4782",
+          "Armor": "313",
+          "Hit": "1974",
+          "Dodge": null,
+          "Antiriot": null
+        },
+        {
+          "position": "Legs",
+          "aircraftWeight": "165",
+          "maxHp": "8035",
+          "Armor": "313",
+          "Hit": null,
+          "Dodge": "5233",
+          "Antiriot": null
+        }
+      ],
+      "manjiFirepower": "1206",
+      "modules": [
+        {
+          "ID": "20861",
+          "name": "Star Pivot Core",
+          "SpecificEffects": "When actively attacking, each <color=#F74848>1</color> enemy ST destroyed increases own DMG Dealt by <color=#F74848>5%</color>, up to <color=#F74848>2</color> stacks, lasting for <color=#F74848>2</color> turns.",
+          "SkillIcon": "Icon_skill_passive_1200",
+          "icon": "Icon_skill_passive_1200",
+          "id": "20861",
+          "level": 1
+        },
+        {
+          "ID": "20863",
+          "name": "Starsplitter Unit",
+          "SpecificEffects": "When an active attack destroys an enemy ST, deals DMG equal to <color=#F74848>30%</color> of the attack's DMG to each intact part of the nearest other enemy within <color=#F74848>2</color> tiles of the target. This DMG cannot miss. Can trigger <color=#F74848>1</color> time per turn.",
+          "SkillIcon": "Icon_skill_passive_1202",
+          "icon": "Icon_skill_passive_1202",
+          "id": "20862",
+          "level": 2
+        },
+        {
+          "ID": "20864",
+          "name": "Nightchaser Module",
+          "SpecificEffects": "Movement <color=#F74848>+1</color>. Similar module effects cannot stack.",
+          "SkillIcon": "Icon_skill_passive_5343",
+          "icon": "Icon_skill_passive_5343",
+          "id": "20864",
+          "level": 1
+        },
+        {
+          "ID": "30728",
+          "name": "Rampart Breaker Module",
+          "SpecificEffects": "When attacking a target with <color=#F74848>2</color> or fewer destroyed parts, DMG Dealt increases by <color=#F74848>24%</color>.\nCP <color=#F74848>+3</color> in the lowest unlocked Neural Drive Sector.",
+          "SkillIcon": "Icon_entry_10121",
+          "icon": "Icon_entry_10121",
+          "id": "3072",
+          "level": 8
+        },
+        {
+          "ID": "40024",
+          "name": "Crit Rate Mod",
+          "SpecificEffects": "Crit Rate <color=#F74848>+10%</color>.",
+          "SkillIcon": "Icon_entry_40021",
+          "icon": "Icon_entry_40021",
+          "id": "4002",
+          "level": 4
+        }
+      ],
+      "version": "4.0"
+    },
+    {
       "ID": "20550103",
       "name": "Snowyowl",
       "type": "Medium",
