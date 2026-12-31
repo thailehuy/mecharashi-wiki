@@ -5024,23 +5024,39 @@
     "quality": "SSR",
     "portrait_icon": "Pilot_10103186A_half",
     "avatar_icon": "Pilot_10103186A_Raw",
+    "faction_icon": "Icon_logo_0003",
     "version": "4.0",
     "talents": [
-      "1010318650",
-      "1010318651"
+      "301550",
+      "301551"
     ],
+    "stats": {
+      "combat": "1710",
+      "assault": "2182",
+      "shooting": "4914",
+      "tactics": "1553",
+      "defense": "4147",
+      "engineering": "2025",
+      "ap_init": "5",
+      "ap_max": "5",
+      "ap_regen": "2"
+    },
     "neural": [
       {
-        "partition": "sniper-alpha"
+        "partition": "sniper-alpha",
+        "slots": "Attack/Dodge/Critical"
       },
       {
-        "partition": "sniper-beta"
+        "partition": "sniper-beta",
+        "slots": "Attack/Dodge/Critical"
       },
       {
-        "partition": "10103165-gamma1"
+        "partition": "10103165-gamma1",
+        "slots": "Attack/Dodge/Dodge"
       },
       {
-        "partition": "10103186-gamma2"
+        "partition": "10103186-gamma2",
+        "slots": "Attack/Critical/Critical"
       }
     ],
     "license": "Light"

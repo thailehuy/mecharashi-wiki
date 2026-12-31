@@ -10936,98 +10936,98 @@
     "effect": "Enhanced <skill mainSkill=201850>[Hellstorm Allure]</skill>: <buf ID=900128>[Hellstorm Burst]</buf> skill multiplier <color=#F74848>+0.1x</color>. The first time each turn an active attack is made with two Flamethrowers, restores <color=#F74848>1</color> AP. <buf ID=900128>[Hellstorm Burst]</buf> applies <color=#F74848>1</color> stack of <buf ID=531539>[Ember Afterglow]</buf> to the target.",
     "icon": "Icon_skill_passive_5341"
   },
-  "1010318650": {
+  "301550": {
     "kind": "talent",
     "name": "Armament Rhapsody",
-    "effect": "While on the battlefield, activates <buf ID=1010318601>[Unilateral Agreement]</buf>. Before attacking with a Sniper Rifle, inflicts <color=#F74848>2</color> random debuffs on the target, lasting for <color=#F74848>2</color> turns. When an enemy on the battlefield triggers <buf ID=1010318603>[Risk Liquidation]</buf>, gains <color=#F74848>1</color> stack of <buf ID=1010318604>[Winning Chip]</buf>.",
-    "icon": "Icon_kassandra_talent"
+    "effect": "While on the battlefield, activates <buf ID=3015517>[Unilateral Agreement]</buf>. Before attacking with a Sniper Rifle, inflicts <color=#F74848>2</color> random debuffs on the target, lasting for <color=#F74848>2</color> turns. When an enemy on the battlefield triggers <buf ID=900200>[Risk Liquidation]</buf>, gains <color=#F74848>1</color> stack of <buf ID=3015507>[Winning Chip]</buf>.",
+    "icon": "Icon_skill_talent_5175"
   },
-  "1010318651": {
+  "301551": {
     "kind": "talent",
     "name": "Armament Rhapsody",
-    "effect": "While on the battlefield, activates <buf ID=1010318601>[Unilateral Agreement]</buf>. Before attacking with a Sniper Rifle, inflicts <color=#F74848>2</color> random debuffs on the target, lasting for <color=#F74848>2</color> turns. When an enemy on the battlefield triggers <buf ID=1010318603>[Risk Liquidation]</buf>, gains <color=#F74848>1</color> stack of <buf ID=1010318604>[Winning Chip]</buf>.\nSniper Rifle Range <color=#F74848>+1</color>. Initial and max stacks of <buf ID=1010318604>[Winning Chip]</buf> <color=#F74848>+2</color>.",
-    "icon": "Icon_kassandra_talent"
+    "effect": "While on the battlefield, activates <buf ID=3015517>[Unilateral Agreement]</buf>. Before attacking with a Sniper Rifle, inflicts <color=#F74848>2</color> random debuffs on the target, lasting for <color=#F74848>2</color> turns. When an enemy on the battlefield triggers <buf ID=900200>[Risk Liquidation]</buf>, gains <color=#F74848>1</color> stack of <buf ID=3015507>[Winning Chip]</buf>.\nSniper Rifle Range <color=#F74848>+1</color>. Initial and max stacks of <buf ID=3015507>[Winning Chip]</buf> <color=#F74848>+2</color>.",
+    "icon": "Icon_skill_talent_5175"
   },
-  "1010318601": {
+  "301501": {
     "kind": "skill",
     "name": "Disarming Shot",
-    "describe": "Uses a Sniper Rifle to attack a target <color=#F74848>2</color> times, dealing <color=#F74848>2x0.55x</color> DMG. After combat, inflicts <buf ID=1004021>[Weapon Inhibition]</buf>, <buf ID=1004061>[Code Inhibition]</buf> or <buf ID=7101508>[Movement Inhibition II]</buf> on the target based on the parts hit (Arms, Body or Legs), lasting for <color=#F74848>1</color> turn.",
+    "describe": "Uses a Sniper Rifle to attack a target <color=#F74848>2</color> times, dealing <color=#F74848>2x0.55x</color> DMG. After combat, inflicts <buf ID=1004021>[Weapon Inhibition]</buf>, <buf ID=1004061>[Code Inhibition]</buf> or <buf ID=7101507>[Movement Inhibition II]</buf> on the target based on the parts hit (Arms, Body or Legs), lasting for <color=#F74848>1</color> turn.",
     "icon": "Icon_skill_main_1117",
     "ap": "2",
     "type": "EquipmentSkill"
   },
-  "1010318602": {
+  "301503": {
     "kind": "skill",
     "name": "Reverse Offset",
     "effect": "When in combat from actively attacking with a Sniper Rifle, converts <color=#F74848>1</color> dispellable buff on the target into a random debuff, lasting for <color=#F74848>2</color> turns. On a critical hit, converts <color=#F74848>1</color> more. Can trigger up to <color=#F74848>2</color> times per turn.",
     "icon": "Icon_skill_passive_5115"
   },
-  "1010318603": {
+  "301502": {
     "kind": "skill",
     "name": "Additional Order",
-    "describe": "Uses a Sniper Rifle to attack a target, dealing <color=#F74848>1.2x</color> DMG. If carrying <color=#F74848>2</color> or more stacks of <buf ID=1010318604>[Winning Chip]</buf> and the attack hits, immediately triggers <buf ID=1010318603>[Risk Liquidation]</buf> <color=#F74848>1</color> time.",
+    "describe": "Uses a Sniper Rifle to attack a target, dealing <color=#F74848>1.2x</color> DMG. If carrying <color=#F74848>2</color> or more stacks of <buf ID=3015507>[Winning Chip]</buf> and the attack hits, immediately triggers <buf ID=900200>[Risk Liquidation]</buf> <color=#F74848>1</color> time.",
     "icon": "Icon_skill_main_1135",
     "ap": "3",
     "type": "EquipmentSkill"
   },
-  "1010318604": {
+  "301505": {
     "kind": "skill",
     "name": "First-Mover Advantage",
     "effect": "At the start of battle, allies in the same squad gain <buf ID=5007072>[Primed]</buf>, lasting for <color=#F74848>1</color> turn.",
     "icon": "Icon_skill_passive_5103"
   },
-  "1010318605": {
+  "301507": {
     "kind": "skill",
     "name": "Monopoly Code",
-    "effect": "When in combat from actively attacking with a Sniper Rifle, if the target is a Boss, consumes <color=#F74848>1</color> PP to inflict <buf ID=7101209>[DMG Down V]</buf> and <buf ID=1010318607>[Trap Contract]</buf> on it before attacking, lasting for <color=#F74848>1</color> turn. Can trigger <color=#F74848>1</color> time per turn. Can hold up to <color=#F74848>2</color> PP per battle.",
-    "icon": "Icon_kassandra_pp",
+    "effect": "When in combat from actively attacking with a Sniper Rifle, if the target is a Boss, consumes <color=#F74848>1</color> PP to inflict <buf ID=7101209>[DMG Down V]</buf> and <buf ID=3015072>[Trap Contract]</buf> on it before attacking, lasting for <color=#F74848>1</color> turn. Can trigger <color=#F74848>1</color> time per turn. Can hold up to <color=#F74848>2</color> PP per battle.",
+    "icon": "Icon_skill_pp_1114",
     "resource": "PP"
   },
-  "1010318606": {
+  "301504": {
     "kind": "skill",
     "name": "Strategic Armament",
-    "describe": "Immediately gains <color=#F74848>2</color> AP and equips <buf ID=1010318606>[Harassment Round]</buf>. Can continue to act with full Movement.",
-    "icon": "Icon_kassandra_order",
+    "describe": "Immediately gains <color=#F74848>2</color> AP and equips <buf ID=3015041>[Harassment Round]</buf>. Can continue to act with full Movement.",
+    "icon": "Icon_skill_order_5104",
     "ap": "0",
     "cd": "2",
     "type": "Order"
   },
-  "1010318607": {
+  "301506": {
     "kind": "skill",
     "name": "Breach Compensation",
-    "effect": "After an enemy within Sniper Rifle range is actively attacked, if <buf ID=1010318603>[Risk Liquidation]</buf> is triggered and both of own Arms are intact, attacks that enemy with a Sniper Rifle, dealing <color=#F74848>0.6x</color> DMG. Prioritizes the part targeted by the active attack and ignores all DMG reduction effects. Can trigger up to <color=#F74848>2</color> times per turn.",
+    "effect": "After an enemy within Sniper Rifle range is actively attacked, if <buf ID=900200>[Risk Liquidation]</buf> is triggered and both of own Arms are intact, attacks that enemy with a Sniper Rifle, dealing <color=#F74848>0.6x</color> DMG. Prioritizes the part targeted by the active attack and ignores all DMG reduction effects. Can trigger up to <color=#F74848>2</color> times per turn.",
     "icon": "Icon_skill_passive_5141"
   },
-  "1010318608": {
+  "301508": {
     "kind": "skill",
     "name": "Final Echo of Strife",
-    "describe": "Uses a Sniper Rifle to attack a target, dealing <color=#F74848>1.8x</color> DMG. For each <color=#F74848>1</color> stack of <buf ID=1010318604>[Winning Chip]</buf> carried, Final DMG, Crit Rate and Crit DMG increase by <color=#F74848>6%</color>, up to <color=#F74848>30%</color>.",
-    "icon": "Icon_kassandra_strife",
+    "describe": "Uses a Sniper Rifle to attack a target, dealing <color=#F74848>1.8x</color> DMG. For each <color=#F74848>1</color> stack of <buf ID=3015507>[Winning Chip]</buf> carried, Final DMG, Crit Rate and Crit DMG increase by <color=#F74848>6%</color>, up to <color=#F74848>30%</color>.",
+    "icon": "Icon_skill_main_1183",
     "ap": "4",
     "type": "EquipmentSkill"
   },
-  "1010318641": {
+  "301541": {
     "kind": "neural",
     "name": "Black Crow 1",
-    "effect": "When an enemy on the battlefield triggers <buf ID=1010318603>[Risk Liquidation]</buf>, gains <buf ID=1010318605>[Dividend Transfer]</buf>, stacking up to <color=#F74848>2</color> times. Can trigger <color=#F74848>1</color> time per turn.",
-    "icon": "Icon_kassandra_talent"
+    "effect": "When an enemy on the battlefield triggers <buf ID=900200>[Risk Liquidation]</buf>, gains <buf ID=3015412>[Dividend Transfer]</buf>, stacking up to <color=#F74848>2</color> times. Can trigger <color=#F74848>1</color> time per turn.",
+    "icon": "Icon_skill_passive_5342"
   },
-  "1010318644": {
+  "301544": {
     "kind": "neural",
     "name": "Black Crow 2",
-    "effect": "When an enemy on the battlefield triggers <buf ID=1010318603>[Risk Liquidation]</buf>, restores <color=#F74848>1</color> AP. Can trigger up to <color=#F74848>2</color> times per turn.",
-    "icon": "Icon_kassandra_talent"
+    "effect": "When an enemy on the battlefield triggers <buf ID=900200>[Risk Liquidation]</buf>, restores <color=#F74848>1</color> AP. Can trigger up to <color=#F74848>2</color> times per turn.",
+    "icon": "Icon_skill_passive_5342"
   },
-  "1010318645": {
+  "301545": {
     "kind": "neural",
     "name": "Black Crow 3",
-    "effect": "When carrying <color=#F74848>3</color> or more stacks of <buf ID=1010318604>[Winning Chip]</buf>, Movement <color=#F74848>+1</color>.",
-    "icon": "Icon_kassandra_talent"
+    "effect": "When carrying <color=#F74848>3</color> or more stacks of <buf ID=3015507>[Winning Chip]</buf>, Movement <color=#F74848>+1</color>.",
+    "icon": "Icon_skill_passive_5342"
   },
-  "1010318646": {
+  "301546": {
     "kind": "neural",
     "name": "Black Crow 4",
     "effect": "When attacking with a Sniper Rifle, for each <color=#F74848>1</color> debuff the target carries, Crit Rate and Final DMG increase by <color=#F74848>2.5%</color>, up to <color=#F74848>20%</color>.",
-    "icon": "Icon_kassandra_talent"
+    "icon": "Icon_skill_passive_5342"
   }
 }

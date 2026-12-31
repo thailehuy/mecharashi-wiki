@@ -377,22 +377,23 @@
       "version": "1.0"
     },
     {
-      "ID": "10990103",
+      "ID": "10390103",
       "name": "Argus",
       "type": "Light",
       "quality": "SSR",
-      "icon": "Icon_mecha_wap1099",
-      "lihuiIcon": "icon_lihui_wap1099",
+      "icon": "Icon_mecha_wap1039",
+      "lihuiIcon": "icon_lihui_wap1039",
       "manufacturerBg": "SEED",
-      "output": "1765",
+      "introduce": "SAT-164 Argus\nA high-end specialized Light ST from SEED. It drops the design thinking of ordinary mid- and low-end models, with a high-strength shell and lightweight frame made of a new arashium alloy. Within its 17-ton body, the design team optimized the joint transmission to give it excellent torso stability and shock resistance during high-speed movement and sudden stops.\nAt its core is the \"Hundred-Eye\" multispectral fire control system, developed jointly by SEED and independent commercial capital, capable of tactical sensing at extreme range and instant processing of massive amounts of ballistic data. Even under heavy electronic interference or in harsh battlefield conditions, Argus can still correct its aim at high frequency from sensor signals and land precise shots beyond visual range.",
+      "output": "1775",
       "Armor": "48",
-      "fire": "123",
+      "fire": "125",
       "Antiriot": "770",
       "parts": [
         {
           "position": "Body",
-          "aircraftWeight": "275",
-          "maxHp": "9786",
+          "aircraftWeight": "270",
+          "maxHp": "9119",
           "Armor": "470",
           "Hit": null,
           "Dodge": null,
@@ -400,8 +401,8 @@
         },
         {
           "position": "L-Arm",
-          "aircraftWeight": "95",
-          "maxHp": "4837",
+          "aircraftWeight": "100",
+          "maxHp": "5477",
           "Armor": "313",
           "Hit": "1974",
           "Dodge": null,
@@ -409,8 +410,8 @@
         },
         {
           "position": "R-Arm",
-          "aircraftWeight": "95",
-          "maxHp": "4837",
+          "aircraftWeight": "100",
+          "maxHp": "5477",
           "Armor": "313",
           "Hit": "1974",
           "Dodge": null,
@@ -419,15 +420,33 @@
         {
           "position": "Legs",
           "aircraftWeight": "155",
-          "maxHp": "7979",
+          "maxHp": "9119",
           "Armor": "313",
           "Hit": null,
           "Dodge": "5233",
           "Antiriot": null
         }
       ],
-      "manjiFirepower": "1215",
+      "manjiFirepower": "1225",
       "modules": [
+        {
+          "ID": "20854",
+          "name": "Hundred-Eye Spectral System",
+          "SpecificEffects": "DMG Dealt increases by <color=#F74848>15%</color>. After combat from an active attack, the enemy takes <color=#F74848>20%</color> more DMG the next time it is actively attacked. Removed after being actively attacked.",
+          "SkillIcon": "Icon_skill_passive_1199",
+          "icon": "Icon_skill_passive_1199",
+          "id": "2085",
+          "level": 4
+        },
+        {
+          "ID": "30718",
+          "name": "Rout Module",
+          "SpecificEffects": "When attacking a target carrying debuffs, DMG Dealt increases by <color=#F74848>24%</color>.\nEnemies take <color=#F74848>15%</color> more <buf ID=900176>[Non-Percentage-Based Fixed DMG]</buf>. Similar effects cannot stack.",
+          "SkillIcon": "Icon_entry_10120",
+          "icon": "Icon_entry_10120",
+          "id": "3071",
+          "level": 8
+        },
         {
           "ID": "40024",
           "name": "Crit Rate Mod",
@@ -436,24 +455,6 @@
           "icon": "Icon_entry_40021",
           "id": "4002",
           "level": 4
-        },
-        {
-          "ID": "99014",
-          "name": "Hundred-Eye Spectral System",
-          "SpecificEffects": "DMG Dealt increases by <color=#F74848>15%</color>. After combat from an active attack, the enemy takes <color=#F74848>20%</color> more DMG the next time it is actively attacked. Removed after being actively attacked.",
-          "SkillIcon": "Icon_argus_spectral",
-          "icon": "Icon_argus_spectral",
-          "id": "9901",
-          "level": 4
-        },
-        {
-          "ID": "99028",
-          "name": "Rout Module",
-          "SpecificEffects": "When attacking a target carrying debuffs, DMG Dealt increases by <color=#F74848>24%</color>.\nEnemies take <color=#F74848>15%</color> more <buf ID=900176>[Non-Percentage-Based Fixed DMG]</buf>. Similar effects cannot stack.",
-          "SkillIcon": "Icon_argus_rout",
-          "icon": "Icon_argus_rout",
-          "id": "9902",
-          "level": 8
         },
         {
           "ID": "40344",
@@ -465,7 +466,6 @@
           "level": 4
         }
       ],
-      "statsEstimated": true,
       "version": "4.0"
     },
     {

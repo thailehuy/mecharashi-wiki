@@ -26857,223 +26857,291 @@
       "type": "6",
       "icon": "Icon_pilotclass_003_l",
       "innate": "300001",
+      "cost": "2:1:10805000:2/",
       "skill": "300001"
     },
     {
       "id": "1010318601",
       "unit": "17",
       "type": "5",
-      "icon": "Icon_zoneskill_0003"
+      "icon": "Icon_zoneskill_0003",
+      "bonus": "PilotGammaChipBandwidthAdd:3",
+      "cost": "2:1:10806005:5/2:1:10806004:8/"
     },
     {
       "id": "1010318602",
       "unit": "19",
       "type": "5",
-      "icon": "Icon_zoneskill_0001"
+      "icon": "Icon_zoneskill_0001",
+      "bonus": "PilotAlphaChipBandwidthAdd:3",
+      "cost": "2:1:10806005:5/2:1:10806004:8/"
     },
     {
       "id": "1010318603",
       "unit": "23",
       "type": "5",
-      "icon": "Icon_zoneskill_0003"
+      "icon": "Icon_zoneskill_0003",
+      "bonus": "PilotGammaChipBandwidthAdd:3",
+      "cost": "2:1:10806006:6/2:1:10806005:10/"
     },
     {
       "id": "1010318604",
       "unit": "25",
       "type": "5",
-      "icon": "Icon_zoneskill_0002"
+      "icon": "Icon_zoneskill_0002",
+      "bonus": "PilotBetaChipBandwidthAdd:3",
+      "cost": "2:1:10806006:6/2:1:10806005:10/"
     },
     {
       "id": "1010318605",
       "unit": "29",
       "type": "5",
-      "icon": "Icon_zoneskill_0003"
+      "icon": "Icon_zoneskill_0003",
+      "bonus": "PilotGammaChipBandwidthAdd:3",
+      "cost": "2:1:10806007:5/2:1:10802007:5/2:1:10806006:8/2:1:10802006:8/"
     },
     {
       "id": "1010318606",
       "unit": "33",
       "type": "5",
-      "icon": "Icon_zoneskill_0003"
+      "icon": "Icon_zoneskill_0003",
+      "bonus": "PilotGammaChipBandwidthAdd:3",
+      "cost": "2:1:10806008:6/2:1:10802008:6/2:1:10806007:10/2:1:10802007:10/"
     },
     {
       "id": "1010318607",
       "unit": "35",
       "type": "5",
-      "icon": "Icon_zoneskill_0003"
+      "icon": "Icon_zoneskill_0003",
+      "bonus": "PilotGammaChipBandwidthAdd:3",
+      "cost": "2:1:10805008:12/2:1:10806008:12/2:1:10805007:20/2:1:10806007:20/"
     },
     {
       "id": "1010318608",
       "unit": "3",
       "type": "1",
-      "icon": "Icon_zoneskill_0001"
+      "icon": "Icon_zoneskill_0001",
+      "cost": "2:1:10805002:2/"
     },
     {
       "id": "1010318609",
       "unit": "11",
       "type": "1",
-      "icon": "Icon_zoneskill_0002"
+      "icon": "Icon_zoneskill_0002",
+      "cost": "2:1:10805004:4/2:1:10805003:6/"
     },
     {
       "id": "1010318610",
       "unit": "15",
       "type": "1",
-      "icon": "Icon_zoneskill_0004"
+      "icon": "Icon_zoneskill_0004",
+      "cost": "2:1:10805005:5/2:1:10805004:8/"
     },
     {
       "id": "1010318611",
       "unit": "27",
       "type": "1",
-      "icon": "Icon_zoneskill_0005"
+      "icon": "Icon_zoneskill_0005",
+      "bonus": "PilotGammaChipBandwidthAdd:4",
+      "cost": "2:1:10805007:5/2:1:10801007:5/2:1:10805006:8/2:1:10801006:8/"
     },
     {
       "id": "1010318612",
       "unit": "1",
       "type": "0",
-      "skill": "1010318602"
+      "bonus": "PilotBasePropertySnipeAdd:20",
+      "cost": "2:1:10805001:2/",
+      "skill": "301502"
     },
     {
       "id": "1010318613",
       "unit": "5",
       "type": "0",
-      "skill": "1010318603"
+      "bonus": "PilotBasePropertySnipeAdd:24",
+      "cost": "2:1:10806002:2/",
+      "skill": "301503"
     },
     {
       "id": "1010318614",
       "unit": "7",
       "type": "0",
-      "skill": "1010318604"
+      "bonus": "PilotBasePropertyDefenseAdd:20",
+      "cost": "2:1:10805003:3/2:1:10805002:5/",
+      "skill": "301504"
     },
     {
       "id": "1010318615",
       "unit": "9",
       "type": "0",
-      "skill": "1010318605"
+      "bonus": "PilotBasePropertyDefenseAdd:24",
+      "cost": "2:1:10806003:3/2:1:10806002:5/",
+      "skill": "301505"
     },
     {
       "id": "1010318616",
       "unit": "13",
       "type": "0",
-      "skill": "1010318606"
+      "bonus": "PilotBasePropertySnipeAdd:42",
+      "cost": "2:1:10806004:4/2:1:10806003:6/",
+      "skill": "301506"
     },
     {
       "id": "1010318617",
       "unit": "21",
       "type": "0",
-      "skill": "1010318607"
+      "bonus": "PilotBasePropertyDefenseAdd:50",
+      "cost": "2:1:10805006:6/2:1:10805005:10/",
+      "skill": "301507"
     },
     {
       "id": "1010318618",
       "unit": "31",
       "type": "0",
-      "skill": "1010318608"
+      "bonus": "PilotBasePropertySnipeAdd:135",
+      "cost": "2:1:10805008:6/2:1:10801008:6/2:1:10805007:10/2:1:10801007:10/",
+      "skill": "301508"
     },
     {
       "id": "1010318619",
       "unit": "2",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertyDefenseAdd:15",
+      "cost": "2:1:10806001:2/"
     },
     {
       "id": "1010318620",
       "unit": "4",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertyDefenseAdd:18",
+      "cost": "2:1:10805002:2/"
     },
     {
       "id": "1010318621",
       "unit": "6",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertySnipeAdd:20",
+      "cost": "2:1:10806002:2/"
     },
     {
       "id": "1010318622",
       "unit": "8",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertySnipeAdd:30",
+      "cost": "2:1:10805003:3/2:1:10805002:5/"
     },
     {
       "id": "1010318623",
       "unit": "10",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertySnipeAdd:25",
+      "cost": "2:1:10806003:3/2:1:10806002:5/"
     },
     {
       "id": "1010318624",
       "unit": "12",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertyDefenseAdd:30",
+      "cost": "2:1:10805004:4/2:1:10805003:6/"
     },
     {
       "id": "1010318625",
       "unit": "14",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertyDefenseAdd:25",
+      "cost": "2:1:10806004:4/2:1:10806003:6/"
     },
     {
       "id": "1010318626",
       "unit": "16",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertySnipeAdd:66",
+      "cost": "2:1:10805005:5/2:1:10805004:8/"
     },
     {
       "id": "1010318627",
       "unit": "18",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertyDefenseAdd:48",
+      "cost": "2:1:10805005:5/2:1:10805004:8/"
     },
     {
       "id": "1010318628",
       "unit": "20",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertySnipeAdd:55",
+      "cost": "2:1:10806005:5/2:1:10806004:8/"
     },
     {
       "id": "1010318629",
       "unit": "22",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertyDefenseAdd:60",
+      "cost": "2:1:10805006:6/2:1:10805005:10/"
     },
     {
       "id": "1010318630",
       "unit": "24",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertySnipeAdd:84",
+      "cost": "2:1:10805006:6/2:1:10805005:10/"
     },
     {
       "id": "1010318631",
       "unit": "26",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertySnipeAdd:70",
+      "cost": "2:1:10806006:6/2:1:10806005:10/"
     },
     {
       "id": "1010318632",
       "unit": "28",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertySnipeAdd:108",
+      "cost": "2:1:10805007:5/2:1:10801007:5/2:1:10805006:8/2:1:10801006:8/"
     },
     {
       "id": "1010318633",
       "unit": "30",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertyDefenseAdd:70",
+      "cost": "2:1:10806007:5/2:1:10802007:5/2:1:10806006:8/2:1:10802006:8/"
     },
     {
       "id": "1010318634",
       "unit": "32",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertyDefenseAdd:120",
+      "cost": "2:1:10805008:6/2:1:10801008:6/2:1:10805007:10/2:1:10801007:10/"
     },
     {
       "id": "1010318635",
       "unit": "34",
       "type": "2",
-      "icon": "3-1"
+      "icon": "3-1",
+      "bonus": "PilotBasePropertyDefenseAdd:100",
+      "cost": "2:1:10806008:6/2:1:10802008:6/2:1:10806007:10/2:1:10802007:10/"
     },
     {
       "id": "1010318636",
       "unit": "3",
       "type": "0",
-      "skill": "1010318601"
+      "skill": "301501"
     }
   ]
 }

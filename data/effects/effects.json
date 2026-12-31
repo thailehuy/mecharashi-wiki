@@ -3572,11 +3572,11 @@
   },
   {
    "name": "Clause",
-   "effect": "Triggers <buf ID=1010318603>[Risk Liquidation]</buf> at <color=#F74848>10</color> stacks. Stacks up to <color=#F74848>20</color> times.",
+   "effect": "Triggers <buf ID=900200>[Risk Liquidation]</buf> at <color=#F74848>10</color> stacks. Stacks up to <color=#F74848>20</color> times.",
    "kind": "other",
    "carriers": [],
    "ids": [
-    "1010318602"
+    "3015503"
    ]
   },
   {
@@ -6474,8 +6474,8 @@
   },
   {
    "name": "Dividend Transfer",
-   "effect": "After actively attacking, can trigger <buf ID=900004>[Re-ATK]</buf>, and can move <color=#F74848>2</color> tiles before attacking. Removes <color=#F74848>1</color> stack after triggering. Stacks up to <color=#F74848>2</color> times. Can trigger <color=#F74848>1</color> time per turn.",
-   "kind": "other",
+   "effect": "After actively attacking, can trigger <buf ID=900004>[Re-ATK]</buf>, and can move <color=#F74848>2</color> tiles before attacking. Removes <color=#F74848>1</color> stack after triggering. Stacks up to <color=#F74848>2</color> times.",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -6489,7 +6489,7 @@
     }
    ],
    "ids": [
-    "1010318605"
+    "3015412"
    ]
   },
   {
@@ -12052,10 +12052,10 @@
   {
    "name": "Harassment Round",
    "effect": "After actively attacking with a Sniper Rifle, inflicts <buf ID=7101505>[Crash]</buf> on the target, lasting for <color=#F74848>1</color> turn. Removed after triggering.",
-   "kind": "other",
+   "kind": "buff",
    "carriers": [],
    "ids": [
-    "1010318606"
+    "3015041"
    ]
   },
   {
@@ -23508,7 +23508,7 @@
     }
    ],
    "ids": [
-    "1010318603"
+    "900200"
    ]
   },
   {
@@ -27461,7 +27461,7 @@
   {
    "name": "Trap Contract",
    "effect": "<buf ID=900176>[Non-Percentage-Based Fixed DMG]</buf> taken increases by <color=#F74848>15%</color>, lasting for <color=#F74848>1</color> turn.",
-   "kind": "other",
+   "kind": "debuff",
    "carriers": [
     {
      "t": "pilot",
@@ -27475,7 +27475,7 @@
     }
    ],
    "ids": [
-    "1010318607"
+    "3015072"
    ]
   },
   {
@@ -28136,7 +28136,7 @@
   },
   {
    "name": "Unilateral Agreement",
-   "effect": "Each time a debuff is successfully inflicted on an enemy, that enemy gains <color=#F74848>1</color> stack of <buf ID=1010318602>[Clause]</buf>. If an enemy carrying <color=#F74848>10</color> or more stacks of <buf ID=1010318602>[Clause]</buf> is actively attacked and hit, <buf ID=1010318603>[Risk Liquidation]</buf> is triggered after combat and <color=#F74848>10</color> stacks of <buf ID=1010318602>[Clause]</buf> are removed. <buf ID=1010318602>[Clause]</buf> stacks up to <color=#F74848>20</color> times.",
+   "effect": "Each time a debuff is successfully inflicted on an enemy, that enemy gains <color=#F74848>1</color> stack of <buf ID=3015503>[Clause]</buf>. If an enemy carrying <color=#F74848>10</color> or more stacks of <buf ID=3015503>[Clause]</buf> is actively attacked and hit, <buf ID=900200>[Risk Liquidation]</buf> is triggered after combat and <color=#F74848>10</color> stacks of <buf ID=3015503>[Clause]</buf> are removed. <buf ID=3015503>[Clause]</buf> stacks up to <color=#F74848>20</color> times.",
    "kind": "other",
    "carriers": [
     {
@@ -28151,7 +28151,7 @@
     }
    ],
    "ids": [
-    "1010318601"
+    "3015517"
    ]
   },
   {
@@ -29160,8 +29160,8 @@
   },
   {
    "name": "Winning Chip",
-   "effect": "Sniper Rifle normal attacks and Sniper Rifle active attack skills activated in the Bionic Computer can use <buf ID=900014>[Aiming]</buf>. Each stack increases Sniper Rifle DMG and Crit Rate by <color=#F74848>5%</color>. Stacks up to <color=#F74848>7</color> times.",
-   "kind": "other",
+   "effect": "Sniper Rifle normal attacks and Sniper Rifle active attack skills activated in the Bionic Computer can use <buf ID=900014>[Aiming]</buf>. Each stack increases Sniper Rifle DMG and Crit Rate by <color=#F74848>5%</color>. Stacks up to <color=#F74848>5</color> times.",
+   "kind": "buff",
    "carriers": [
     {
      "t": "pilot",
@@ -29179,7 +29179,7 @@
     }
    ],
    "ids": [
-    "1010318604"
+    "3015507"
    ]
   },
   {
