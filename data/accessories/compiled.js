@@ -422,6 +422,7 @@ window.AccessoriesData = {
       "en_name": "Prevail",
       "en_describe": "When actively attacking, if possessing <color=#F74848>3</color> or more buffs",
       "en_type": "Special Effects",
+      "label": "active",
       "notes": "Two-Handed Weapons and Backpack weapons only",
       "cos": [
         16
@@ -444,6 +445,7 @@ window.AccessoriesData = {
       "en_name": "Spring",
       "en_describe": "When actively attacking, if HP is at <color=#F74848>100%</color>",
       "en_type": "HP Related",
+      "label": "active",
       "notes": "Two-Handed Weapons and Backpack weapons only",
       "cos": [
         14,
@@ -470,6 +472,7 @@ window.AccessoriesData = {
       "en_name": "Equanimity",
       "en_describe": "Before actively attacking without having moved this turn",
       "en_type": "Movement Related",
+      "label": "active",
       "notes": "Two-Handed Weapons and Backpack weapons only",
       "cos": [
         13,
@@ -498,6 +501,7 @@ window.AccessoriesData = {
       "en_name": "Oppress",
       "en_describe": "When initiating combat, if the target cannot retaliate",
       "en_type": "Distance Related",
+      "label": "initiating",
       "notes": "Two-Handed Weapons only.\nNot triggerable by Tactical Weapons",
       "cos": [
         12,
@@ -524,6 +528,7 @@ window.AccessoriesData = {
       "en_name": "Break",
       "en_describe": "When initiating combat and breaking a part",
       "en_type": "Attack Result",
+      "label": "initiating",
       "notes": "Two-Handed Weapons only.\nNot triggerable by Tactical Weapons",
       "cos": [
         15
@@ -546,6 +551,7 @@ window.AccessoriesData = {
       "en_name": "Discharge",
       "en_describe": "When executing skills that cost <color=#F74848>4</color> or more AP",
       "en_type": "AP Related",
+      "label": "any",
       "notes": "Two-Handed Weapons and Backpack weapons only",
       "cos": [
         12,
@@ -570,6 +576,7 @@ window.AccessoriesData = {
       "en_name": "Accurate",
       "en_describe": "When initiating combat, if Hit Rate exceeds <color=#F74848>80%</color>",
       "en_type": "Hit Related",
+      "label": "initiating",
       "notes": "Two-Handed Weapons only.\nNot triggerable by Tactical Weapons",
       "cos": [
         15,
@@ -594,6 +601,7 @@ window.AccessoriesData = {
       "en_name": "Annihilate",
       "en_describe": "When initiating combat, if target’s HP is lower than <color=#F74848>50%</color>",
       "en_type": "HP Related",
+      "label": "initiating",
       "notes": "Two-Handed Weapons only.\nNot triggerable by Tactical Weapons",
       "cos": [
         14,
@@ -618,6 +626,7 @@ window.AccessoriesData = {
       "en_name": "Tackle",
       "en_describe": "When initiating combat, if target’s HP is higher than <color=#F74848>50%</color>",
       "en_type": "HP Related",
+      "label": "initiating",
       "notes": "Two-Handed Weapons only.\nNot triggerable by Tactical Weapons",
       "cos": [
         13
@@ -640,6 +649,7 @@ window.AccessoriesData = {
       "en_name": "Crisis",
       "en_describe": "When actively attacking, if HP is lower than <color=#F74848>50%</color>",
       "en_type": "HP Related",
+      "label": "active",
       "notes": "Two-Handed Weapons and Backpack weapons only",
       "cos": [
         13,
@@ -668,6 +678,7 @@ window.AccessoriesData = {
       "en_name": "Confront",
       "en_describe": "When actively attacking, if HP is higher than <color=#F74848>50%</color>",
       "en_type": "HP Related",
+      "label": "active",
       "notes": "Two-Handed Weapons and Backpack weapons only",
       "cos": [
         12,
@@ -694,6 +705,7 @@ window.AccessoriesData = {
       "en_name": "Collaborate",
       "en_describe": "When launching a Link Attack",
       "en_type": "Attack Type",
+      "label": "special",
       "notes": "Two-Handed Weapons only.\nNot triggerable by Tactical Weapons.\nNot triggerable by Melee Weapons",
       "cos": [
         13,
@@ -722,6 +734,7 @@ window.AccessoriesData = {
       "en_name": "Combo",
       "en_describe": "When triggering a Flurry Strike or Gusty Strike",
       "en_type": "Attack Type",
+      "label": "special",
       "notes": "Two-Handed Weapons only.\nNot triggerable by Tactical Weapons",
       "cos": [
         12,
@@ -752,6 +765,7 @@ window.AccessoriesData = {
       "en_name": "Vigilant",
       "en_describe": "When triggering Vigilant Shot",
       "en_type": "Attack Type",
+      "label": "special",
       "notes": "Two-Handed Weapons and Backpack weapons only\nRanged Weapons only",
       "cos": [
         16
@@ -774,6 +788,7 @@ window.AccessoriesData = {
       "en_name": "Retaliation",
       "en_describe": "When retaliating",
       "en_type": "Attack Type",
+      "label": "special",
       "notes": "Two-Handed Weapons only.\nNot triggerable by Tactical Weapons",
       "cos": [
         13,
@@ -802,6 +817,7 @@ window.AccessoriesData = {
       "en_name": "Invasion",
       "en_describe": "When actively executing an AoE Skill",
       "en_type": "Attack Type",
+      "label": "code",
       "notes": "Two-Handed Weapons and Backpack weapons only",
       "cos": [
         12,
@@ -1572,6 +1588,7 @@ window.AccessoriesData = {
       "en_name": "Excitement",
       "en_describe": "When initiating combat if landing a critical hit",
       "en_type": "Attack Result",
+      "label": "initiating",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         16
@@ -1594,6 +1611,7 @@ window.AccessoriesData = {
       "en_name": "Swift Strike",
       "en_describe": "When triggering <buf ID=900004>[Re-ATK]</buf>",
       "en_type": "Attack Type",
+      "label": "special",
       "notes": "",
       "cos": [
         16
@@ -1616,6 +1634,7 @@ window.AccessoriesData = {
       "en_name": "Duel",
       "en_describe": "When initiating combat, if the target can retaliate",
       "en_type": "Distance Related",
+      "label": "initiating",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         16
@@ -1638,6 +1657,7 @@ window.AccessoriesData = {
       "en_name": "Assail",
       "en_describe": "When initiating combat, if the target part is not destroyed",
       "en_type": "HP Related",
+      "label": "initiating",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         15,
@@ -1662,6 +1682,7 @@ window.AccessoriesData = {
       "en_name": "Dogfight",
       "en_describe": "When initiating combat against a target within <color=#F74848>1</color> adjacent tile",
       "en_type": "Distance Related",
+      "label": "initiating",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         15,
@@ -1686,6 +1707,7 @@ window.AccessoriesData = {
       "en_name": "Synergy",
       "en_describe": "When attacking with two weapons simultaneously",
       "en_type": "Attack Type",
+      "label": "any",
       "notes": "Cannot be triggered by Two-Handed Weapons",
       "cos": [
         15,
@@ -1710,6 +1732,7 @@ window.AccessoriesData = {
       "en_name": "Obliterate",
       "en_describe": "When actively attacking, if the target has <color=#F74848>3</color> or more debuffs",
       "en_type": "Special Effects",
+      "label": "initiating",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         14,
@@ -1734,6 +1757,7 @@ window.AccessoriesData = {
       "en_name": "Rush",
       "en_describe": "If distance moved before actively attacking isgreater than or equal to <color=#F74848>4</color> tiles",
       "en_type": "Movement Related",
+      "label": "active",
       "notes": "",
       "cos": [
         14,
@@ -1760,6 +1784,7 @@ window.AccessoriesData = {
       "en_name": "Expanse",
       "en_describe": "When actively attacking targets that are <color=#F74848>4</color> or more tiles away",
       "en_type": "Distance Related",
+      "label": "initiating",
       "notes": "Not triggerable by Tactical Weapons.\nNot triggerable by Melee Weapons",
       "cos": [
         14,
@@ -1786,6 +1811,7 @@ window.AccessoriesData = {
       "en_name": "Restrain",
       "en_describe": "When actively attacking targets within <color=#F74848>3</color> tiles",
       "en_type": "Distance Related",
+      "label": "initiating",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         13,
@@ -1810,6 +1836,7 @@ window.AccessoriesData = {
       "en_name": "Prevail",
       "en_describe": "When actively attacking, if possessing <color=#F74848>3</color> or more buffs",
       "en_type": "Special Effects",
+      "label": "active",
       "notes": "",
       "cos": [
         13,
@@ -1838,6 +1865,7 @@ window.AccessoriesData = {
       "en_name": "Code Lock",
       "en_describe": "When actively attacking, if any code skill is on cooldown",
       "en_type": "Attack Type",
+      "label": "active",
       "notes": "",
       "cos": [
         13,
@@ -1866,6 +1894,7 @@ window.AccessoriesData = {
       "en_name": "Spring",
       "en_describe": "When actively attacking, if HP is at <color=#F74848>100%</color>",
       "en_type": "HP Related",
+      "label": "active",
       "notes": "",
       "cos": [
         12,
@@ -1896,6 +1925,7 @@ window.AccessoriesData = {
       "en_name": "Equanimity",
       "en_describe": "Before actively attacking without having moved this turn",
       "en_type": "Movement Related",
+      "label": "active",
       "notes": "",
       "cos": [
         12,
@@ -1922,6 +1952,7 @@ window.AccessoriesData = {
       "en_name": "Oppress",
       "en_describe": "When initiating combat, if the target cannot retaliate",
       "en_type": "Distance Related",
+      "label": "initiating",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         11,
@@ -1946,6 +1977,7 @@ window.AccessoriesData = {
       "en_name": "Break",
       "en_describe": "When initiating combat and breaking a part",
       "en_type": "Attack Result",
+      "label": "initiating",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         11,
@@ -1972,6 +2004,7 @@ window.AccessoriesData = {
       "en_name": "Discharge",
       "en_describe": "When executing skills that cost <color=#F74848>4</color> or more AP",
       "en_type": "AP Related",
+      "label": "any",
       "notes": "",
       "cos": [
         11,
@@ -1996,6 +2029,7 @@ window.AccessoriesData = {
       "en_name": "Accurate",
       "en_describe": "When initiating combat, if Hit Rate exceeds <color=#F74848>80%</color>",
       "en_type": "Hit Related",
+      "label": "initiating",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         11,
@@ -2028,6 +2062,7 @@ window.AccessoriesData = {
       "en_name": "Annihilate",
       "en_describe": "When initiating combat, if target’s HP is lower than <color=#F74848>50%</color>",
       "en_type": "HP Related",
+      "label": "initiating",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         11,
@@ -2054,6 +2089,7 @@ window.AccessoriesData = {
       "en_name": "Tackle",
       "en_describe": "When initiating combat, if target’s HP is higher than <color=#F74848>50%</color>",
       "en_type": "HP Related",
+      "label": "initiating",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         12,
@@ -2084,6 +2120,7 @@ window.AccessoriesData = {
       "en_name": "Crisis",
       "en_describe": "When actively attacking, if HP is lower than <color=#F74848>50%</color>",
       "en_type": "HP Related",
+      "label": "active",
       "notes": "",
       "cos": [
         11,
@@ -2114,6 +2151,7 @@ window.AccessoriesData = {
       "en_name": "Confront",
       "en_describe": "When actively attacking, if HP is higher than <color=#F74848>50%</color>",
       "en_type": "HP Related",
+      "label": "active",
       "notes": "",
       "cos": [
         12,
@@ -2138,6 +2176,7 @@ window.AccessoriesData = {
       "en_name": "Defend",
       "en_describe": "When the shield-bearing Arm is attacked",
       "en_type": "Damage Taken",
+      "label": "defense",
       "notes": "Shield Weapons only",
       "cos": [
         12,
@@ -2168,6 +2207,7 @@ window.AccessoriesData = {
       "en_name": "Collaborate",
       "en_describe": "When launching a Link Attack",
       "en_type": "Attack Type",
+      "label": "special",
       "notes": "Not triggerable by Melee Weapons",
       "cos": [
         11,
@@ -2198,6 +2238,7 @@ window.AccessoriesData = {
       "en_name": "Combo",
       "en_describe": "When triggering a Flurry Strike or Gusty Strike",
       "en_type": "Attack Type",
+      "label": "special",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         12,
@@ -2228,6 +2269,7 @@ window.AccessoriesData = {
       "en_name": "Vigilant",
       "en_describe": "When triggering Vigilant Shot",
       "en_type": "Attack Type",
+      "label": "special",
       "notes": "Ranged Weapons only",
       "cos": [
         11,
@@ -2252,6 +2294,7 @@ window.AccessoriesData = {
       "en_name": "Retaliation",
       "en_describe": "When retaliating",
       "en_type": "Attack Type",
+      "label": "special",
       "notes": "Not triggerable by Tactical Weapons",
       "cos": [
         11,
@@ -2282,6 +2325,7 @@ window.AccessoriesData = {
       "en_name": "Invasion",
       "en_describe": "When actively executing an AoE Skill",
       "en_type": "Attack Type",
+      "label": "code",
       "notes": "",
       "cos": [
         11,

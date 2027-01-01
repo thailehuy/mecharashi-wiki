@@ -17,6 +17,21 @@ var ACC_TAG_LABEL = {
   '受擊相關': 'Hit Received',
 };
 
+// Texts that differ from the modules' (MODULE_LABELS in modules.js) because a
+// trigger's label is about when it can fire. No trigger is a Utility one.
+var ACC_LABEL_TEXT = {
+  code:    'Only Code + Attack skills that are AoE.',
+  special: 'Tied to one kind of attack: retaliation, Link Attack, Vigilant Shot, Flurry Strike, Gusty Strike or Re-ATK.',
+  defense: 'When the ST is attacked.',
+};
+
+// `label` of each trigger in data/accessories/compiled.json
+function accLabels() {
+  return MODULE_LABELS
+    .filter(function (l) { return l[0] !== 'utility'; })
+    .map(function (l) { return [l[0], l[1], ACC_LABEL_TEXT[l[0]] || l[2]]; });
+}
+
 Pages.accessories = {
   title: 'Accessories',
 
@@ -33,6 +48,7 @@ Pages.accessories = {
     var self = this;
     var all = (window.AccessoriesData || {}).accessories || [];
     self._factors = self._factorIndex();
+    var labels = accLabels();
 
     var triggers  = all.filter(function (a) { return a.type === '觸元件'; });
     var reactions = all.filter(function (a) { return a.type === '應元件'; });
@@ -168,6 +184,7 @@ Pages.accessories = {
         '</div>' +
         '<p class="ac-section-footnote acc-co-note">The numbers in the CO columns mean the number of weapons carrying that could drop that accessory. The real drop chance is unknown.</p>' +
         '<p class="dispatch-intro">Proc rate = 40% ÷ (TA probability factor × RA probability factor) (Max proc rate is 100%)</p>' +
+        ModuleLabel.glossaryHtml(labels, 'Trigger labels: when the trigger can activate') +
         sectionsHtml +
         '<a class="back-to-top" id="acc-back-top" href="#">&#8593; Top</a>' +
       '</div>'
@@ -258,6 +275,7 @@ Pages.accessories = {
 
   _renderSection: function (title, items, allCOs) {
     var self = this;
+    var labels = accLabels();
     var anchorId = title === 'Triggers' ? 'acc-triggers' : 'acc-reactions';
     var sorted = items.slice().sort(function (a, b) {
       var la = self._typeLabel(a);
@@ -317,6 +335,7 @@ Pages.accessories = {
                   '<span class="acc-name">' + $('<span>').text(displayName).html() + '</span>' +
                   (isW ? '<span class="acc-w-badge">W</span>' : '') +
                   (lv ? '<span class="acc-level">Lv.' + lv + '</span>' : '') +
+                  (a.label ? ModuleLabel.html(a.label, labels) : '') +
                 '</div>' +
                 '<p class="acc-desc">' + Glossary.parseEffects(a.en_describe || a.describe) + '</p>' +
               '</div>' +

@@ -29,19 +29,21 @@ var MODULE_LABELS = [
 ];
 
 var ModuleLabel = {
-  html: function (key) {
-    var label = MODULE_LABELS.find(function (l) { return l[0] === key; });
+  // `labels` / `title`: another page's own wording (the Accessories page)
+  html: function (key, labels) {
+    var label = (labels || MODULE_LABELS).find(function (l) { return l[0] === key; });
     if (!label) return '';
     return '<span class="module-label module-label-' + key + '" title="' + label[2] + '">' + label[1] + '</span>';
   },
 
-  glossaryHtml: function () {
+  glossaryHtml: function (labels, title) {
+    labels = labels || MODULE_LABELS;
     return (
       '<div class="module-label-glossary">' +
-        '<div class="module-label-glossary-title">Labels: when the module\'s main effect applies</div>' +
+        '<div class="module-label-glossary-title">' + (title || 'Labels: when the module\'s main effect applies') + '</div>' +
         '<dl>' +
-          MODULE_LABELS.map(function (l) {
-            return '<div><dt>' + ModuleLabel.html(l[0]) + '</dt><dd>' + l[2] + '</dd></div>';
+          labels.map(function (l) {
+            return '<div><dt>' + ModuleLabel.html(l[0], labels) + '</dt><dd>' + l[2] + '</dd></div>';
           }).join('') +
         '</dl>' +
       '</div>'
