@@ -102,7 +102,8 @@ js/
 scripts/                          # Every build script; run them from the repo root (python3 scripts/<name>.py)
   compile.py                      # Builds the page bundles from data/db/ (see below), then runs generate-index-maps.py
   stamp_versions.py               # Adds ?v=<file hash> to index.html's local CSS/JS URLs so browsers don't keep stale copies after a deploy (run in CI before build_pages.py; don't commit its output)
-  build_pages.py                  # Generates per-route/per-item pages (gitignored; run in CI)
+  build_pages.py                  # Generates per-route/per-item pages and sitemap.xml (gitignored; run in CI)
+  page_content.py                 # The static text build_pages.py puts in those pages for search engines and AI crawlers
   check_skins.py                  # Fills each pilot's skin letters in data/db/pilots.json from the assets repo's half-body portraits
   extract-chain-traits.py         # → data/accessories/chain-traits.js/json (ChainTraitsData, SSR TAs/RAs + blocked pairs from the mined DB)
   generate-index-maps.py          # → data/builder/index-maps.js/json (BuilderIndexMaps)
@@ -326,6 +327,19 @@ Then open `http://localhost:8080/`, or an item page directly, e.g. `http://local
 - Re-run `build_pages.py` after `compile.py` or after editing `index.html`, since each generated page is a copy of `index.html` filled in from the compiled data.
 - `python3 scripts/build_pages.py --clean` removes the generated folders. They're gitignored, so leaving them is harmless — the deploy workflow regenerates them on every push.
 
+### Search engines and AI crawlers
+
+Most AI crawlers don't run JavaScript, and search engines only do so later, so the generated pages don't rely on it:
+
+- **Static text** — `scripts/page_content.py` writes each page's text (entries, tables, links to every item) into its `#app-content`; `js/app.js` replaces it when the app renders. It must only say what the rendered page says. Pilots, STs, weapons, backpacks, modules and bosses reuse the entries of `build_llm_context.py`. Shops, R&D Bonus, Crit & Dodge and Builder only have their summary.
+- **Head tags** — own `<title>`, description, canonical URL and schema.org data (page, breadcrumbs) per page, from `build_pages.py`. The Pilots page is the site root, so `pilots/` names the root as its canonical. `updateHead()` in `js/app.js` keeps the title and canonical right as visitors click around.
+- **`sitemap.xml`** lists every page with its picture (gitignored, written by `build_pages.py`); `robots.txt` points to it and lets every crawler in; `404.html` is the not-found page.
+- **`llms.txt`** links `llms-full.txt` and the same text split by section in `llms/`.
+
+The site root is `index.html` itself, which every other page is copied from. Only the deploy workflow fills it in, with `build_pages.py --root`; don't run that locally, or undo it with `git checkout index.html`.
+
+A new page needs a description in `MISC_DESCRIPTIONS` or `LIST_DESCRIPTIONS` (`build_pages.py` stops without one) and, if it has text of its own, a `list_<route>` / `item_<route>` method in `page_content.py`.
+
 ### Link previews
 
 Facebook/Discord don't run JavaScript and ignore the `#...` part of a URL, so the preview card comes from the `og:`/`twitter:` meta tags in each generated page's static HTML. `build_pages.py` writes those per page:
@@ -336,7 +350,7 @@ Facebook/Discord don't run JavaScript and ignore the `#...` part of a URL, so th
 | Armed Conquest season (`armedconquest/<season>/`) | Last boss's portrait + `Armed Conquest season 13 (v2.5)` then the bosses by stage |
 | Refactor-in-Crisis theme (`refactorincrisis/<slug>/`) | Theme picture + `Refactor-in-Crisis theme 01: Beyond the Scenery` then its protagonists |
 | Pages with a summary (Dispatch, EX Skills, Shops, Upgrades, ST/Pilot Stats, Builder, Calculator, Glossary, R&D Bonus, Features, Bosses, All Bosses, Armed Conquest, Clearance Ops, Expansion Ops, Elite Battle, Simulated Battle, Covert Phantom, Refactor-in-Crisis, Memory Storm, Frontier Trial) | Home page image (`Pilot_13038A_half.png`, read from `index.html`'s `og:image`) as a small icon + summary from `MISC_DESCRIPTIONS` |
-| Other list pages and the home page | `index.html`'s own generic preview, retitled |
+| Other list pages and the home page | Home page image, large + summary from `LIST_DESCRIPTIONS` |
 
 Previews can't be seen by opening the page in a browser. To check them:
 

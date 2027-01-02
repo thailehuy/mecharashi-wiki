@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds llms-full.txt (and the short llms.txt index) at the site root:
+"""Builds llms-full.txt (plus the short llms.txt index and a file per section in llms/) at the site root:
 the wiki's pilots, STs, weapons, backpacks, modules, accessories, effects,
 glossary, EX skills, bosses, banners and dispatch table as one plain-text
 Markdown file for people to upload to ChatGPT, Claude, Gemini etc. and ask
@@ -48,6 +48,11 @@ def text(s):
 
 def url(route, name=None):
     return SITE + route + '/' + (slugify(name) + '/' if name else '')
+
+
+def weapon_url(w):
+    # Only signature weapons have a page of their own (as in build_pages.weapons()).
+    return url('weapons', w['name'] if w.get('quality') == 'SSSR' and w.get('version') else None)
 
 
 def image(path):
@@ -239,7 +244,7 @@ def weapons(out):
             bits.append(f'v{w["version"]}')
         if w.get('ac'):
             bits.append(f'Armed Conquest {w["ac"]} reward')
-        out.append(' | '.join(bits) + f' | {url("weapons", w["name"])}')
+        out.append(' | '.join(bits) + f' | {weapon_url(w)}')
         icon = {'10215123': 'Icon_weapon_10200501'}.get(w['ID'], w['icon'])  # as in build_pages.weapons()
         img = image(f'data/weapons/icons/{WEAPON_ICON_FOLDER.get(w["type"], "")}/{icon}.png')
         if img:
@@ -527,6 +532,11 @@ INDEX = """# Mecharashi Wiki
 
 The complete content as one text file, for AI assistants: {site}llms-full.txt
 How to use it with ChatGPT, Claude or Gemini: {site}aihelp/
+Every page's text is also in its HTML (no JavaScript needed); all page URLs: {site}sitemap.xml
+Rarity, lowest to highest: R, SR, SSR, SSSR/UR. Entries with a version later than v{ver} are not out on global yet.
+
+## One section per file (plain text, smaller than the complete file)
+{files}
 
 ## Main pages
 - [Pilots]({site}): every pilot, their talents, skills and Neural Drive
@@ -537,20 +547,55 @@ How to use it with ChatGPT, Claude or Gemini: {site}aihelp/
 - [Accessories]({site}accessories/)
 - [Effects]({site}effects/): every buff and debuff and who carries it
 - [Bosses]({site}bosses/): Armed Conquest and Clearance Ops
-- [Banner List]({site}banners/)
+- [Banner List]({site}banners/): every pilot and ST banner with its dates
+- [Events]({site}events/): dates, story, rewards and shop of every event
+- [Story]({site}story/): main story, side stories and the world's encyclopedia
+- [Dispatch]({site}dispatch/): which STs each dispatch group gets, by patch
+- [ST Stats Table]({site}ststats/) and [Pilot Stats Table]({site}pilotstats/)
+- [Upgrades]({site}upgrades/): R&D bonuses and features, how crit and dodge work
+- [Expansion Ops]({site}expansionops/): Elite Battle, Simulated Battle, Memory Storm, Frontier Trial
+- [Covert Phantom]({site}covertphantom/)
+- [Refactor-in-Crisis]({site}refactorincrisis/)
+- [Glossary]({site}glossary/)
+- [Calculator]({site}calculator/): loadout Builder, DMG Calc and dispatch calculator
 """
+
+
+# (section, its file in llms/, what it holds)
+SECTIONS = [
+    (pilots, 'pilots', 'pilots'),
+    (mechs, 'sts', 'STs (mechs)'),
+    (weapons, 'weapons', 'weapons'),
+    (backpacks, 'backpacks', 'backpacks'),
+    (modules, 'modules', 'modules'),
+    (accessories, 'accessories', 'accessories, equipment rules and accessory chains'),
+    (effects, 'effects', 'effects (buffs, debuffs and other)'),
+    (glossary, 'glossary', 'glossary and EX skills'),
+    (bosses, 'bosses', 'Armed Conquest and Clearance Ops bosses'),
+    (banners, 'banners', 'gacha banners'),
+    (dispatch, 'dispatch', 'dispatch table'),
+]
 
 
 def main():
     ver = global_version()
     out = [HEADER.format(site=SITE, today=date.today().isoformat(), ver=ver)]
-    for section in (pilots, mechs, weapons, backpacks, modules, accessories, effects, glossary, bosses, banners, dispatch):
-        section(out)
+    os.makedirs(os.path.join(ROOT, 'llms'), exist_ok=True)
+    files = []
+    for section, name, label in SECTIONS:
+        part = []
+        section(part)
+        out += part
+        intro = (f'Mecharashi Wiki, {label}. Source: {SITE} (unofficial fan wiki). Global server v{ver}; entries with a '
+                 f'later version are not out on global yet. Everything in one file: {SITE}llms-full.txt\n\n')
+        with open(os.path.join(ROOT, 'llms', name + '.txt'), 'w', encoding='utf-8', newline='\n') as f:
+            f.write(intro + '\n'.join(part).rstrip() + '\n')
+        files.append(f'- [{label[0].upper() + label[1:]}]({SITE}llms/{name}.txt)')
     body = '\n'.join(out).rstrip() + '\n'
     with open(os.path.join(ROOT, 'llms-full.txt'), 'w', encoding='utf-8', newline='\n') as f:
         f.write(body)
     with open(os.path.join(ROOT, 'llms.txt'), 'w', encoding='utf-8', newline='\n') as f:
-        f.write(INDEX.format(site=SITE, ver=ver))
+        f.write(INDEX.format(site=SITE, ver=ver, files='\n'.join(files)))
     print(f'llms-full.txt: {len(body):,} chars (~{len(body) // 4:,} tokens)')
 
 

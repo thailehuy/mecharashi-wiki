@@ -6,10 +6,16 @@ part of a URL, so every item needs its own real file whose <head> carries
 that item's og:/twitter: tags. Each generated file is otherwise identical to
 index.html — it boots the same app, and js/app.js routes from the path.
 
+For search engines and AI crawlers, each page also gets a canonical URL, a
+description, schema.org data and its text as static HTML (scripts/page_content.py),
+and every page is listed in sitemap.xml.
+
 Run by .github/workflows/deploy.yml before upload; the output folders are
 gitignored. Usage:
 
-    python3 scripts/build_pages.py [SITE_URL]
+    python3 scripts/build_pages.py [SITE_URL] [--root]
+
+--root also fills in index.html itself (the deploy workflow only; don't commit that).
 
 SITE_URL is the absolute site root used for og:url/og:image (default: the
 site's custom domain). Run `python3 scripts/build_pages.py --clean` to delete the output.
@@ -250,7 +256,9 @@ def events():
             missions and f'{missions} missions',
             items and f'a shop of {items} items',
         ] if x)
-        yield ('events', e['slug'], e['name'] + ' — Event', f'{e["name"]} event ({when}) \n{lists[0].upper() + lists[1:]}',
+        # A rerun has its own page: say so, or both get the same title.
+        name = e['name'] + (f' (Rerun{" " + str(e["rerun"]) if e["rerun"] > 1 else ""})' if e.get('rerun') else '')
+        yield ('events', e['slug'], name + ' — Event', f'{e["name"]} event ({when}) \n{lists[0].upper() + lists[1:]}',
                ASSET_URL + quote(f'data/events/{e["image"]}.jpg'))
 
 
@@ -391,35 +399,82 @@ HUB_ROUTES = {
 }
 
 
-def misc_routes(index_html):
-    """Routes whose generated page gets its own preview description."""
-    return list(MISC_DESCRIPTIONS)
+# Search descriptions of the list pages that keep index.html's large preview picture.
+LIST_DESCRIPTIONS = {
+    'home':        'An unofficial English wiki for Mecharashi: pilots, STs (mechs), weapons, backpacks, accessories, modules, bosses, banners and events.',
+    'pilots':      'Every pilot with their talents, skills, Neural Drive, stats and voice lines.',
+    'sts':         'Every ST (mech) with its firepower, part stats, weight and modules.',
+    'weapons':     'Every signature weapon with its passive skills and the pilot it belongs to.',
+    'backpacks':   'Every backpack by rarity, with its skill, weight and crafting materials.',
+    'accessories': 'Every Trigger (TA) and Reaction (RA) accessory, what it does and where it drops.',
+    'modules':     'Every ST module with its effect at each level and the STs that carry it.',
+    'events':      'Every limited-time event with its dates, story, stage rewards, missions and shop.',
+    'story':       'The main story, side stories and Armed Conquest story: stages, briefings, cutscenes and rewards.',
+}
 
 
-def page_html(index_html, depth, title, description=None, image=None, url=None):
-    out = index_html.replace('<base href="./" />', f'<base href="{"../" * depth}" />', 1)
-    out = re.sub(r'<title>.*?</title>', f'<title>{html.escape(title)} | {SITE_NAME}</title>', out, count=1)
-    if description is None:
-        # List pages keep index.html's generic preview, just retitled.
-        return re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*', r'\g<1>' + html.escape(title), out)
+def json_ld(data):
+    # "</" must not appear inside a <script> block.
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace('</', '<\\/') + '</script>'
+
+
+def structured_data(site_url, url, name, description, image, crumbs):
+    """schema.org data: the page, what it's about, and its breadcrumbs [(name, url)]."""
+    page = {
+        '@type': 'WebPage', '@id': url, 'url': url, 'name': name, 'description': description, 'inLanguage': 'en',
+        'primaryImageOfPage': {'@type': 'ImageObject', 'url': image},
+        'isPartOf': {'@type': 'WebSite', '@id': site_url + '#website', 'url': site_url, 'name': SITE_NAME, 'inLanguage': 'en'},
+        'about': {'@type': 'VideoGame', 'name': 'Mecharashi'},
+    }
+    graph = [page]
+    if crumbs:
+        graph.append({'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate(crumbs, 1)]})
+    return json_ld({'@context': 'https://schema.org', '@graph': graph})
+
+
+def page_html(index_html, depth, title, description, image, url, search_description=None, canonical=None,
+              content='', schema='', card='summary', full_title=None):
+    """index.html with this page's own head tags, and `content` (scripts/page_content.py)
+    where the app will render."""
+    out = index_html.replace('<base href="./" />', f'<base href="{"../" * depth or "./"}" />', 1)
 
     # &#10; keeps line breaks (pilot descriptions) out of the tag indentation below.
     e = lambda s: html.escape(s).replace('\n', '&#10;')
-    tags = '\n'.join([
+    tags = '\n'.join(x for x in [
+        f'<link rel="canonical" href="{e(canonical or url)}" />',
+        f'<meta name="description" content="{html.escape(search_description or description)}" />',
         '<meta property="og:type" content="website" />',
         f'<meta property="og:site_name" content="{SITE_NAME}" />',
         f'<meta property="og:url" content="{e(url)}" />',
         f'<meta property="og:title" content="{e(title)}" />',
         f'<meta property="og:description" content="{e(description)}" />',
         f'<meta property="og:image" content="{e(image)}" />',
-        '<meta name="twitter:card" content="summary" />',
+        f'<meta name="twitter:card" content="{card}" />',
         f'<meta name="twitter:title" content="{e(title)}" />',
         f'<meta name="twitter:description" content="{e(description)}" />',
         f'<meta name="twitter:image" content="{e(image)}" />',
-        f'<meta name="description" content="{e(description)}" />',
-    ])
-    out = re.sub(r'[ \t]*<meta (?:property="og:|name="twitter:)[^>]*>\n', '', out)
-    return out.replace('<title>', tags.replace('\n', '\n  ') + '\n  <title>', 1)
+        schema,
+    ] if x)
+    out = re.sub(r'[ \t]*<(?:meta (?:property="og:|name="(?:twitter:|description"))|link rel="canonical")[^>]*>\n', '', out)
+    head = tags.replace('\n', '\n  ') + f'\n  <title>{html.escape(full_title or f"{title} | {SITE_NAME}")}</title>'
+    out = re.sub(r'<title>.*?</title>', lambda m: head, out, count=1)
+    return out.replace(CONTENT_MARKER, f'<div id="app-content">{content}</div>', 1)
+
+
+CONTENT_MARKER = '<div id="app-content"></div>'
+
+
+def sitemap(pages):
+    """sitemap.xml of [(url, image or None)]. No <lastmod>: nothing here knows when
+    a single page last changed, and search engines ignore dates that are always new."""
+    rows = ''.join(
+        f'  <url><loc>{html.escape(u)}</loc>' +
+        (f'<image:image><image:loc>{html.escape(img)}</image:loc></image:image>' if img else '') + '</url>\n'
+        for u, img in pages)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + rows + '</urlset>\n')
 
 
 def write(rel_dir, content):
@@ -438,42 +493,85 @@ def main():
         index_html = f.read()
     routes = {**route_titles(index_html), **HUB_ROUTES}
 
-    if sys.argv[1:] == ['--clean']:
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    if '--clean' in sys.argv:
         for r in routes:
             shutil.rmtree(os.path.join(ROOT, r), ignore_errors=True)
+        if os.path.exists(os.path.join(ROOT, 'sitemap.xml')):
+            os.remove(os.path.join(ROOT, 'sitemap.xml'))
         print('Removed generated pages.')
         return
 
-    site_url = (sys.argv[1] if len(sys.argv) > 1 else DEFAULT_SITE_URL).rstrip('/') + '/'
-    if '<base href="./" />' not in index_html:
-        sys.exit('index.html is missing the <base href="./" /> base-path marker')
+    site_url = (args[0] if args else DEFAULT_SITE_URL).rstrip('/') + '/'
+    for marker in ('<base href="./" />', CONTENT_MARKER):
+        if marker not in index_html:
+            sys.exit(f'index.html is missing {marker} (or already holds a --root build: git checkout index.html)')
 
-    misc = misc_routes(index_html)
-    home_image = re.search(r'<meta property="og:image" content="([^"]+)"', index_html).group(1)
-    home_description = re.search(r'<meta property="og:description" content="([^"]+)"', index_html).group(1)
-    for r, label in routes.items():
-        shutil.rmtree(os.path.join(ROOT, r), ignore_errors=True)
-        if r in misc:
-            write(r, page_html(index_html, 1, label, MISC_DESCRIPTIONS.get(r, html.unescape(home_description)),
-                               absolute(site_url, home_image), site_url + r + '/'))
-        else:
-            write(r, page_html(index_html, 1, label))
+    # Imported here because page_content itself imports this file.
+    from page_content import Content, INTRO
+    content = Content(site_url, routes)
 
-    count = 0
-    for items in (pilots, mechs, weapons, backpacks, modules, ac_seasons, co_chapters, events, stories, elite_chapters,
-                  crisis_themes, effect_pages):
+    items = {}   # route -> [(slug, title, description, image)]
+    for source in (pilots, mechs, weapons, backpacks, modules, ac_seasons, co_chapters, events, stories, elite_chapters,
+                   crisis_themes, effect_pages):
         seen = {}
-        for route, param, title, description, image in items():
+        for route, param, title, description, image in source():
             slug = slugify(param)
             if not slug or slug in seen:
                 sys.exit(f'{route}: slug "{slug}" for {param!r} is empty or collides with {seen.get(slug)!r}')
             seen[slug] = param
-            rel = f'{route}/{slug}'
-            write(rel, page_html(index_html, 2, title, truncate(description),
-                                 absolute(site_url, image), site_url + rel + '/'))
+            items.setdefault(route, []).append((slug, title, truncate(description), absolute(site_url, image)))
+    content.items = {r: [x[:3] for x in rows] for r, rows in items.items()}
+
+    home_image = absolute(site_url, re.search(r'<meta property="og:image" content="([^"]+)"', index_html).group(1))
+    root_title = html.unescape(re.search(r'<title>(.*?)</title>', index_html).group(1))
+    home_crumb = (SITE_NAME, site_url + 'home/')
+    # The Pilots page is the site root (js/app.js DEFAULT_PAGE); pilots/ is a copy of it.
+    page_url = lambda r: site_url if r == 'pilots' else site_url + r + '/'
+    urls = [(site_url, None)]
+
+    for r, label in routes.items():
+        shutil.rmtree(os.path.join(ROOT, r), ignore_errors=True)
+        misc = r in MISC_DESCRIPTIONS
+        desc = MISC_DESCRIPTIONS[r] if misc else LIST_DESCRIPTIONS[r]
+        url = page_url(r)
+        search = desc if 'Mecharashi' in desc else f'Mecharashi {label}: {desc}'
+        write(r, page_html(
+            index_html, 1, label, desc, home_image, site_url + r + '/', search, canonical=url,
+            content=content.root() if r == 'pilots' else content.page(r, name=SITE_NAME if r == 'home' else label, description=desc),
+            schema=structured_data(site_url, url, label, search, home_image, r != 'home' and [home_crumb, (label, url)]),
+            card='summary' if misc else 'summary_large_image',
+            full_title=root_title if r == 'pilots' else None if r == 'home' else f'{label} | {SITE_NAME}'))
+        if url != site_url:
+            urls.append((url, None))
+
+    count = 0
+    for route, rows in items.items():
+        for slug, title, description, image in rows:
+            url = f'{site_url}{route}/{slug}/'
+            name, _, kind = title.rpartition(' — ')
+            search = truncate(f'{name} ({kind}) in Mecharashi. ' + re.sub(r'\s+', ' ', description))
+            write(f'{route}/{slug}', page_html(
+                index_html, 2, title, description, image, url, search,
+                content=content.page(route, slug, name, re.sub(r'\s+', ' ', description)),
+                schema=structured_data(site_url, url, name, search, image,
+                                       [home_crumb, (routes[route], page_url(route)), (name, url)])))
+            urls.append((url, image))
             count += 1
 
-    print(f'Generated {len(routes)} route pages and {count} item pages.')
+    urls.append((site_url + 'dmgcalc/', None))
+    with open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8', newline='\n') as f:
+        f.write(sitemap(urls))
+
+    # The site root is index.html itself, the template of every other page, so
+    # only the deploy workflow fills it in (don't commit the result).
+    if '--root' in sys.argv:
+        site = {'@context': 'https://schema.org', '@type': 'WebSite', '@id': site_url + '#website', 'url': site_url,
+                'name': SITE_NAME, 'description': INTRO, 'inLanguage': 'en', 'about': {'@type': 'VideoGame', 'name': 'Mecharashi'}}
+        write('', page_html(index_html, 0, SITE_NAME, INTRO, home_image, site_url, content=content.root(),
+                            schema=json_ld(site), card='summary_large_image', full_title=root_title))
+
+    print(f'Generated {len(routes)} route pages, {count} item pages and a sitemap of {len(urls)} URLs.')
 
 
 if __name__ == '__main__':

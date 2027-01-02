@@ -387,7 +387,7 @@ Pages.weapons = {
           '</div>' +
         '</div>' +
         '<div class="detail-info-col">' +
-          '<h2 class="detail-name">' + $('<span>').text(w.name).html() + '</h2>' +
+          '<h1 class="detail-name">' + $('<span>').text(w.name).html() + '</h1>' +
           '<div class="detail-tags mb-3">' +
             '<span class="tag tag-wtype">' + (WEAPON_TYPE1_LABEL[w.WeaponType1] || w.WeaponType1) + '</span>' +
             '<span class="tag tag-wtype">' + (WEAPON_TYPE2_LABEL[w.WeaponType2] || w.WeaponType2) + '</span>' +

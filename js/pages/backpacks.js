@@ -299,7 +299,7 @@ Pages.backpacks = {
     return (
       cnWarning +
       '<a href="' + App.href('backpacks') + '" class="btn-back">&#8592; Back to Backpacks</a>' +
-      '<h2 class="detail-name mb-3">' + $('<span>').text(b.name).html() + '</h2>' +
+      '<h1 class="detail-name mb-3">' + $('<span>').text(b.name).html() + '</h1>' +
       '<div class="backpack-detail-row">' +
         '<div class="detail-portrait-col backpack-portrait-col">' +
           '<div class="weapon-portrait backpack-portrait-sm" style="background-image:url(\'' + bgSrc + '\')">' +

@@ -320,7 +320,7 @@ Pages.modules = {
           '<img src="' + iconSrc + '"' + moduleIconErrorAttr(mod.icon) + ' alt="' + $('<span>').text(mod.name).html() + '" />' +
         '</div>' +
         '<div class="module-header-name-row">' +
-          '<h2 class="detail-name">' + $('<span>').text(mod.name).html() + '</h2>' +
+          '<h1 class="detail-name">' + $('<span>').text(mod.name).html() + '</h1>' +
           '<div class="detail-tags">' +
             ModuleLabel.html(mod.label) +
             '<span class="tag tag-wtype">' + (MODULE_CATEGORY_LABEL[mod.category] || mod.category) + '</span>' +

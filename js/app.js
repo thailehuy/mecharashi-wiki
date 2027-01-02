@@ -257,6 +257,27 @@ $(function () {
   $(document).on('click', '#app-content .filter-btn', function () { setTimeout(saveFilterState, 0); });
   $(document).on('input', '#app-content .search-box', function () { setTimeout(saveFilterState, 0); });
 
+  // ── Title and canonical URL ─────────────────────────────────────────────────
+  // A generated page arrives with its own <title> (scripts/build_pages.py), which
+  // is kept whenever its route is shown; other routes get theirs from the param.
+  var canonicalLink = document.querySelector('link[rel="canonical"]');
+  var loaded = { path: canonicalLink && new URL(canonicalLink.href).pathname, title: document.title };
+
+  // "hunters-freedom" → "Hunters Freedom"; names already in mixed case stay as they are.
+  function paramTitle(param) {
+    var s = String(param);
+    if (s !== s.toLowerCase()) return s.replace('/', ' ');
+    return s.replace(/-/g, ' ').replace(/(^|\s)\S/g, function (c) { return c.toUpperCase(); });
+  }
+
+  function updateHead(p, page, param) {
+    var own = DETAIL_PARAMS[page] ? param : null;   // e.g. a Builder UID isn't a page of its own
+    var url = new URL(urlFor(page, own), document.baseURI);
+    document.title = url.pathname === loaded.path ? loaded.title
+      : (own ? paramTitle(own) + ' — ' : '') + p.title + ' | Mecharashi Wiki';
+    if (canonicalLink) canonicalLink.href = url.href;
+  }
+
   function navigate(page, param, anchor) {
     var p = Pages[page];
     if (!p) {
@@ -283,7 +304,7 @@ $(function () {
     if (stateHash) setTimeout(function () { restoreFilterState(stateHash); }, 0);
     else if (!anchor) setTimeout(saveFilterState, 0);
 
-    document.title = p.title + ' — Mecharashi Wiki';
+    updateHead(p, page, param);
   }
 
   $(window).on('popstate', routeFromLocation);

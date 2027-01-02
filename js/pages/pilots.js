@@ -425,7 +425,7 @@ Pages.pilots = {
           availabilityTagHtml(PILOT_AVAILABILITY[p.PilotName], p.PilotName) +
         '</div>' +
         '<div>' +
-          '<h2 class="detail-name">' + occIconHtml + $('<span>').text(p.PilotName).html() + '</h2>' +
+          '<h1 class="detail-name">' + occIconHtml + $('<span>').text(p.PilotName).html() + '</h1>' +
           '<p class="detail-realname">' + $('<span>').text(p.RealName).html() + '</p>' +
           '<div class="detail-tags">' +
             '<span class="tag">' + $('<span>').text(p.Gender).html() + '</span>' +

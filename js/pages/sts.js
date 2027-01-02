@@ -485,7 +485,7 @@ Pages.sts = {
           GachaFx.buttonHtml(mechGachaWap(m)) +
         '</div>' +
         '<div class="detail-info-col">' +
-          '<h2 class="detail-name">' + $('<span>').text(m.name).html() + '</h2>' +
+          '<h1 class="detail-name">' + $('<span>').text(m.name).html() + '</h1>' +
           '<div class="detail-tags mb-3">' +
             '<span class="version-badge-inline">v' + $('<span>').text(m.version).html() + '</span>' +
             '<span class="rank-badge rank-badge-inline ' + rankClass + '">' + rankLabel + '</span>' +
